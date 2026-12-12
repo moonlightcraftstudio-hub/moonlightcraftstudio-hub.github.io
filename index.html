@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>MOONLIGHT CRAFT</title>
-<meta name="description" content="달빛 아래에서 작은 게임을 만드는 MOONLIGHT CRAFT. Google Play와 App Store에 나온 좀비 컬러 디펜스와 만들고 있는 밑장을 소개합니다.">
+<meta name="description" content="달빛 아래에서 작은 게임을 만드는 MOONLIGHT CRAFT. Google Play와 App Store에 나온 좀비 컬러 디펜스와 만들고 있는 밑장, 곧 나오는 어서옵쇼를 소개합니다.">
 <meta name="theme-color" content="#1c133a">
 <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -194,6 +194,24 @@ h2 { margin: 0; line-height: 1; }
 .pair { display: grid; gap: 22px; }
 .pair figure { margin: 0; min-width: 0; }
 .pair figcaption { margin-top: 14px; text-align: center; font: 700 15px/1.2 var(--pixel); color: #e8c06c; }
+
+/* ---------- 어서옵쇼: the third game, a moonlit alley of six shops (its own colours: night navy, lamp yellow, awning stripes) ---------- */
+.eo { background: linear-gradient(to bottom, #1d2140 0, #232a4d 45%, #1a1d36 100%); border-top: 4px solid #3b3566; color: #f4efe2; padding-block: 0 34px; }
+.eo-banner { max-width: 1120px; margin-inline: auto; background: #252a4a; }
+.eo-banner img { display: block; width: 100%; height: auto; aspect-ratio: 1024 / 500; image-rendering: pixelated; }
+.eo .game-grid { padding-block: 38px 10px; }
+.eo .eyebrow { color: #ffd76a; }
+.eo h2 { display: flex; align-items: center; gap: 16px; margin: 0; }
+.eo .icon { width: 84px; height: 84px; border-radius: 20px; image-rendering: pixelated; box-shadow: 0 5px 0 #11132a; }
+.eo .word { color: #ffd76a; text-shadow: 0 3px 0 #11132a; }
+.eo .word small { display: block; margin-top: 6px; font-size: 15px; color: #c9c3e6; text-shadow: none; }
+.eo .tag { color: #fff8e6; }
+.eo .story { color: #c9c3e6; }
+.eo .note { background: #fbf3dc; color: #24213d; box-shadow: 0 6px 0 #8d7a52; }
+.eo .note h3 { background: #2f3463; color: #ffd76a; box-shadow: 0 3px 0 #171a36; }
+.eo .note small { color: #5f5a7d; }
+.eo .status { color: #c9c3e6; }
+.eo .shot { border-color: #ffe9a8; background: #1a1d36; }
 
 footer { background: #150f24; padding-block: 28px max(28px, env(safe-area-inset-bottom, 0px)); }
 .foot { display: grid; gap: 14px; color: var(--lilac); font-size: 17px; }
@@ -532,6 +550,97 @@ footer { background: #150f24; padding-block: 28px max(28px, env(safe-area-inset-
       <figure><video controls playsinline preload="none" poster="assets/mj_opening_real.webp?v=20261126" aria-label="밑장 오프닝 실사판 · Mitjang opening, live-action · オープニング 実写版"><source src="assets/mj_opening_real.mp4?v=20261126" type="video/mp4"></video><figcaption><span class="ko" lang="ko">실사판</span><span class="en" lang="en">Live-action</span><span class="ja" lang="ja">実写版</span></figcaption></figure>
     </div>
   </section>
+</section>
+
+<section class="eo" id="eoseoopsyo">
+  <div class="eo-banner"><img src="assets/eo_banner.png" width="1024" height="500" loading="lazy" alt=""></div>
+  <div class="wrap game-grid">
+    <div class="about">
+      <p class="eyebrow ko" lang="ko">곧 문을 여는 게임</p>
+      <p class="eyebrow en" lang="en">Opening soon</p>
+      <p class="eyebrow ja" lang="ja">まもなく開店するゲーム</p>
+      <h2><img class="icon" src="assets/eo_icon.png" width="256" height="256" alt=""><span class="word">어서옵쇼<small class="en" lang="en">Eoseoopsyo: a street of minigames</small><small class="ja" lang="ja">オソオプショ：町のミニゲーム</small></span></h2>
+      <p class="tag ko" lang="ko">달빛동 골목에 가게가 하나씩 문을 열어요. 가게 하나가 미니게임 하나, 데이터 없이 하는 동네 미니게임 모음이에요.</p>
+      <p class="tag en" lang="en">One by one, the shops on a moonlit street open their doors. Every shop is a minigame, and the whole street plays without data.</p>
+      <p class="tag ja" lang="ja">月明かりの路地に、お店がひとつずつ開きます。お店ひとつがミニゲームひとつ。データ通信なしで遊べる、町のミニゲーム集です。</p>
+      <p class="story ko" lang="ko">엄지 하나로 5초 안에 알 수 있는 규칙, 한 판 30초에서 2분. 판을 할수록 작은 가게가 넓어지고 2층으로 올라가고, 동네가 북적여요.</p>
+      <p class="story en" lang="en">Rules you get in five seconds with one thumb, rounds of 30 seconds to 2 minutes. The more you play, the more the little shops grow, gain a second floor, and fill the street.</p>
+      <p class="story ja" lang="ja">親指ひとつ、5秒でわかるルールで、1回30秒から2分。遊ぶほど小さなお店が広がって2階建てになり、町がにぎわいます。</p>
+      <ul class="facts ko" lang="ko">
+        <li style="--c:#e05a4f">편의점 「되감기 탐정」: CCTV를 앞뒤로 돌려 사라진 물건과 범인을 찾아요</li>
+        <li style="--c:#f2a33a">시장 「눈대중」: 꾹 눌러 저울에 담고, 딱 그 무게를 맞혀요</li>
+        <li style="--c:#d98a3a">붕어빵 노점 「붕어빵 굽기」: 딱 좋을 때 뒤집어 노릇하게</li>
+        <li style="--c:#5aa86b">아파트 경비실 「깜빡 모니터」: 화면이 깜빡한 사이 달라진 곳을 찾아요</li>
+        <li style="--c:#4f8fd6">택배 집하장 「손수레 싣기」: 무게중심을 맞춰 끝까지 배달해요</li>
+        <li style="--c:#9b7fd6">동네 사진관 「단체 사진」: 모두 눈 뜬 순간을 찍어요</li>
+        <li style="--c:#ffd76a">하루 5분 오늘의 동네: 매일 새 사건, 오늘의 단골, 오늘의 코스. 월요일은 가볍게, 주말로 갈수록 어렵게</li>
+        <li style="--c:#7fd6ff">시장은 한 폰으로 둘이서 마주 보고 겨루거나 함께 장사해요</li>
+      </ul>
+      <ul class="facts en" lang="en">
+        <li style="--c:#e05a4f">The corner store, “Rewind Detective”: scrub the CCTV back and forth to find what went missing, and who took it</li>
+        <li style="--c:#f2a33a">The market, “Eyeball It”: press and hold to fill the scale, and hit the exact weight</li>
+        <li style="--c:#d98a3a">The fish-bun stall, “Fish-Bun Bake”: flip each one at just the right moment</li>
+        <li style="--c:#5aa86b">The guard post, “Blink Monitor”: spot what changed while the screen blinked</li>
+        <li style="--c:#4f8fd6">The parcel yard, “Cart Loader”: balance the load and deliver it all the way</li>
+        <li style="--c:#9b7fd6">The photo studio, “Group Photo”: catch the moment everyone's eyes are open</li>
+        <li style="--c:#ffd76a">Five minutes a day on today's street: a new case every day, today's regular, today's course; easy on Monday, harder toward the weekend</li>
+        <li style="--c:#7fd6ff">At the market, two players can face off or run the stall together on one phone</li>
+      </ul>
+      <ul class="facts ja" lang="ja">
+        <li style="--c:#e05a4f">コンビニ「巻き戻し探偵」：防犯カメラを前後に動かして、消えた品物と犯人を探します</li>
+        <li style="--c:#f2a33a">市場「目分量」：長押しではかりに盛り、ぴったりの重さを当てます</li>
+        <li style="--c:#d98a3a">たい焼き屋台：ちょうどいい時に裏返して、こんがりと</li>
+        <li style="--c:#5aa86b">マンションの管理室「まばたきモニター」：画面がまばたきした間に変わった所を探します</li>
+        <li style="--c:#4f8fd6">宅配の集荷場「手押し車」：重心を合わせて最後まで配達します</li>
+        <li style="--c:#9b7fd6">町の写真館「集合写真」：みんなの目が開いた瞬間を撮ります</li>
+        <li style="--c:#ffd76a">1日5分の今日の町：毎日新しい事件、今日の常連さん、今日のコース。月曜日は軽く、週末に向けて難しく</li>
+        <li style="--c:#7fd6ff">市場はスマホ1台で、ふたり向かい合って競ったり、いっしょにお店を回したりできます</li>
+      </ul>
+      <div class="note">
+        <h3 class="ko" lang="ko">약속</h3>
+        <h3 class="en" lang="en">Our promise</h3>
+        <ul class="ko" lang="ko">
+          <li>광고가 없어요.</li>
+          <li>앱 안 결제가 없어요.</li>
+          <li>인터넷도 로그인도 없이 바로 돼요.</li>
+          <li>뽑기, 에너지, 기다리기가 없어요.</li>
+        </ul>
+        <ul class="en" lang="en">
+          <li>No ads.</li>
+          <li>No in-app purchases.</li>
+          <li>No internet, no sign-in: just play.</li>
+          <li>No loot boxes, no energy, no waiting.</li>
+        </ul>
+        <h3 class="ja" lang="ja">お約束</h3>
+        <ul class="ja" lang="ja">
+          <li>広告はありません。</li>
+          <li>アプリ内課金はありません。</li>
+          <li>インターネットもログインもなしで、すぐ遊べます。</li>
+          <li>ガチャ、スタミナ、待ち時間はありません。</li>
+        </ul>
+        <small class="ko" lang="ko">전체이용가예요. 무료예요.</small>
+        <small class="en" lang="en">Rated for all ages. Free.</small>
+        <small class="ja" lang="ja">全年齢向けです。無料です。</small>
+      </div>
+      <p class="status ko" lang="ko">지금은 출시 준비 중이에요. 한국 Google&nbsp;Play와 App&nbsp;Store에 먼저 나와요. 게임 안 글은 한국어예요.</p>
+      <p class="status en" lang="en">Getting ready for launch, first on Google&nbsp;Play and the App&nbsp;Store in Korea. The game is in Korean.</p>
+      <p class="status ja" lang="ja">現在、配信の準備中です。まず韓国の Google&nbsp;Play と App&nbsp;Store で配信します。ゲーム内の文字は韓国語です。</p>
+      <div class="actions">
+        <span class="btn off ko" lang="ko">곧 출시</span>
+        <span class="btn off en" lang="en">Coming soon</span>
+        <span class="btn off ja" lang="ja">近日配信</span>
+        <a class="ko" lang="ko" href="eoseoopsyo/privacy/">개인정보처리방침</a>
+        <a class="en" lang="en" href="eoseoopsyo/privacy/#en">Privacy Policy</a>
+        <a class="ja" lang="ja" href="eoseoopsyo/privacy/#en">プライバシーポリシー（英語）</a>
+      </div>
+    </div>
+    <div class="shots" tabindex="0" role="group" aria-label="어서옵쇼 게임 화면 · Eoseoopsyo screenshots · ゲーム画面">
+      <figure class="shot s1"><img src="assets/eo_shot_rewind.webp?v=20261212" width="540" height="960" loading="lazy" alt="편의점 CCTV를 되감아 범인을 찾는 되감기 탐정 화면 · Rewind Detective: scrubbing the corner store's CCTV"></figure>
+      <figure class="shot s2"><img src="assets/eo_shot_map.webp?v=20261212" width="540" height="960" loading="lazy" alt="가게 여섯이 모인 저녁 골목 지도 · The street map at dusk with its six shops"></figure>
+      <figure class="shot s3"><img src="assets/eo_shot_market.webp?v=20261212" width="540" height="960" loading="lazy" alt="한 폰을 마주 보고 둘이서 겨루는 눈대중 시장 · Two players facing off at the market on one phone"></figure>
+      <figure class="shot s4"><img src="assets/eo_shot_daily.webp?v=20261212" width="540" height="960" loading="lazy" alt="오늘의 사건 · 오늘의 단골 · 오늘의 코스가 걸린 오늘의 동네 · Today's street: the case, the regular and the course"></figure>
+    </div>
+  </div>
 </section>
 
 <footer>
