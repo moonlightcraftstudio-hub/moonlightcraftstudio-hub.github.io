@@ -4,7 +4,7 @@
 <style>body{font-family:-apple-system,"Apple SD Gothic Neo","Noto Sans KR",Roboto,sans-serif;max-width:760px;margin:0 auto;padding:24px 18px 60px;line-height:1.7;color:#2a1640;background:#fff8f0}h1{color:#7a3678;border-bottom:3px solid #f68c5c;padding-bottom:6px}h2{color:#4a2a6a;margin-top:1.8em}h3{color:#a0446a}a{color:#b0406a}hr{margin:48px 0;border:0;border-top:2px dashed #f68c5c}[lang=ja]{font-family:-apple-system,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic",Meiryo,sans-serif}</style></head>
 <body>
 <h1>좀비 컬러 디펜스 개인정보처리방침</h1>
-<p><strong>시행일: 2026-12-04</strong> · 개발자: <strong>MOONLIGHT CRAFT</strong> · 문의: moonlight.craft.studio@gmail.com</p>
+<p><strong>시행일: 2026-12-12</strong> · 개발자: <strong>MOONLIGHT CRAFT</strong> · 문의: moonlight.craft.studio@gmail.com</p>
 <p><a href="#en">English version below</a> · <a href="#ja">日本語はこちら</a></p>
 <p>MOONLIGHT CRAFT(이하 "개발자")는 모바일 게임 <strong>좀비 컬러 디펜스</strong>(Android 패키지명·iOS 번들 ID <code>com.moonlightcraft.zombiecolordefense</code>, 이하 "게임")를 제공합니다. 이 방침은 게임이 어떤 정보를 어떻게 처리하는지 설명합니다.</p>
 <h2>1. 개발자가 직접 수집하는 개인정보: 없음 (경주 기록 공유 2-6, 친구와 함께 하기 2-7, 온라인 순위표 2-11, 보내 주신 문의 메일 제외)</h2>
@@ -103,6 +103,15 @@
 <li>개발자는 Unity 대시보드에서 순위표의 익명 ID와 기록을 볼 수 있고, 조작으로 보이는 기록이나 삭제를 요청받은 기록을 지울 수 있습니다.</li>
 <li>저장 위치: Unity Leaderboards. Unity의 개인정보 처리방침: <a href="https://unity.com/legal/privacy-policy">https://unity.com/legal/privacy-policy</a></li>
 </ul>
+<h3>2-12. 선택 기능: 서버 푸시 알림 (Firebase Cloud Messaging, Google LLC)</h3>
+<ul>
+<li>목적: 광고성 알림 수신에 동의한 이용자에게 이벤트 · 업데이트 소식을 보내기.</li>
+<li>동작: 게임 설정 &gt; "소식 알림"에서 광고성 알림에 동의한 경우에만 동작합니다. 동의하면 앱이 Google(Firebase Cloud Messaging)에서 기기 등록 토큰을 받고, 게임 언어에 맞는 알림 주제(promo_ko, promo_en, promo_ja 중 하나)에 가입합니다. 아이폰에서는 알림이 Apple 푸시 알림 서비스(APNs, Apple Inc.)를 거쳐 전달됩니다. 개발자는 개별 토큰을 모으지 않고, 언어 주제 단위로만 보냅니다.</li>
+<li>항목: 기기 등록 토큰, 알림 언어 주제, 자동으로 만들어지는 Firebase 설치 ID. 이름, 이메일, 연락처, 광고 ID는 보내지 않습니다.</li>
+<li>알림을 눌러 게임을 열면, "분석 · 오류 보고"가 켜져 있는 경우에만 그 알림의 이름표(예: 이벤트 시작)가 분석 기록에 남습니다(2-5).</li>
+<li>끄기: 설정 &gt; "소식 알림"을 끄면 동의가 철회되고, 토큰을 지우고 주제에서 나갑니다. 휴대폰 설정에서 이 게임의 알림을 꺼도 알림이 보이지 않습니다.</li>
+<li>보관: Google이 정한 기간(270일 동안 쓰이지 않은 토큰은 만료). Google의 처리 방식: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></li>
+</ul>
 <h2>3. 보유 기간 및 파기</h2>
 <ul>
 <li>기기에 저장된 데이터는 사용자가 앱을 삭제하거나 앱 데이터를 지우면 즉시 삭제됩니다.</li>
@@ -112,6 +121,7 @@
 <li><strong>공유를 끄지 않고 앱을 삭제하면 기록이 서버에 남습니다.</strong> 앱을 삭제하기 전에 공유를 꺼 주세요. 이미 삭제했다면 아래 연락처로 문의해 주세요.</li>
 <li>모두의 구조의 주별 합계는 지우지 않고 남을 수 있습니다. 누구의 것인지 알 수 없는 숫자여서 개인별로 찾거나 지울 수 없습니다.</li>
 <li>온라인 순위표의 기록은 지우기 전까지 남습니다. 지우려면 아래 연락처로 문의해 주세요(2-11).</li>
+<li>푸시 알림의 기기 등록 토큰은 소식 알림을 끄면 지웁니다. 끄지 않고 앱을 삭제하면 Google이 정한 기간이 지나 만료됩니다(2-12).</li>
 <li>제3자 서비스가 처리하는 데이터의 보유 기간은 각 회사(Google, Unity) 정책을 따릅니다. 협동에 쓰인 익명 플레이어 ID의 삭제를 원하시면 아래 연락처로 문의해 주세요.</li>
 <li>문의 메일은 처리가 끝난 뒤 1년 안에 지웁니다. 더 빨리 지워 달라고 하시면 바로 지웁니다.</li>
 </ul>
@@ -125,7 +135,7 @@
 <h2>6. 이용자의 권리</h2>
 <ul>
 <li>맞춤 광고 동의는 게임 내 개인정보 옵션이나 Android 광고 설정에서 언제든지 바꾸거나 철회할 수 있습니다. 아이폰은 설정 &gt; 개인정보 보호 및 보안 &gt; 추적에서 이 게임의 추적 허용을 바꿀 수 있습니다.</li>
-<li>개발자는 이름이나 이메일로 사용자를 알아볼 수 있는 정보를 보유하지 않습니다. 분석과 오류 보고, 경주 기록 공유, 온라인 순위표에 기록 올리기는 게임 설정에서 끌 수 있습니다. 친구와 함께 하기는 방 목록을 열 때만 동작합니다. 모두의 구조에는 끄는 설정이 없습니다(2-8). Google이 처리한 데이터는 <a href="https://myaccount.google.com">https://myaccount.google.com</a> 에서 관리할 수 있습니다.</li>
+<li>개발자는 이름이나 이메일로 사용자를 알아볼 수 있는 정보를 보유하지 않습니다. 분석과 오류 보고, 경주 기록 공유, 온라인 순위표에 기록 올리기, 소식 알림(푸시 알림 포함)은 게임 설정에서 끌 수 있습니다. 친구와 함께 하기는 방 목록을 열 때만 동작합니다. 모두의 구조에는 끄는 설정이 없습니다(2-8). Google이 처리한 데이터는 <a href="https://myaccount.google.com">https://myaccount.google.com</a> 에서 관리할 수 있습니다.</li>
 <li>궁금한 점은 아래로 문의해 주세요.</li>
 </ul>
 <h2>7. 안전성 확보 조치</h2>
@@ -140,7 +150,7 @@
 <hr />
 <p><a id="en"></a></p>
 <h1>Zombie Color Defense Privacy Policy</h1>
-<p><strong>Effective date: 2026-12-04</strong> · Developer: <strong>MOONLIGHT CRAFT</strong> · Contact: moonlight.craft.studio@gmail.com</p>
+<p><strong>Effective date: 2026-12-12</strong> · Developer: <strong>MOONLIGHT CRAFT</strong> · Contact: moonlight.craft.studio@gmail.com</p>
 <p>MOONLIGHT CRAFT ("we") publishes the mobile game <strong>Zombie Color Defense</strong> (Android package name and iOS bundle ID <code>com.moonlightcraft.zombiecolordefense</code>, the "Game"). This policy explains what information the Game handles and how.</p>
 <h2>1. Personal data we collect: none, apart from race sharing (2-6), Play Together (2-7), the online rankings (2-11) and the emails you send us</h2>
 <ul>
@@ -238,6 +248,15 @@
 <li>We can see the anonymous IDs and scores on the rankings in the Unity dashboard, and remove scores that look made up or that we are asked to delete.</li>
 <li>Stored in: Unity Leaderboards. Unity's privacy policy: <a href="https://unity.com/legal/privacy-policy">https://unity.com/legal/privacy-policy</a></li>
 </ul>
+<h3>2-12. Optional: push notifications (Firebase Cloud Messaging, Google LLC)</h3>
+<ul>
+<li>Purpose: sending event and update news to players who agreed to promotional reminders.</li>
+<li>How it works: only when you agree to promotional reminders under Settings &gt; "Reminders". Then the app gets a device registration token from Google (Firebase Cloud Messaging) and joins one notification topic for the Game's language (promo_ko, promo_en or promo_ja). On iPhone, notifications are delivered through the Apple Push Notification service (APNs, Apple Inc.). We do not collect individual tokens; we send only to a language topic.</li>
+<li>Data: the device registration token, the language topic, and an automatically created Firebase installation ID. No name, email, contact details or advertising ID is sent.</li>
+<li>When you open the Game from a notification, the notification's label (such as "event start") is recorded in analytics only if "Analytics and error reports" is on (2-5).</li>
+<li>Turning it off: turning off Settings &gt; "Reminders" withdraws the consent, deletes the token and leaves the topic. Turning off the Game's notifications in your phone's settings also stops them from showing.</li>
+<li>Retention: as Google decides (a token unused for 270 days expires). Google's privacy information: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></li>
+</ul>
 <h2>3. Retention and deletion</h2>
 <ul>
 <li>On-device data is deleted when you uninstall the Game or clear its data.</li>
@@ -247,6 +266,7 @@
 <li><strong>If you uninstall the Game without turning sharing off, your run stays on the server.</strong> Please turn sharing off first. If you have already uninstalled, contact us below.</li>
 <li>The weekly Rescue for All totals are not deleted and may remain. They cannot be traced to anyone, so they cannot be found or removed per person.</li>
 <li>Scores on the online rankings stay until they are deleted. To have yours deleted, contact us below (2-11).</li>
+<li>The push notification token is deleted when you turn Reminders off. If you uninstall the Game without turning them off, the token expires after the period Google sets (2-12).</li>
 <li>Data processed by third-party services is retained under the policies of those companies (Google, Unity). To ask for the anonymous player ID used for co-op to be deleted, contact us below.</li>
 <li>Emails you send us are deleted within a year after we finish handling them, or right away if you ask.</li>
 </ul>
@@ -260,7 +280,7 @@
 <h2>6. Your choices and rights</h2>
 <ul>
 <li>You can change or withdraw consent for personalized ads at any time, in the Game's privacy options or in Android's ad settings. On iPhone, you can change tracking for the Game in Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
-<li>We hold nothing that identifies you by name or email. You can turn off analytics and error reports, race run sharing, and showing your scores on the online rankings, in the Game's settings. Play Together runs only when you open a room or enter a code. Rescue for All has no off switch (2-8). You can manage data processed by Google at <a href="https://myaccount.google.com">https://myaccount.google.com</a>.</li>
+<li>We hold nothing that identifies you by name or email. You can turn off analytics and error reports, race run sharing, showing your scores on the online rankings, and Reminders (including push notifications), in the Game's settings. Play Together runs only when you open a room or enter a code. Rescue for All has no off switch (2-8). You can manage data processed by Google at <a href="https://myaccount.google.com">https://myaccount.google.com</a>.</li>
 </ul>
 <h2>7. Security</h2>
 <p>Communication with third-party SDKs is encrypted (HTTPS/TLS), and the Play Together connection is encrypted too (DTLS). We do not operate our own servers. Race runs are stored in Firebase, and each player can write and remove only their own run. Rescue for All totals can only be increased, within a set limit.</p>
@@ -272,7 +292,7 @@
 <div lang="ja">
 <p><a id="ja"></a></p>
 <h1>ゾンビカラーディフェンス プライバシーポリシー</h1>
-<p><strong>施行日: 2026-12-04</strong> · 開発者: <strong>MOONLIGHT CRAFT</strong> · お問い合わせ: moonlight.craft.studio@gmail.com</p>
+<p><strong>施行日: 2026-12-12</strong> · 開発者: <strong>MOONLIGHT CRAFT</strong> · お問い合わせ: moonlight.craft.studio@gmail.com</p>
 <p>MOONLIGHT CRAFT（以下「開発者」）は、モバイルゲーム <strong>ゾンビカラーディフェンス</strong>（Android のパッケージ名・iOS のバンドル ID <code>com.moonlightcraft.zombiecolordefense</code>、以下「本ゲーム」）を提供しています。本ポリシーは、本ゲームがどのような情報をどのように取り扱うかを説明するものです。</p>
 <h2>1. 開発者が直接収集する個人情報：なし（レース記録の共有（2-6）、「友だちといっしょに」（2-7）、オンラインランキング（2-11）、お送りいただいたお問い合わせメールを除く）</h2>
 <ul>
@@ -370,6 +390,15 @@
 <li>開発者は、Unity ダッシュボードでランキングの匿名 ID と記録を見ることができ、不正に操作されたとみられる記録や、削除を依頼された記録を削除できます。</li>
 <li>保存場所：Unity Leaderboards。Unity のプライバシーポリシー：<a href="https://unity.com/legal/privacy-policy">https://unity.com/legal/privacy-policy</a></li>
 </ul>
+<h3>2-12. 任意の機能：サーバーからのプッシュ通知（Firebase Cloud Messaging、Google LLC）</h3>
+<ul>
+<li>目的：広告のお知らせ通知に同意した利用者に、イベントやアップデートのお知らせを送ること。</li>
+<li>動作：ゲームの設定 &gt;「お知らせ通知」で広告のお知らせ通知に同意した場合にのみ動作します。同意すると、アプリは Google（Firebase Cloud Messaging）から端末の登録トークンを受け取り、ゲームの言語に合った通知のトピック（promo_ko、promo_en、promo_ja のいずれか）に登録します。iPhone では、通知は Apple プッシュ通知サービス（APNs、Apple Inc.）を通じて届きます。開発者は個別のトークンを集めず、言語のトピック単位でのみ送信します。</li>
+<li>項目：端末の登録トークン、通知の言語のトピック、自動的に作られる Firebase インストール ID。氏名、メールアドレス、連絡先、広告 ID は送信しません。</li>
+<li>通知をタップしてゲームを開いた場合、「分析・エラー報告」がオンのときに限り、その通知の名札（例：イベント開始）が分析の記録に残ります（2-5）。</li>
+<li>オフにする：設定 &gt;「お知らせ通知」をオフにすると同意が撤回され、トークンを削除し、トピックから外れます。スマートフォンの設定で本ゲームの通知をオフにしても、通知は表示されなくなります。</li>
+<li>保存期間：Google の定めによります（270日間使われないトークンは失効）。Google の取り扱い：<a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></li>
+</ul>
 <h2>3. 保存期間および削除</h2>
 <ul>
 <li>端末に保存されたデータは、利用者がアプリを削除するか、アプリのデータを消去すると、直ちに削除されます。</li>
@@ -379,6 +408,7 @@
 <li><strong>共有をオフにせずにアプリを削除すると、記録はサーバーに残ります</strong>。アプリを削除する前に、共有をオフにしてください。すでに削除した場合は、下記の連絡先までお問い合わせください。</li>
 <li>「みんなの救出」の週ごとの合計は、削除されずに残ることがあります。誰のものか分からない数字のため、個人ごとに探したり削除したりすることはできません。</li>
 <li>オンラインランキングの記録は、削除するまで残ります。削除をご希望の場合は、下記の連絡先までお問い合わせください（2-11）。</li>
+<li>プッシュ通知の端末登録トークンは、「お知らせ通知」をオフにすると削除します。オフにせずにアプリを削除した場合は、Google の定める期間が過ぎると失効します（2-12）。</li>
 <li>第三者のサービスが取り扱うデータの保存期間は、各社（Google、Unity）のポリシーに従います。協力プレイで使われた匿名のプレイヤー ID の削除をご希望の場合は、下記の連絡先までお問い合わせください。</li>
 <li>お問い合わせのメールは、対応が終わってから1年以内に削除します。より早い削除をご希望の場合は、すぐに削除します。</li>
 </ul>
@@ -392,7 +422,7 @@
 <h2>6. 利用者の権利</h2>
 <ul>
 <li>パーソナライズド広告への同意は、ゲーム内の「プライバシーオプション」または Android の広告設定から、いつでも変更・撤回できます。iPhone では、設定 &gt; プライバシーとセキュリティ &gt; トラッキングで、本ゲームのトラッキングの許可を変更できます。</li>
-<li>開発者は、氏名やメールアドレスで利用者を特定できる情報を保有していません。「分析・エラー報告」、「レース記録の共有」、「ランキングに記録を載せる」は、ゲームの設定でオフにできます。「友だちといっしょに」は、部屋一覧を開いたときにだけ動作します。「みんなの救出」には、オフにする設定はありません（2-8）。Google が処理したデータは、<a href="https://myaccount.google.com">https://myaccount.google.com</a> で管理できます。</li>
+<li>開発者は、氏名やメールアドレスで利用者を特定できる情報を保有していません。「分析・エラー報告」、「レース記録の共有」、「ランキングに記録を載せる」、「お知らせ通知」（プッシュ通知を含む）は、ゲームの設定でオフにできます。「友だちといっしょに」は、部屋一覧を開いたときにだけ動作します。「みんなの救出」には、オフにする設定はありません（2-8）。Google が処理したデータは、<a href="https://myaccount.google.com">https://myaccount.google.com</a> で管理できます。</li>
 <li>ご不明な点は、下記までお問い合わせください。</li>
 </ul>
 <h2>7. 安全管理措置</h2>
