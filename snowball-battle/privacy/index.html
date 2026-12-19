@@ -3,14 +3,15 @@
 <title>눈싸움 대작전 개인정보처리방침 / Privacy Policy</title>
 <style>body{font-family:-apple-system,"Apple SD Gothic Neo","Noto Sans KR",Roboto,sans-serif;max-width:760px;margin:0 auto;padding:24px 18px 60px;line-height:1.7;color:#e6eef8;background:#14203a}h1{color:#bfe6ff;border-bottom:2px solid #e8c06c;padding-bottom:6px}h2{color:#bfe6ff;margin-top:1.8em;font-size:1.15em}a{color:#ffd88a}code{color:#fff3dc;background:#23345a;padding:0 4px;border-radius:3px}hr{margin:48px 0;border:0;border-top:1px dashed #e8c06c}strong{color:#ffffff}</style></head><body>
 <h1>눈싸움 대작전 개인정보처리방침</h1>
-<p><strong>시행일: 2026-12-19</strong> · 개발자: <strong>MOONLIGHT CRAFT</strong> · 문의: moonlight.craft.studio@gmail.com</p>
+<p><strong>시행일: 2026-12-20</strong> · 개발자: <strong>MOONLIGHT CRAFT</strong> · 문의: moonlight.craft.studio@gmail.com</p>
 <p><a href="#en">English version below</a></p>
 <p>MOONLIGHT CRAFT(이하 "개발자")는 모바일 게임 <strong>눈싸움 대작전</strong>(Android 패키지명 · iOS 번들 ID <code>com.moonlightcraft.snowballbattle</code>, 이하 "게임")을 제공합니다. 이 방침은 게임이 어떤 정보를 어떻게 다루는지 설명합니다.</p>
 <h2>1. 한눈에 보기</h2>
 <ul>
-<li>개발자는 이름, 이메일, 전화번호, 연락처, 위치, 사진을 <strong>모으지 않습니다.</strong> 회원가입과 로그인이 없고, 개발자는 자체 서버를 운영하지 않습니다.</li>
+<li>개발자는 이름, 이메일, 전화번호, 연락처, 정확한 위치, 사진을 <strong>모으지 않습니다.</strong> 회원가입과 로그인 화면이 없고, 개발자는 자체 서버를 운영하지 않습니다.</li>
 <li>게임에는 <strong>광고, 결제, 이용 통계(분석)가 없습니다.</strong></li>
 <li>게임이 멈추거나 오류가 났을 때만 그 <strong>오류 기록</strong>을 Google 의 Firebase Crashlytics 로 보냅니다(2항). 게임을 고치는 데만 씁니다.</li>
+<li><strong>'인터넷 방'</strong>에서 놀 때만 Unity 의 Lobby(열린 방 목록)와 Relay 서버가 친구 기기와 이어 줍니다. 이때 게임이 자동으로 만든 무작위 플레이어 ID 와 IP 주소가 Unity 로 전달됩니다(4항).</li>
 <li>게임 기록(눈꽃, 트로피와 등급, 꾸미기, 단계 도전 별, 설정)은 <strong>이용자의 기기 안에만</strong> 저장됩니다.</li>
 </ul>
 <h2>2. 오류 기록(Firebase Crashlytics)</h2>
@@ -26,27 +27,37 @@
 <h2>3. 국외 이전</h2>
 <ul>
 <li>2항의 오류 기록은 Google LLC 의 서버(미국 등)로 전송 · 보관됩니다. 전송 시기: 오류가 난 뒤 앱이 인터넷에 연결될 때. 전송 방법: 암호화된 통신(HTTPS). 보관 기간: 90일.</li>
-<li>오류 기록을 보내고 싶지 않으면 앱을 지우면 됩니다(게임에는 계정이 없어 다른 기기 정보와 이어지지 않습니다).</li>
+<li>4항의 인터넷 방 정보(무작위 플레이어 ID, IP 주소, 연결 정보, 방 목록 정보)는 Unity Technologies 와 그 계열사의 서버(미국 등, 방을 만든 기기에 가까운 지역의 Relay 서버를 거침)로 전송 · 보관됩니다. 전송 시기: 인터넷 방 목록을 열거나 방을 만들거나 들어갈 때와 노는 동안. 전송 방법: 암호화된 통신(HTTPS, Relay 는 DTLS). 보관 기간: 최대 30일(방 목록의 방은 방장이 방을 닫거나 판을 시작하면 바로 지워짐).</li>
+<li>오류 기록을 보내고 싶지 않으면 앱을 지우면 됩니다(게임에는 계정이 없어 다른 기기 정보와 이어지지 않습니다). 인터넷 방 정보는 인터넷 방을 쓰지 않으면 보내지 않습니다.</li>
 </ul>
 <h2>4. 근처 친구와 하기 · 인터넷 방</h2>
 <ul>
 <li>'근처 친구와'(같은 와이파이)는 개발자 서버 없이 기기끼리 직접 연결합니다. 같은 와이파이의 친구 화면에 게임이 지어 준 별명(예: 포근한 펭귄)이 방 이름으로 보이며, 기기 이름은 보내지 않습니다.</li>
-<li>'인터넷 방'은 아직 준비 중이라 아무것도 보내지 않습니다. 연결하는 버전이 나오면 이 방침을 먼저 고칩니다.</li>
+<li>'인터넷 방'은 Unity 의 Lobby 와 Relay 서비스로 멀리 있는 친구와 이어 줍니다. 방을 만들면 그 방이 <strong>열린 방 목록</strong>(같은 버전의 게임을 쓰는 다른 이용자에게도 보임)에 올라가고, 친구가 목록에서 방을 누르면 두 기기가 Relay 서버를 거쳐 연결됩니다. 방장은 숫자 네 자리 비밀번호를 걸 수 있습니다. 기기끼리 직접 IP 주소를 주고받지 않습니다.</li>
+<li>방 목록에 보이는 것: 게임이 지어 준 방 별명(예: 포근한 펭귄 — 고를 수 있는 낱말 둘의 조합이라 자유 글이 들어갈 수 없음), 놀이 종류(예: 1 대 1, 2 대 2), 들어온 인원, 비밀번호 방인지 여부. 방은 방장이 판을 시작하거나 나가면 목록에서 지워집니다.</li>
+<li>보내는 것: 게임이 처음 인터넷 방을 쓸 때 자동으로 만드는 <strong>무작위 플레이어 ID</strong>(Unity Authentication 의 익명 로그인 — 이름 · 이메일 · 비밀번호를 받지 않고, 화면에도 보이지 않음), 연결을 위해 통신 중에 전달되는 <strong>IP 주소</strong>(Unity 는 이것으로 대략적인 지역을 알 수 있음), 그리고 게임 진행 정보(고른 아이와 아이템, 던진 각도와 힘, 정해진 감정 표시 같은 판의 움직임 — 같은 방의 친구 기기로 전달).</li>
+<li>친구 화면에 보이는 것: 고른 아이 · 아이템 · 꾸미기와 '상대' 또는 '2P' 같은 자리 이름, 정해진 감정 6가지. <strong>채팅, 이름 입력, 사진은 없습니다.</strong> 기기 이름도 보내지 않습니다.</li>
+<li>처리하는 곳: Unity Technologies(Unity Gaming Services — Lobby, Relay, Authentication)가 개발자를 대신해 처리합니다(처리 수탁). 개발자는 Unity 대시보드에서 사용량(접속 수 등)만 보며, 이용자가 누구인지 알 수 없습니다. 게임 자체는 판 기록을 서버에 남기지 않습니다.</li>
+<li>보관 기간: Relay 가 받은 개인정보(IP 주소, 플레이어 ID)는 30일 뒤 지워집니다. 무작위 플레이어 ID 는 기기 안에도 저장되어 다음 인터넷 방에서 다시 쓰이며, 앱을 지우면 기기에서 지워집니다.</li>
+<li>이용 목적: 인터넷 방 연결과 그 판을 이어 하는 데만 씁니다(연결이 끊긴 기기가 같은 자리로 돌아올 때의 확인 포함). 광고 · 마케팅 · 이용자 분석에 쓰지 않습니다.</li>
+<li>Unity 가 정보를 다루는 방식: <a href="https://unity.com/legal/privacy-policy">https://unity.com/legal/privacy-policy</a></li>
 </ul>
 <h2>5. 기기 안에 저장하는 정보와 권한</h2>
 <ul>
 <li>게임 진행과 설정은 기기 안에만 저장되며, 앱을 지우면 함께 지워집니다. 기기의 백업 기능을 켜 두었다면 운영체제가 백업 계정에 함께 저장할 수 있습니다(개발자는 볼 수 없음).</li>
-<li>Android 에서 쓰는 권한: 인터넷 · 네트워크 상태(오류 기록 보내기, 근처 친구와), 와이파이 상태 · 멀티캐스트(같은 와이파이의 방 찾기), 진동(게임 효과 — 설정에서 끔). 위치, 연락처, 카메라, 마이크, 사진 · 저장소, 전화, 광고 ID 권한은 요청하지 않습니다.</li>
-<li>iPhone 에서 묻는 것: '근처 친구와'를 처음 열 때 <strong>로컬 네트워크</strong> 접근(같은 와이파이의 친구 폰과 연결 — 허용하지 않아도 다른 모드는 그대로). 진동은 권한 없이 쓰며 설정에서 끕니다. 추적 허용(ATT)은 묻지 않고 광고 식별자(IDFA)를 읽지 않습니다. 위치, 연락처, 카메라, 마이크, 사진 접근은 요청하지 않습니다.</li>
+<li>Android 에서 쓰는 권한: 인터넷 · 네트워크 상태(오류 기록 보내기, 근처 친구와, 인터넷 방), 와이파이 상태 · 멀티캐스트(같은 와이파이의 방 찾기), 진동(게임 효과 — 설정에서 끔). 인터넷 방을 위해 더한 권한은 없습니다. 위치, 연락처, 카메라, 마이크, 사진 · 저장소, 전화, 광고 ID 권한은 요청하지 않습니다.</li>
+<li>iPhone 에서 묻는 것: '근처 친구와'를 처음 열 때 <strong>로컬 네트워크</strong> 접근(같은 와이파이의 친구 폰과 연결 — 허용하지 않아도 다른 모드는 그대로). 인터넷 방은 따로 묻는 권한이 없습니다. 진동은 권한 없이 쓰며 설정에서 끕니다. 추적 허용(ATT)은 묻지 않고 광고 식별자(IDFA)를 읽지 않습니다. 위치, 연락처, 카메라, 마이크, 사진 접근은 요청하지 않습니다.</li>
 </ul>
 <h2>6. 어린이</h2>
 <ul>
 <li>게임은 전체 이용가이며 어린이도 즐길 수 있게 만들었습니다. 광고, 결제, 랜덤 상자가 없습니다.</li>
 <li>게임은 어떤 나이의 이용자에게서도 이름이나 연락처 같은 개인정보를 받지 않습니다. 2항의 오류 기록은 누구인지 알아볼 수 없는 기기 · 오류 정보입니다.</li>
+<li>인터넷 방에는 채팅과 이름 입력이 없습니다. 열린 방 목록에는 게임이 지어 준 별명만 보이며, 모르는 사람과 놀고 싶지 않으면 비밀번호 방을 만들어 친구에게만 숫자를 알려 주면 됩니다. 4항의 무작위 플레이어 ID 와 IP 주소는 연결에만 쓰입니다. 보호자는 인터넷 방을 쓰지 않게 하거나 앱을 지워 전송을 멈출 수 있습니다.</li>
 </ul>
 <h2>7. 이용자의 권리와 문의</h2>
 <ul>
 <li>개인정보에 관한 문의 · 오류 기록 삭제 요청: moonlight.craft.studio@gmail.com. 계정이 없어 개발자가 이용자를 알아볼 수 없지만, 요청하시면 해당 기간의 오류 기록을 지우는 방법을 안내합니다.</li>
+<li>인터넷 방 정보의 열람 · 삭제 요청도 같은 메일로 받습니다. 개발자는 Unity 에 처리를 요청하며, Relay 의 정보는 요청이 없어도 30일 뒤 지워집니다.</li>
 <li>개인정보 보호책임자: MOONLIGHT CRAFT, moonlight.craft.studio@gmail.com</li>
 </ul>
 <h2>8. 방침의 변경</h2>
@@ -56,13 +67,14 @@
 <hr />
 <p><a id="en"></a></p>
 <h1>눈싸움 대작전 Privacy Policy</h1>
-<p><strong>Effective date: 2026-12-19</strong> · Developer: <strong>MOONLIGHT CRAFT</strong> · Contact: moonlight.craft.studio@gmail.com</p>
+<p><strong>Effective date: 2026-12-20</strong> · Developer: <strong>MOONLIGHT CRAFT</strong> · Contact: moonlight.craft.studio@gmail.com</p>
 <p>MOONLIGHT CRAFT ("we") provides the mobile game <strong>눈싸움 대작전</strong> (Android package / iOS bundle ID <code>com.moonlightcraft.snowballbattle</code>, "the game"). This policy explains what information the game handles and how.</p>
 <h2>1. Summary</h2>
 <ul>
-<li>We do <strong>not</strong> collect your name, email, phone number, contacts, location or photos. There is no sign-up or login, and we run no servers of our own.</li>
+<li>We do <strong>not</strong> collect your name, email, phone number, contacts, precise location or photos. There is no sign-up or login screen, and we run no servers of our own.</li>
 <li>The game has <strong>no ads, no purchases and no usage analytics.</strong></li>
 <li>Only when the game crashes or hits an error does it send that <strong>crash record</strong> to Google's Firebase Crashlytics (section 2). We use it only to fix the game.</li>
+<li>Only when you play in an <strong>"internet room"</strong> do Unity's Lobby (the open room list) and Relay services connect your device with your friend's. A random player ID the game creates automatically and your IP address then go to Unity (section 4).</li>
 <li>Your game records (snowflakes, rank, outfits, stage-challenge stars, settings) stay <strong>on your device</strong>.</li>
 </ul>
 <h2>2. Crash records (Firebase Crashlytics)</h2>
@@ -78,27 +90,37 @@
 <h2>3. Transfer abroad</h2>
 <ul>
 <li>Crash records (section 2) are sent to and stored on Google LLC servers (in the United States and elsewhere), when the app is online after an error, over encrypted connections (HTTPS), for 90 days.</li>
-<li>If you do not want crash records sent, uninstall the app (the game has no accounts, so records are not linked to anything else).</li>
+<li>Internet-room data (section 4: random player ID, IP address, connection data, room-list data) is sent to and stored on servers of Unity Technologies and its affiliates (in the United States and elsewhere; the Relay server is in a region near the device that made the room), when you open the internet room list, make or join a room and while you play, over encrypted connections (HTTPS; Relay uses DTLS), for at most 30 days (a listed room is removed as soon as its host starts the match or leaves).</li>
+<li>If you do not want crash records sent, uninstall the app (the game has no accounts, so records are not linked to anything else). Nothing is sent to Unity unless you use an internet room.</li>
 </ul>
 <h2>4. Nearby friends and internet rooms</h2>
 <ul>
 <li>"Nearby friends" (same Wi-Fi) connects devices directly, without our servers. Friends on the same Wi-Fi see a nickname the game makes up (e.g. "포근한 펭귄") as the room name; the device name is never sent.</li>
-<li>"Internet rooms" are not available yet and send nothing. We will update this policy before a version that connects them.</li>
+<li>"Internet rooms" connect friends far away through Unity's Lobby and Relay services. A room you make appears in the <strong>open room list</strong> (visible to other users of the same game version); a friend who taps it in the list is connected through the Relay server. The host can add a 4-digit password. Devices never exchange IP addresses with each other directly.</li>
+<li>What the room list shows: a room nickname the game makes up (e.g. "포근한 펭귄" — a pair of words from fixed lists, so no free text can appear), the kind of match (e.g. 1 vs 1, 2 vs 2), how many have joined, and whether it has a password. A room leaves the list when its host starts the match or leaves.</li>
+<li>What is sent: a <strong>random player ID</strong> the game creates automatically the first time you use an internet room (Unity Authentication anonymous sign-in — no name, email or password is asked for, and it is never shown), your <strong>IP address</strong> as part of the connection (Unity can infer an approximate region from it), and the game moves of the match (the kid and items you chose, the angle and power of each throw, the preset emotes — delivered to the friends in the same room).</li>
+<li>What your friends see: the kid, items and outfit you chose, a seat name such as "상대" (opponent) or "2P", and six preset emotes. <strong>There is no chat, no name entry and no photos.</strong> The device name is never sent.</li>
+<li>Who: Unity Technologies (Unity Gaming Services — Lobby, Relay, Authentication) processes it on our behalf. We only see usage figures (such as connection counts) in the Unity dashboard and cannot tell who you are. The game itself keeps no match records on any server.</li>
+<li>Retention: personal data Relay receives (IP address, player ID) is deleted after 30 days. The random player ID is also kept on your device to be reused for the next internet room, and is removed from the device when you uninstall the app.</li>
+<li>Purpose: only to connect internet rooms and keep the match going (including checking that a device that lost its connection returns to the same seat) — never for ads, marketing or user analytics.</li>
+<li>How Unity handles data: <a href="https://unity.com/legal/privacy-policy">https://unity.com/legal/privacy-policy</a></li>
 </ul>
 <h2>5. Information on your device and permissions</h2>
 <ul>
 <li>Progress and settings are stored only on your device and are deleted with the app. If device backup is on, the operating system may include them in your backup (we cannot see it).</li>
-<li>Android permissions: internet and network state (sending crash records, nearby play), Wi-Fi state and multicast (finding rooms on the same Wi-Fi), vibration (game effects — can be turned off). The game does not ask for location, contacts, camera, microphone, photos/storage, phone or advertising-ID permissions.</li>
-<li>On iPhone: the first time "play with friends nearby" opens, iOS asks for <strong>local network</strong> access (to connect to a friend's phone on the same Wi-Fi — the other modes work without it). Vibration needs no permission and can be turned off in the settings. The game never asks to track you (no ATT prompt) and does not read the advertising identifier (IDFA). It does not ask for location, contacts, camera, microphone or photos.</li>
+<li>Android permissions: internet and network state (sending crash records, nearby play, internet rooms), Wi-Fi state and multicast (finding rooms on the same Wi-Fi), vibration (game effects — can be turned off). Internet rooms need no extra permission. The game does not ask for location, contacts, camera, microphone, photos/storage, phone or advertising-ID permissions.</li>
+<li>On iPhone: the first time "play with friends nearby" opens, iOS asks for <strong>local network</strong> access (to connect to a friend's phone on the same Wi-Fi — the other modes work without it). Internet rooms ask for no permission. Vibration needs no permission and can be turned off in the settings. The game never asks to track you (no ATT prompt) and does not read the advertising identifier (IDFA). It does not ask for location, contacts, camera, microphone or photos.</li>
 </ul>
 <h2>6. Children</h2>
 <ul>
 <li>The game is rated for all ages and is made so children can enjoy it too. There are no ads, purchases or loot boxes.</li>
 <li>The game does not receive personal information such as names or contact details from users of any age. The crash records in section 2 are device and error information that does not identify a person.</li>
+<li>Internet rooms have no chat and no name entry. The open room list shows only nicknames the game makes up; to play only with friends, make a password room and tell them the four digits. The random player ID and IP address in section 4 are used only for the connection. Parents can stop this by not using internet rooms or by uninstalling the app.</li>
 </ul>
 <h2>7. Your rights and contact</h2>
 <ul>
 <li>Privacy questions and requests to delete crash records: moonlight.craft.studio@gmail.com. Without accounts we cannot identify you, but on request we explain how the crash records for that period can be deleted.</li>
+<li>Requests to access or delete internet-room data go to the same address; we pass them to Unity. Relay data is deleted after 30 days even without a request.</li>
 <li>Privacy officer: MOONLIGHT CRAFT, moonlight.craft.studio@gmail.com</li>
 </ul>
 <h2>8. Changes to this policy</h2>
