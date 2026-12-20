@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ko" data-l="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>어서옵쇼 | MOONLIGHT CRAFT</title>
+<meta name="description" content="달빛동 골목 가게 여덟이 미니게임 하나씩, 한 앱에 모은 동네 미니게임 어서옵쇼. 곧 출시해요.">
+<meta name="theme-color" content="#1d2140">
+<link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="alternate" hreflang="ko" href="https://moonlightcraftstudio-hub.github.io/eoseoopsyo/?lang=ko">
+<link rel="alternate" hreflang="en" href="https://moonlightcraftstudio-hub.github.io/eoseoopsyo/?lang=en">
+<link rel="alternate" hreflang="ja" href="https://moonlightcraftstudio-hub.github.io/eoseoopsyo/?lang=ja">
+<link rel="alternate" hreflang="x-default" href="https://moonlightcraftstudio-hub.github.io/eoseoopsyo/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MOONLIGHT CRAFT">
+<meta property="og:title" content="어서옵쇼 | MOONLIGHT CRAFT">
+<meta property="og:description" content="가게 하나가 미니게임 하나, 동네 미니게임 모음. Eight shops, eight minigames, one app. お店ひとつがミニゲームひとつの、町のミニゲーム集。">
+<meta property="og:url" content="https://moonlightcraftstudio-hub.github.io/eoseoopsyo/">
+<meta property="og:image" content="https://moonlightcraftstudio-hub.github.io/assets/eo_banner.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../assets/fonts/galmuri11-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=20261220">
+<script>
+(function () {
+  var q = null, s = null;
+  try { q = new URLSearchParams(location.search).get('lang'); s = localStorage.getItem('mc-lang'); } catch (e) {}
+  var ok = ['ko', 'en', 'ja'], n = (navigator.language || 'ko').toLowerCase();
+  var l = ok.indexOf(q) >= 0 ? q : ok.indexOf(s) >= 0 ? s
+    : n.indexOf('ko') === 0 ? 'ko' : n.indexOf('ja') === 0 ? 'ja' : 'en';
+  document.documentElement.setAttribute('data-l', l);
+  document.documentElement.lang = l;
+  window.MC_TITLES = { ko: '어서옵쇼 | MOONLIGHT CRAFT', en: 'Eoseoopsyo | MOONLIGHT CRAFT', ja: 'オソオプショ | MOONLIGHT CRAFT' };
+})();
+</script>
+</head>
+<body style="background:#1a1d36">
+
+<div class="pagebar" style="--barbg:#1d2140">
+  <div class="wrap bar">
+    <a class="home" href="../" data-nav="../" aria-label="MOONLIGHT CRAFT">← MOONLIGHT CRAFT</a>
+    <div class="lang" role="group" aria-label="언어 · Language · 言語">
+      <button type="button" id="l-ko" data-set="ko" aria-pressed="true">한국어</button>
+      <button type="button" id="l-en" data-set="en" aria-pressed="false">EN</button>
+      <button type="button" id="l-ja" data-set="ja" aria-pressed="false">日本語</button>
+    </div>
+  </div>
+</div>
+
+<section class="eo" id="eoseoopsyo">
+  <div class="eo-banner"><img src="../assets/eo_banner.png" width="1024" height="500" loading="lazy" alt=""></div>
+  <div class="wrap game-grid">
+    <div class="about">
+      <p class="eyebrow ko" lang="ko">곧 문을 여는 게임</p>
+      <p class="eyebrow en" lang="en">Opening soon</p>
+      <p class="eyebrow ja" lang="ja">まもなく開店するゲーム</p>
+      <h2><img class="icon" src="../assets/eo_icon.png" width="256" height="256" alt=""><span class="word">어서옵쇼<small class="en" lang="en">Eoseoopsyo: a street of minigames</small><small class="ja" lang="ja">オソオプショ：町のミニゲーム</small></span></h2>
+      <p class="tag ko" lang="ko">달빛동 골목에 가게 여덟이 문을 열었어요. 가게 하나가 미니게임 하나, 한 앱에 모은 동네 미니게임이에요.</p>
+      <p class="tag en" lang="en">Eight shops have opened on a moonlit street. Every shop is a minigame, all gathered in one app.</p>
+      <p class="tag ja" lang="ja">月明かりの路地に、お店が8軒開きました。お店ひとつがミニゲームひとつ。ひとつのアプリに集めた、町のミニゲーム集です。</p>
+      <p class="story ko" lang="ko">엄지 하나로 5초 안에 알 수 있는 규칙, 한 판 30초에서 2분. 판을 할수록 작은 가게가 넓어지고 2층으로 올라가고, 동네가 북적여요. 혼자서도, 한 폰으로 둘이서도, 멀리 있는 친구와도 겨뤄요.</p>
+      <p class="story en" lang="en">Rules you get in five seconds with one thumb, rounds of 30 seconds to 2 minutes. The more you play, the more the little shops grow, gain a second floor, and fill the street. Play alone, face off on one phone, or take on a friend far away.</p>
+      <p class="story ja" lang="ja">親指ひとつ、5秒でわかるルールで、1回30秒から2分。遊ぶほど小さなお店が広がって2階建てになり、町がにぎわいます。ひとりでも、スマホ1台でふたりでも、遠くの友だちとも競えます。</p>
+      <ul class="facts ko" lang="ko">
+        <li style="--c:#e05a4f">편의점 「되감기 탐정」: CCTV를 앞뒤로 돌려 사라진 물건과 범인을 찾아요</li>
+        <li style="--c:#f2a33a">시장 「눈대중」: 꾹 눌러 저울에 담고, 딱 그 무게를 맞혀요</li>
+        <li style="--c:#d98a3a">붕어빵 노점 「붕어빵 굽기」: 딱 좋을 때 뒤집어 노릇하게</li>
+        <li style="--c:#5aa86b">아파트 경비실 「깜빡 모니터」: 화면이 깜빡한 사이 달라진 곳을 찾아요</li>
+        <li style="--c:#4f8fd6">택배 집하장 「손수레 싣기」: 무게중심을 맞춰 끝까지 배달해요</li>
+        <li style="--c:#9b7fd6">동네 사진관 「단체 사진」: 모두 눈 뜬 순간을 찍어요</li>
+        <li style="--c:#f07fa8">동네 공원 「제기차기」: 떨어지는 제기를 딱 맞춰 차 올려요</li>
+        <li style="--c:#6fc2a8">분리수거장 「분리수거」: 하나씩 밀어 던져 알맞은 통에 나눠 담아요</li>
+        <li style="--c:#ffd76a">하루 5분 오늘의 동네: 매일 새 사건, 오늘의 단골, 오늘의 코스. 사건과 코스는 월요일엔 가볍게, 토요일로 갈수록 어렵게</li>
+        <li style="--c:#7fd6ff">한 폰으로 마주 보고 둘이서 가게 여섯을 겨뤄요(시장은 함께 장사도). 서툰 쪽은 도움 단계로 실력을 맞춰요</li>
+        <li style="--c:#b8e07a">혼자라면 쉬운 · 보통 · 고수 컴퓨터와, 멀리 있는 친구와는 온라인으로 겨뤄요. 도전장 코드로 똑같은 판을 보낼 수도 있어요</li>
+      </ul>
+      <ul class="facts en" lang="en">
+        <li style="--c:#e05a4f">The corner store, “Rewind Detective”: scrub the CCTV back and forth to find what went missing, and who took it</li>
+        <li style="--c:#f2a33a">The market, “Eyeball It”: press and hold to fill the scale, and hit the exact weight</li>
+        <li style="--c:#d98a3a">The fish-bun stall, “Fish-Bun Bake”: flip each one at just the right moment</li>
+        <li style="--c:#5aa86b">The guard post, “Blink Monitor”: spot what changed while the screen blinked</li>
+        <li style="--c:#4f8fd6">The parcel yard, “Cart Loader”: balance the load and deliver it all the way</li>
+        <li style="--c:#9b7fd6">The photo studio, “Group Photo”: catch the moment everyone's eyes are open</li>
+        <li style="--c:#f07fa8">The park, “Jegi Kick”: kick the falling jegi back up at just the right moment</li>
+        <li style="--c:#6fc2a8">The recycling corner, “Sort It Out”: flick each item into the right bin</li>
+        <li style="--c:#ffd76a">Five minutes a day on today's street: a new case every day, today's regular, today's course; cases and courses start easy on Monday and get harder toward Saturday</li>
+        <li style="--c:#7fd6ff">Face off on one phone across six shops (at the market you can also run the stall together); the less practiced player can take a help level</li>
+        <li style="--c:#b8e07a">Playing alone? Take on an easy, normal or expert computer. Race a friend far away online, or send a challenge code for the exact same round</li>
+      </ul>
+      <ul class="facts ja" lang="ja">
+        <li style="--c:#e05a4f">コンビニ「巻き戻し探偵」：防犯カメラを前後に動かして、消えた品物と犯人を探します</li>
+        <li style="--c:#f2a33a">市場「目分量」：長押しではかりに盛り、ぴったりの重さを当てます</li>
+        <li style="--c:#d98a3a">たい焼き屋台：ちょうどいい時に裏返して、こんがりと</li>
+        <li style="--c:#5aa86b">マンションの管理室「まばたきモニター」：画面がまばたきした間に変わった所を探します</li>
+        <li style="--c:#4f8fd6">宅配の集荷場「手押し車」：重心を合わせて最後まで配達します</li>
+        <li style="--c:#9b7fd6">町の写真館「集合写真」：みんなの目が開いた瞬間を撮ります</li>
+        <li style="--c:#f07fa8">町の公園「チェギ蹴り」：落ちてくるチェギを、ちょうどいい瞬間に蹴り上げます</li>
+        <li style="--c:#6fc2a8">リサイクル置き場「分別」：ひとつずつはじいて、正しい箱に分けます</li>
+        <li style="--c:#ffd76a">1日5分の今日の町：毎日新しい事件、今日の常連さん、今日のコース。事件とコースは月曜日は軽く、土曜日に向けて難しく</li>
+        <li style="--c:#7fd6ff">スマホ1台で向かい合って、6つのお店でふたり対戦（市場はいっしょにお店も回せます）。不慣れな人は「おたすけ」段階で実力をそろえます</li>
+        <li style="--c:#b8e07a">ひとりならコンピューター（やさしい・ふつう・達人）と対戦。遠くの友だちとはオンラインで競ったり、挑戦状コードで同じ回を送ったりできます</li>
+      </ul>
+      <div class="note">
+        <h3 class="ko" lang="ko">약속</h3>
+        <h3 class="en" lang="en">Our promise</h3>
+        <ul class="ko" lang="ko">
+          <li>광고는 가게를 떠날 때만 나와요. 판 도중엔 안 나오고, 첫날과 처음 10판엔 없어요.</li>
+          <li>광고 제거는 한 번만 결제하면 끝이에요.</li>
+          <li>혼자 놀이와 한 폰 둘이서는 인터넷 없이도 돼요. 로그인이 없어요.</li>
+          <li>뽑기, 에너지, 기다리기가 없어요.</li>
+        </ul>
+        <ul class="en" lang="en">
+          <li>Ads only when you leave a shop: never mid-game, none on day one or in your first 10 rounds.</li>
+          <li>Remove Ads is a single one-time purchase.</li>
+          <li>Solo play and same-phone matches work offline. No sign-in.</li>
+          <li>No loot boxes, no energy, no waiting.</li>
+        </ul>
+        <h3 class="ja" lang="ja">お約束</h3>
+        <ul class="ja" lang="ja">
+          <li>広告はお店を出るときだけ。プレイ中や初日、最初の10回は出ません。</li>
+          <li>広告の削除は一度の購入だけです。</li>
+          <li>ひとり遊びとスマホ1台のふたり対戦はオフラインでも遊べます。ログインはありません。</li>
+          <li>ガチャ、スタミナ、待ち時間はありません。</li>
+        </ul>
+        <small class="ko" lang="ko">전체이용가예요. 광고와 인앱 구매(광고 제거)가 있어요.</small>
+        <small class="en" lang="en">Rated for all ages. Contains ads and an in-app purchase (Remove Ads).</small>
+        <small class="ja" lang="ja">全年齢向けです。広告とアプリ内課金（広告削除）あり。</small>
+      </div>
+      <p class="status ko" lang="ko">지금은 출시 준비 중이에요. 한국 Google&nbsp;Play와 App&nbsp;Store에 먼저 나와요. 게임 안 글은 한국어예요.</p>
+      <p class="status en" lang="en">Getting ready for launch, first on Google&nbsp;Play and the App&nbsp;Store in Korea. The game is in Korean.</p>
+      <p class="status ja" lang="ja">現在、配信の準備中です。まず韓国の Google&nbsp;Play と App&nbsp;Store で配信します。ゲーム内の文字は韓国語です。</p>
+      <div class="actions">
+        <span class="btn off ko" lang="ko">곧 출시</span>
+        <span class="btn off en" lang="en">Coming soon</span>
+        <span class="btn off ja" lang="ja">近日配信</span>
+        <a class="ko" lang="ko" href="privacy/">개인정보처리방침</a>
+        <a class="en" lang="en" href="privacy/#en">Privacy Policy</a>
+        <a class="ja" lang="ja" href="privacy/#en">プライバシーポリシー（英語）</a>
+      </div>
+    </div>
+    <div class="shots" tabindex="0" role="group" aria-label="어서옵쇼 게임 화면 · Eoseoopsyo screenshots · ゲーム画面">
+      <figure class="shot s1"><img src="../assets/eo_shot_rewind.webp?v=20261212b" width="540" height="960" loading="lazy" alt="편의점 CCTV를 되감아 범인을 찾는 되감기 탐정 · Rewind Detective: scrubbing the corner store's CCTV"></figure>
+      <figure class="shot s2"><img src="../assets/eo_shot_map.webp?v=20261216" width="540" height="960" loading="lazy" alt="가게 여덟이 모인 저녁 골목 지도 · The street map at dusk with its eight shops"></figure>
+      <figure class="shot s3"><img src="../assets/eo_shot_duo.webp?v=20261216" width="540" height="960" loading="lazy" alt="한 폰으로 마주 보고 겨루는 사진관 둘이서 판 · Two players facing off at the photo studio on one phone"></figure>
+      <figure class="shot s4"><img src="../assets/eo_shot_jegi.webp?v=20261216" width="540" height="960" loading="lazy" alt="낮 동네 공원에서 제기를 이어 차는 화면 · Keeping the jegi up in the neighbourhood park"></figure>
+    </div>
+  </div>
+</section>
+
+<div class="wrap back"><a class="btn blue" href="../" data-nav="../"><span class="ko" lang="ko">← 모든 게임 보기</span><span class="en" lang="en">← All games</span><span class="ja" lang="ja">← すべてのゲーム</span></a></div>
+
+<footer>
+  <div class="wrap foot">
+    <p class="foot-name">MOONLIGHT CRAFT</p>
+    <p><span class="ko" lang="ko">문의</span><span class="en" lang="en">Contact</span><span class="ja" lang="ja">お問い合わせ</span>: <a href="mailto:moonlight.craft.studio@gmail.com">moonlight.craft.studio@gmail.com</a></p>
+    <p class="mini">© 2026 MOONLIGHT CRAFT · <span class="ko" lang="ko">글꼴</span><span class="en" lang="en">Fonts</span><span class="ja" lang="ja">フォント</span>: <a href="../assets/fonts/Galmuri_OFL_License.txt">Galmuri</a>, <a href="../assets/fonts/Jua_OFL_License.txt">Jua</a>, <a href="../assets/fonts/DotGothic16_OFL_License.txt">DotGothic16</a>, <a href="../assets/fonts/MPLUSRounded1c_OFL_License.txt">M PLUS Rounded 1c</a> (SIL OFL 1.1)</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement, buttons = document.querySelectorAll('.lang button');
+  function show(l) {
+    root.setAttribute('data-l', l);
+    root.lang = l;
+    if (window.MC_TITLES && MC_TITLES[l]) document.title = MC_TITLES[l];
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-set') === l)); });
+    document.querySelectorAll('video').forEach(function (v) { v.pause(); });
+    // links between the home and the game pages carry the language along
+    document.querySelectorAll('a[data-nav]').forEach(function (a) { a.setAttribute('href', a.getAttribute('data-nav') + '?lang=' + l); });
+  }
+  show(root.getAttribute('data-l'));
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var l = b.getAttribute('data-set');
+      show(l);
+      try { localStorage.setItem('mc-lang', l); } catch (e) {}
+    });
+  });
+})();
+</script>
+</body>
+</html>

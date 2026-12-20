@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="ko" data-l="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>좀비 컬러 디펜스 | MOONLIGHT CRAFT</title>
+<meta name="description" content="물감총으로 같은 색 젤리를 터뜨려 갇힌 이웃을 구하고 동네를 되살리는 컬러 퍼즐, 좀비 컬러 디펜스. Google Play와 App Store에 나왔어요.">
+<meta name="theme-color" content="#1c133a">
+<link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="alternate" hreflang="ko" href="https://moonlightcraftstudio-hub.github.io/zombie-color-defense/?lang=ko">
+<link rel="alternate" hreflang="en" href="https://moonlightcraftstudio-hub.github.io/zombie-color-defense/?lang=en">
+<link rel="alternate" hreflang="ja" href="https://moonlightcraftstudio-hub.github.io/zombie-color-defense/?lang=ja">
+<link rel="alternate" hreflang="x-default" href="https://moonlightcraftstudio-hub.github.io/zombie-color-defense/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MOONLIGHT CRAFT">
+<meta property="og:title" content="좀비 컬러 디펜스 | MOONLIGHT CRAFT">
+<meta property="og:description" content="물감총으로 젤리를 터뜨려 이웃을 구하는 컬러 퍼즐. A color puzzle: splash paint on jellies and rescue the neighbors. ペンキガンでゼリーを割ってご近所さんを助けるカラーパズル。">
+<meta property="og:url" content="https://moonlightcraftstudio-hub.github.io/zombie-color-defense/">
+<meta property="og:image" content="https://moonlightcraftstudio-hub.github.io/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../assets/fonts/galmuri11-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=20261220">
+<script>
+(function () {
+  var q = null, s = null;
+  try { q = new URLSearchParams(location.search).get('lang'); s = localStorage.getItem('mc-lang'); } catch (e) {}
+  var ok = ['ko', 'en', 'ja'], n = (navigator.language || 'ko').toLowerCase();
+  var l = ok.indexOf(q) >= 0 ? q : ok.indexOf(s) >= 0 ? s
+    : n.indexOf('ko') === 0 ? 'ko' : n.indexOf('ja') === 0 ? 'ja' : 'en';
+  document.documentElement.setAttribute('data-l', l);
+  document.documentElement.lang = l;
+  window.MC_TITLES = { ko: '좀비 컬러 디펜스 | MOONLIGHT CRAFT', en: 'Zombie Color Defense | MOONLIGHT CRAFT', ja: 'ゾンビカラーディフェンス | MOONLIGHT CRAFT' };
+})();
+</script>
+</head>
+<body>
+
+<header class="sky sky-slim">
+  <div class="stars" aria-hidden="true"></div>
+  <div class="stars2" aria-hidden="true"></div>
+  <div class="moon" aria-hidden="true"></div>
+  <div class="wrap bar">
+    <a class="home" href="../" data-nav="../" aria-label="MOONLIGHT CRAFT">← MOONLIGHT CRAFT</a>
+    <div class="lang" role="group" aria-label="언어 · Language · 言語">
+      <button type="button" id="l-ko" data-set="ko" aria-pressed="true">한국어</button>
+      <button type="button" id="l-en" data-set="en" aria-pressed="false">EN</button>
+      <button type="button" id="l-ja" data-set="ja" aria-pressed="false">日本語</button>
+    </div>
+  </div>
+  <div class="gap" aria-hidden="true"></div>
+  <div class="skyline" aria-hidden="true"></div>
+</header>
+
+<div class="street" aria-hidden="true">
+  <div class="shops">
+    <i class="shop" style="--n:2;--o:7"></i><i class="shop" style="--n:3;--o:6"></i><i class="shop" style="--n:4;--o:5"></i><i class="shop" style="--n:5;--o:4"></i><i class="shop" style="--n:0;--o:3"></i>
+    <i class="shop" style="--n:1;--o:2"></i><i class="shop" style="--n:2;--o:1"></i><i class="shop" style="--n:3;--o:0"></i><i class="shop" style="--n:4;--o:1"></i><i class="shop" style="--n:5;--o:2"></i>
+    <i class="shop" style="--n:0;--o:3"></i><i class="shop" style="--n:1;--o:4"></i><i class="shop" style="--n:2;--o:5"></i><i class="shop" style="--n:3;--o:6"></i><i class="shop" style="--n:4;--o:7"></i>
+  </div>
+  <div class="cast">
+    <i class="hero" style="--r:0;--p:0"></i><i class="hero" style="--r:1;--p:0"></i><i class="hero" style="--r:2;--p:0"></i><i class="hero" style="--r:3;--p:0"></i><i class="hero" style="--r:4;--p:0"></i><i class="hero" style="--r:5;--p:1"></i>
+  </div>
+</div>
+
+<main class="game" id="zombie-color-defense">
+  <div class="wrap game-grid">
+    <div class="about">
+      <p class="eyebrow ko" lang="ko">새로 나온 게임</p>
+      <p class="eyebrow en" lang="en">Just out of the workshop</p>
+      <p class="eyebrow ja" lang="ja">新作ゲーム</p>
+      <h2>
+        <img class="logo ko" lang="ko" src="../assets/zcd_logo.webp" width="640" height="385" alt="좀비 컬러 디펜스">
+        <span class="word en" lang="en"><span style="color:#62d96b">ZOMBIE</span><br><span style="color:var(--red)">CO</span><span style="color:var(--sun)">LOR</span> <span style="color:var(--blue)">DE</span><span style="color:var(--violet)">FE</span><span style="color:var(--red)">NSE</span></span>
+        <span class="word ja" lang="ja"><span style="color:#62d96b">ゾンビ</span><br><span class="nw"><span style="color:var(--red)">カ</span><span style="color:var(--sun)">ラー</span></span><wbr><span class="nw"><span style="color:var(--blue)">ディ</span><span style="color:var(--violet)">フェ</span><span style="color:var(--red)">ンス</span></span></span>
+      </h2>
+      <p class="tag ko" lang="ko">물감총으로 같은 색 젤리를 터뜨려 갇힌 이웃을 구하고, 동네를 되살리는 컬러 퍼즐이에요.</p>
+      <p class="tag en" lang="en">Splash paint on same-color jellies, rescue the neighbors and revive your town.</p>
+      <p class="tag ja" lang="ja">ペンキガンで同じ色のゼリーを割って、閉じこめられたご近所さんを助け、町をよみがえらせるカラーパズルです。</p>
+      <p class="story ko" lang="ko">아무도 다치지 않아요. 젤리에서 풀려난 이웃들은 잠옷 차림으로 집에 돌아간답니다.</p>
+      <p class="story en" lang="en">Nobody gets hurt. Neighbors rescued from their jelly shells simply walk home in their pajamas.</p>
+      <p class="story ja" lang="ja">だれもけがをしません。ゼリーから出られたご近所さんは、パジャマ姿で家に帰っていきます。</p>
+      <ul class="facts ko" lang="ko">
+        <li style="--c:#62d96b">500개 레벨, 아홉 시즌과 500화 노을 라디오 이야기 (3부 “바다 건너 배달” 시작)</li>
+        <li style="--c:var(--red)">10레벨마다 기다리는 보스 젤리 50마리, 보스마다 다른 기술</li>
+        <li style="--c:#4fd1c5">시즌 8 “보름달 배달”과 시즌 9 “고래 우표 배달”: 붙은 같은 색 젤리까지 함께 터뜨리는 물뿌리개 대원, 맞히면 안의 젤리가 튀어나오는 택배 상자 젤리, 두 시즌의 오프닝 영상</li>
+        <li style="--c:var(--sun)">20레벨부터 열리는 도전: 오늘의 판, 대결 길, 끝없는 구조, 이번 주 경주</li>
+        <li style="--c:var(--blue)">동네 게임센터의 열린 방에서 친구 최대 4명과 대결, 둘이 함께 구조 (베타)</li>
+        <li style="--c:#ff7fbf">게임센터의 젤리 뽑기와 젤리 쌓기: 솜씨로 집어 젤리 카드 97장을 모으고, 젤리를 높이 쌓아 메달을 받아요</li>
+        <li style="--c:var(--violet)">구한 이웃이 모여 사는 우리 동네: 벽돌로 가게를 짓고, 개업 잔치를 열고, 신상품을 만들어요</li>
+        <li style="--c:#ff9f6b">지은 가게의 주인이 판에 함께 와서 특기로 도와요</li>
+        <li style="--c:#c3e88d">졌을 때는 진 이유에 맞는 아이템과 쓰는 법을 알려 줘요</li>
+        <li style="--c:#7fd6ff">휴대폰을 바꿔도 기기 백업으로 진행을 이어 가요</li>
+      </ul>
+      <ul class="facts en" lang="en">
+        <li style="--c:#62d96b">500 levels in nine seasons, and the 500-episode Dusk Radio comic (part three, “Delivery Across the Sea”, has begun)</li>
+        <li style="--c:var(--red)">50 boss jellies, one every 10 levels, each with its own move</li>
+        <li style="--c:#4fd1c5">Seasons 8 and 9, “Full Moon Delivery” and “Whale Stamp Delivery”: a sprinkler that pops the same-color jellies touching its target, boxed jellies that let more jellies out, and an opening video for each</li>
+        <li style="--c:var(--sun)">Challenges from level 20: a daily level, the Versus Road, Endless Rescue and a weekly race</li>
+        <li style="--c:var(--blue)">Versus with up to 4 friends in the town's game center, co-op rescue for two (beta)</li>
+        <li style="--c:#ff7fbf">The game center's Jelly Claw and Jelly Stack: grab by skill to collect 97 jelly cards, and stack jellies high for medals</li>
+        <li style="--c:var(--violet)">A town of the neighbors you save: build shops with bricks, throw opening parties, make new products</li>
+        <li style="--c:#ff9f6b">The owners of the places you build come along and help in levels</li>
+        <li style="--c:#c3e88d">Lose a level and the game names the item that would help, and how to use it</li>
+        <li style="--c:#7fd6ff">Change phones and keep going: device backup carries your progress</li>
+      </ul>
+      <ul class="facts ja" lang="ja">
+        <li style="--c:#62d96b">500ステージ、9つのシーズンと夕焼けラジオのマンガ500話（第3部「海の向こうへの配達」開始）</li>
+        <li style="--c:var(--red)">10ステージごとに待つボスゼリー50体、ボスごとに違う技</li>
+        <li style="--c:#4fd1c5">シーズン8「満月の配達」とシーズン9「クジラ切手の配達」：くっついた同じ色のゼリーまで一緒に割るじょうろ隊員、割ると中のゼリーが飛び出す箱入りゼリー、2つのシーズンのオープニング動画</li>
+        <li style="--c:var(--sun)">20ステージから開くチャレンジ：今日のステージ、対戦ロード、エンドレス救出、今週のレース</li>
+        <li style="--c:var(--blue)">町のゲームセンターで友だちと最大4人の対戦、2人での協力救出（ベータ）</li>
+        <li style="--c:#ff7fbf">ゲームセンターのゼリークレーンとゼリー積み：腕前で取ってゼリーカード97枚を集め、ゼリーを高く積んでメダルをもらいます</li>
+        <li style="--c:var(--violet)">助けたご近所さんが暮らす、ぼくらの町：レンガでお店を建て、開店パーティーを開き、新商品を作ります</li>
+        <li style="--c:#ff9f6b">建てたお店の店主がステージに一緒に来て、特技で手伝ってくれます</li>
+        <li style="--c:#c3e88d">負けたときは、負けた理由に合うアイテムと使い方を教えてくれます</li>
+        <li style="--c:#7fd6ff">機種変更しても、端末のバックアップで進行状況を引き継げます</li>
+      </ul>
+      <div class="note">
+        <h3 class="ko" lang="ko">약속</h3>
+        <h3 class="en" lang="en">Our promise</h3>
+        <ul class="ko" lang="ko">
+          <li>하트 제한이 없어요.</li>
+          <li>확률형 뽑기가 없어요. 젤리 뽑기도 솜씨로 집어요.</li>
+          <li>모든 판은 아이템 없이 깰 수 있어요.</li>
+            <li>코인과 도구, 뽑기 동전은 돈으로 팔지 않아요.</li>
+        </ul>
+        <ul class="en" lang="en">
+          <li>No lives or energy.</li>
+          <li>No loot boxes: the claw is a skill game.</li>
+          <li>Every level can be cleared without items.</li>
+            <li>Coins, items and claw coins are never sold for money.</li>
+        </ul>
+        <h3 class="ja" lang="ja">お約束</h3>
+        <ul class="ja" lang="ja">
+          <li>ハート（スタミナ）制限はありません。</li>
+          <li>ガチャはありません。ゼリークレーンも腕前で取るゲームです。</li>
+          <li>どのステージもアイテムなしでクリアできます。</li>
+          <li>コインとアイテム、クレーンコインは販売しません。</li>
+        </ul>
+        <small class="ko" lang="ko">전체이용가예요. 광고와 인앱 구매(광고 제거)가 있어요.</small>
+        <small class="en" lang="en">Rated for all ages. Contains ads and an in-app purchase (Remove Ads).</small>
+        <small class="ja" lang="ja">全年齢向けです。広告とアプリ内課金（広告削除）あり。</small>
+      </div>
+      <p class="status ko" lang="ko">2026년 11월 27일 Google Play, 12월 2일 App&nbsp;Store에 정식&nbsp;출시했어요. 12월부터 일본 · 캐나다 · 호주 · 뉴질랜드 · 싱가포르 · 홍콩에서도 받을 수 있어요. 12월 6일부터 아이패드에서도 큰&nbsp;화면으로 즐길 수 있어요.</p>
+      <p class="status en" lang="en">Launched in Korea on Google Play (27&nbsp;November&nbsp;2026) and the App&nbsp;Store (2&nbsp;December&nbsp;2026), and since December in Japan, Canada, Australia, New&nbsp;Zealand, Singapore and Hong&nbsp;Kong too. Since 6&nbsp;December it runs on iPad as well, filling the big&nbsp;screen.</p>
+      <p class="status ja" lang="ja">2026年11月に韓国で配信を開始し、12月からは日本の Google&nbsp;Play と App&nbsp;Store でも遊べます。12月6日から <span class="nw">iPad の大きな画面</span>にも対応しました。</p>
+      <div class="actions">
+        <a class="btn go ko" lang="ko" href="https://play.google.com/store/apps/details?id=com.moonlightcraft.zombiecolordefense&amp;hl=ko">Google Play에서 받기</a>
+        <a class="btn go en" lang="en" href="https://play.google.com/store/apps/details?id=com.moonlightcraft.zombiecolordefense&amp;hl=en">Get it on Google Play</a>
+        <a class="btn go ko" lang="ko" href="https://apps.apple.com/kr/app/id6841274161">App Store에서 받기</a>
+        <a class="btn go en" lang="en" href="https://apps.apple.com/kr/app/id6841274161">Download on the App Store</a>
+        <a class="ko" lang="ko" href="privacy/">개인정보처리방침</a>
+        <a class="en" lang="en" href="privacy/">Privacy Policy</a>
+        <a class="btn go ja" lang="ja" href="https://play.google.com/store/apps/details?id=com.moonlightcraft.zombiecolordefense&amp;hl=ja">Google Play で手に入れよう</a>
+        <a class="btn go ja" lang="ja" href="https://apps.apple.com/jp/app/id6841274161">App Store からダウンロード</a>
+        <a class="ja" lang="ja" href="privacy/#ja">プライバシーポリシー</a>
+      </div>
+    </div>
+    <div class="shots" tabindex="0" role="group" aria-label="게임 화면 · Screenshots · ゲーム画面">
+      <figure class="shot s1"><img class="ko" lang="ko" src="../assets/shot_ko_rescue.webp?v=20261210" width="540" height="960" loading="lazy" alt="젤리에 갇힌 이웃을 구하는 판 화면"><img class="en" lang="en" src="../assets/shot_en_rescue.webp?v=20261210" width="540" height="960" loading="lazy" alt="A level: rescuing neighbors stuck in jelly"><img class="ja" lang="ja" src="../assets/shot_ja_rescue.webp?v=20261205" width="540" height="960" loading="lazy" alt="ゼリーに閉じこめられたご近所さんを助けるステージ"></figure>
+      <figure class="shot s2"><img class="ko" lang="ko" src="../assets/shot_ko_season.webp?v=20261210" width="540" height="960" loading="lazy" alt="바다 건너 항구 도시로 가는 새 시즌의 판 화면"><img class="en" lang="en" src="../assets/shot_en_season.webp?v=20261210" width="540" height="960" loading="lazy" alt="A level from the new season across the sea"><img class="ja" lang="ja" src="../assets/shot_ja_season.webp?v=20261210" width="540" height="960" loading="lazy" alt="海の向こうの港町へ向かう新シーズンのステージ"></figure>
+      <figure class="shot s3"><img class="ko" lang="ko" src="../assets/shot_ko_boss.webp?v=20261210" width="540" height="960" loading="lazy" alt="보름달 젤리 보스가 나오는 보스 판"><img class="en" lang="en" src="../assets/shot_en_boss.webp?v=20261210" width="540" height="960" loading="lazy" alt="A boss level with the full-moon jelly"><img class="ja" lang="ja" src="../assets/shot_ja_boss.webp?v=20261210" width="540" height="960" loading="lazy" alt="満月ゼリーのボスが登場するボスステージ"></figure>
+      <figure class="shot s4"><img class="ko" lang="ko" src="../assets/shot_ko_village.webp?v=20261210" width="540" height="960" loading="lazy" alt="들판 마을과 바다 건너 항구 도시, 되살릴 이웃 마을 목록"><img class="en" lang="en" src="../assets/shot_en_village.webp?v=20261210" width="540" height="960" loading="lazy" alt="Villages to bring back: the field village and the harbor town across the sea"><img class="ja" lang="ja" src="../assets/shot_ja_village.webp?v=20261210" width="540" height="960" loading="lazy" alt="よみがえらせるとなり町：野原の町と海の向こうの港町"></figure>
+    </div>
+  </div>
+
+  <section class="wrap reel">
+    <h3 class="ko" lang="ko">30초로 보기</h3>
+    <h3 class="en" lang="en">See it in 30 seconds</h3>
+    <h3 class="ja" lang="ja">30秒で見る</h3>
+    <video class="ko" lang="ko" controls playsinline preload="none" poster="../assets/promo_ko.webp?v=20261210" aria-label="좀비 컬러 디펜스 홍보 영상"><source src="../assets/promo_ko.mp4?v=20261210" type="video/mp4"></video>
+    <video class="en" lang="en" controls playsinline preload="none" poster="../assets/promo_en.webp?v=20261210" aria-label="Zombie Color Defense trailer"><source src="../assets/promo_en.mp4?v=20261210" type="video/mp4"></video>
+    <video class="ja" lang="ja" controls playsinline preload="none" poster="../assets/promo_ja.webp?v=20261210" aria-label="ゾンビカラーディフェンス 紹介動画"><source src="../assets/promo_ja.mp4?v=20261210" type="video/mp4"></video>
+  </section>
+
+  <section class="wrap town">
+    <h3 class="ko" lang="ko">구한 이웃이 모여 사는 우리 동네</h3>
+    <h3 class="en" lang="en">A town for everyone you rescue</h3>
+    <h3 class="ja" lang="ja">助けたご近所さんが暮らす、ぼくらの町</h3>
+    <p class="ko" lang="ko">구한 이웃은 도감에 모이고 동네로 이사 와요. 판에서 모은 벽돌로 가게와 공공 건물을 지으면 주인이 돌아와 다시 문을 열어요. 동네의 하루는 휴대폰 시계를 따라 아침부터 밤까지 흘러가요.</p>
+    <p class="en" lang="en">Everyone you rescue joins your album and moves into the town. Build shops and public places with the bricks you earn in levels, and their owners come back to open the doors again. The town's day follows your phone's clock, from morning till late at night.</p>
+    <p class="ja" lang="ja">助けたご近所さんは図鑑に集まり、町に引っ越してきます。ステージで集めたレンガでお店や公共の建物を建てると、店主が戻ってきてまたお店を開きます。町の一日はスマホの時計に合わせて、朝から夜まで流れます。</p>
+    <ul class="life ko" lang="ko">
+      <li>낮에는 이웃들이 산책하고 장을 보고, 밤에는 창문 불이 하나씩 꺼지며 잠들어요.</li>
+      <li>비가 오면 우산을 쓰고, 눈이 오면 눈사람을 만들고 눈싸움을 해요.</li>
+      <li>봄꽃과 텃밭, 단풍, 겨울 눈밭까지 계절마다 동네가 달라져요.</li>
+      <li>가게마다 하루 손님과 단골이 생기고, 이웃과 함께 신상품을 만들어 맛보기 점수를 받아요.</li>
+      <li>광장을 장식으로 꾸미고, 마을 등급이 오를수록 동네가 넓어져요.</li>
+      <li>가게 안에서는 주인이 빵을 굽고, 손님이 줄을 서서 사고 먹어요.</li>
+      <li>다섯 동네 대항전과 월요일 마을 신문, 가게 앞 보급 상자가 기다려요.</li>
+            <li>강 건너·산 너머·바닷가·들판 이웃 마을과 바다 건너 항구 도시를 되살리면 그곳 사람들이 판을 돕고 특산물을 보내요.</li>
+            <li>동네 게임센터에서 친구와 대결하고 함께 구조해요.</li>
+    </ul>
+    <ul class="life en" lang="en">
+      <li>By day neighbors stroll and shop; at night the windows go dark one by one.</li>
+      <li>Umbrellas come out in the rain, and snow brings snowmen and snowball fights.</li>
+      <li>Spring blossom and gardens, autumn leaves and winter snow change the town.</li>
+      <li>Every shop has its daily guests and regulars, and makes new products with your neighbors for a taste test.</li>
+      <li>Decorate the plaza, and watch the town spread as its grade goes up.</li>
+      <li>Inside, the owners bake and serve while customers queue, buy and eat.</li>
+      <li>Street contests, a Monday paper and supply crates at the shop doors.</li>
+            <li>Revive the villages across the river, over the hills, by the sea and in the fields, and the harbor town across the sea: their people help you and send local goods.</li>
+            <li>Meet friends in the town's game center for versus and co-op.</li>
+    </ul>
+    <ul class="life ja" lang="ja">
+      <li>昼はご近所さんが散歩や買い物をし、夜は窓の明かりがひとつずつ消えて眠りにつきます。</li>
+      <li>雨の日は傘をさし、雪の日は雪だるまを作って雪合戦をします。</li>
+      <li>春の花と家庭菜園、紅葉、冬の雪景色まで、季節ごとに町が変わります。</li>
+      <li>お店ごとに一日のお客さんと常連さんができ、ご近所さんと新商品を作って試食会の点数をもらいます。</li>
+      <li>広場を飾りつけ、町のランクが上がるほど町が広がります。</li>
+      <li>お店の中では店主がパンを焼き、お客さんが列に並んで買って食べます。</li>
+      <li>5つの町内が競う町内対抗戦、月曜日の町新聞、お店の前の補給箱が待っています。</li>
+      <li>川向こう・山の向こう・海辺・野原のとなり町と海の向こうの港町をよみがえらせると、そこの人たちがステージを手伝い、特産品を送ってくれます。</li>
+      <li>町のゲームセンターで、友だちと対戦したり、いっしょに救出したりできます。</li>
+    </ul>
+    <div class="days" tabindex="0" role="group" aria-label="우리 동네 · The town · ぼくらの町">
+      <figure class="day"><img src="../assets/town_day.webp?v=20261110" width="600" height="1054" loading="lazy" alt=""><figcaption><span class="ko" lang="ko">맑은 낮</span><span class="en" lang="en">A clear day</span><span class="ja" lang="ja">晴れた昼</span></figcaption></figure>
+      <figure class="day"><img src="../assets/town_rain.webp?v=20261110" width="600" height="1054" loading="lazy" alt=""><figcaption><span class="ko" lang="ko">비 오는 날</span><span class="en" lang="en">Rain</span><span class="ja" lang="ja">雨の日</span></figcaption></figure>
+      <figure class="day"><img src="../assets/town_snow.webp?v=20261110" width="600" height="1054" loading="lazy" alt=""><figcaption><span class="ko" lang="ko">눈 오는 날</span><span class="en" lang="en">Snow</span><span class="ja" lang="ja">雪の日</span></figcaption></figure>
+      <figure class="day"><img src="../assets/town_night.webp?v=20261110" width="600" height="1054" loading="lazy" alt=""><figcaption><span class="ko" lang="ko">밤</span><span class="en" lang="en">Night</span><span class="ja" lang="ja">夜</span></figcaption></figure>
+      <figure class="day"><img src="../assets/town_spring.webp?v=20261110" width="600" height="1054" loading="lazy" alt=""><figcaption><span class="ko" lang="ko">봄</span><span class="en" lang="en">Spring</span><span class="ja" lang="ja">春</span></figcaption></figure>
+      <figure class="day"><img src="../assets/town_autumn.webp?v=20261110" width="600" height="1054" loading="lazy" alt=""><figcaption><span class="ko" lang="ko">가을</span><span class="en" lang="en">Autumn</span><span class="ja" lang="ja">秋</span></figcaption></figure>
+    </div>
+    <div class="crowd" aria-hidden="true">
+      <i class="face" style="--x:0;--y:0"></i><i class="face" style="--x:1;--y:0"></i><i class="face" style="--x:2;--y:0"></i><i class="face" style="--x:3;--y:0"></i><i class="face" style="--x:4;--y:0"></i><i class="face" style="--x:5;--y:0"></i>
+      <i class="face" style="--x:0;--y:1"></i><i class="face" style="--x:1;--y:1"></i><i class="face" style="--x:2;--y:1"></i><i class="face" style="--x:3;--y:1"></i><i class="face" style="--x:4;--y:1"></i><i class="face" style="--x:5;--y:1"></i>
+      <i class="face" style="--x:0;--y:2"></i><i class="face" style="--x:1;--y:2"></i><i class="face" style="--x:2;--y:2"></i><i class="face" style="--x:3;--y:2"></i><i class="face" style="--x:4;--y:2"></i><i class="face" style="--x:5;--y:2"></i>
+    </div>
+  </section>
+</main>
+
+<div class="wrap back"><a class="btn blue" href="../" data-nav="../"><span class="ko" lang="ko">← 모든 게임 보기</span><span class="en" lang="en">← All games</span><span class="ja" lang="ja">← すべてのゲーム</span></a></div>
+
+<footer>
+  <div class="wrap foot">
+    <p class="foot-name">MOONLIGHT CRAFT</p>
+    <p><span class="ko" lang="ko">문의</span><span class="en" lang="en">Contact</span><span class="ja" lang="ja">お問い合わせ</span>: <a href="mailto:moonlight.craft.studio@gmail.com">moonlight.craft.studio@gmail.com</a></p>
+    <p class="mini">© 2026 MOONLIGHT CRAFT · <span class="ko" lang="ko">글꼴</span><span class="en" lang="en">Fonts</span><span class="ja" lang="ja">フォント</span>: <a href="../assets/fonts/Galmuri_OFL_License.txt">Galmuri</a>, <a href="../assets/fonts/Jua_OFL_License.txt">Jua</a>, <a href="../assets/fonts/DotGothic16_OFL_License.txt">DotGothic16</a>, <a href="../assets/fonts/MPLUSRounded1c_OFL_License.txt">M PLUS Rounded 1c</a> (SIL OFL 1.1)</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement, buttons = document.querySelectorAll('.lang button');
+  function show(l) {
+    root.setAttribute('data-l', l);
+    root.lang = l;
+    if (window.MC_TITLES && MC_TITLES[l]) document.title = MC_TITLES[l];
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-set') === l)); });
+    document.querySelectorAll('video').forEach(function (v) { v.pause(); });
+    // links between the home and the game pages carry the language along
+    document.querySelectorAll('a[data-nav]').forEach(function (a) { a.setAttribute('href', a.getAttribute('data-nav') + '?lang=' + l); });
+  }
+  show(root.getAttribute('data-l'));
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var l = b.getAttribute('data-set');
+      show(l);
+      try { localStorage.setItem('mc-lang', l); } catch (e) {}
+    });
+  });
+})();
+</script>
+</body>
+</html>

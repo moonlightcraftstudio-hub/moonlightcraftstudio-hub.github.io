@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>MOONLIGHT CRAFT</title>
-<meta name="description" content="달빛 아래에서 작은 게임을 만드는 MOONLIGHT CRAFT. Google Play와 App Store에 나온 좀비 컬러 디펜스와 만들고 있는 밑장, 곧 나오는 어서옵쇼를 소개합니다.">
+<meta name="description" content="달빛 아래에서 작은 게임을 만드는 MOONLIGHT CRAFT. Google Play와 App Store에 나온 좀비 컬러 디펜스와 만들고 있는 눈싸움 대작전, 어서옵쇼, 밑장을 소개합니다.">
 <meta name="theme-color" content="#1c133a">
 <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -22,8 +22,12 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="assets/fonts/galmuri11-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=20261220">
 <script>
 (function () {
+  var games = { 'zombie-color-defense': 1, 'mitjang': 1, 'eoseoopsyo': 1, 'snowball-battle': 1 };
+  var h = (location.hash || '').slice(1);
+  if (Object.prototype.hasOwnProperty.call(games, h)) { location.replace(h + '/' + location.search); return; }
   var q = null, s = null;
   try { q = new URLSearchParams(location.search).get('lang'); s = localStorage.getItem('mc-lang'); } catch (e) {}
   var ok = ['ko', 'en', 'ja'], n = (navigator.language || 'ko').toLowerCase();
@@ -31,224 +35,9 @@
     : n.indexOf('ko') === 0 ? 'ko' : n.indexOf('ja') === 0 ? 'ja' : 'en';
   document.documentElement.setAttribute('data-l', l);
   document.documentElement.lang = l;
+  window.MC_TITLES = { ko: 'MOONLIGHT CRAFT', en: 'MOONLIGHT CRAFT', ja: 'MOONLIGHT CRAFT' };
 })();
 </script>
-<style>
-/* Layout: one long night scene. The sky holds the studio's ident, the street holds the game's town, and the game sits on that street. */
-@font-face { font-family: "Galmuri11"; src: url(assets/fonts/galmuri11-bold.woff2) format("woff2"); font-weight: 700; font-display: swap; }
-@font-face { font-family: "Jua ZCD"; src: url(assets/fonts/jua-zcd.woff2) format("woff2"); font-display: swap; }
-/* Japanese: the game's own fallbacks (DotGothic16 behind Galmuri, M PLUS Rounded 1c behind Jua), cut to the page's Japanese letters only and limited to the Japanese ranges,
-   so Latin, digits, spaces and Hangul always come from where they did before and the two Japanese files load only where Japanese shows. */
-@font-face { font-family: "DotGothic16 MC"; src: url(assets/fonts/dotgothic16-ja.woff2) format("woff2"); font-weight: 400 700; unicode-range: U+3000-30FF, U+3400-9FFF, U+FF00-FFEF; font-display: swap; }
-@font-face { font-family: "M PLUS Rounded 1c MC"; src: url(assets/fonts/mplus-rounded1c-ja.woff2) format("woff2"); font-weight: 400 700; unicode-range: U+3000-30FF, U+3400-9FFF, U+FF00-FFEF; font-display: swap; }
-:root {
-  color-scheme: dark;
-  --sky-top: #1c133a;
-  --plum: #4c2662;
-  --dusk: #8b3f6e;
-  --rose: #d4656c;
-  --glow: #f09a6b;
-  --roof: #2f1d44;
-  --street: #1e1530;
-  --kerb: #3c2c5c;
-  --gold: #fff1a8;
-  --sun: #ffc72a;
-  --navy: #1b2a44;
-  --lilac: #c9bce6;
-  --text: #f3edff;
-  --cream: #fff6e3;
-  --ink: #2a1f46;
-  --green: #16bb77;
-  --green-hi: #35e296;
-  --green-lo: #0c8a56;
-  --grey: #cfc9dd;
-  --grey-lo: #9d95b3;
-  --red: #ff6b6b;
-  --blue: #5aa9ff;
-  --violet: #b083ff;
-  --pixel: "Galmuri11", "DotGothic16 MC", "Apple SD Gothic Neo", "Noto Sans KR", monospace;
-  --body: "Jua ZCD", "M PLUS Rounded 1c MC", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
-  --px: 3;
-  --shop: clamp(72px, 10.32vw, 132px);
-  --hero: clamp(56px, 10.32vw, 132px);
-}
-* { box-sizing: border-box; }
-html, body { margin: 0; }
-body { background: var(--street); color: var(--text); font: 400 18px/1.65 var(--body); word-break: keep-all; overflow-wrap: break-word; -webkit-text-size-adjust: 100%; }
-html[data-l="ko"] .en, html[data-l="ko"] .ja, html[data-l="en"] .ko, html[data-l="en"] .ja, html[data-l="ja"] .ko, html[data-l="ja"] .en { display: none !important; }
-html[data-l="ja"] {
-  --pixel: "Galmuri11", "DotGothic16 MC", "Hiragino Sans", "Noto Sans JP", monospace;
-  --body: "Jua ZCD", "M PLUS Rounded 1c MC", "Hiragino Maru Gothic ProN", "Hiragino Sans", "Noto Sans JP", "Yu Gothic", sans-serif;
-}
-/* Japanese breaks between letters (keep-all would hold a whole sentence on one line), with the usual kinsoku,
-   no lone 「す。」 on a last line, and whole phrases where the browser can find them (Chrome) */
-html[data-l="ja"] body { word-break: normal; line-break: strict; text-wrap: pretty; }
-@supports (word-break: auto-phrase) { html[data-l="ja"] body { word-break: auto-phrase; } }
-.nw { white-space: nowrap; }
-i { display: block; font-style: normal; }
-a { color: var(--gold); text-underline-offset: 3px; }
-a:hover { color: #fff; }
-:focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; border-radius: 4px; }
-.wrap { width: 100%; max-width: 1120px; margin-inline: auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
-
-/* ---------- sky ---------- */
-.sky { position: relative; overflow: hidden; background: linear-gradient(to bottom, var(--sky-top) 0, #2a1846 26%, var(--plum) 54%, var(--dusk) 76%, var(--rose) 91%, var(--glow) 100%); }
-.stars, .stars2 { position: absolute; inset: 0; image-rendering: pixelated; -webkit-mask-image: linear-gradient(#000 45%, transparent 78%); mask-image: linear-gradient(#000 45%, transparent 78%); }
-.stars { background: url(assets/stars.png) 0 0 / 512px 512px; }
-.stars2 { background: url(assets/stars2.png) 90px 40px / 512px 512px; animation: twinkle 3.6s steps(3) infinite alternate; }
-@keyframes twinkle { from { opacity: .25; } to { opacity: 1; } }
-.moon { position: absolute; top: 28px; right: max(20px, 7vw); width: 120px; height: 120px; background: url(assets/moon.png) 0 0 / 100% 100%; image-rendering: pixelated; filter: drop-shadow(0 0 26px rgba(255, 233, 170, .45)); }
-.top { position: relative; display: flex; justify-content: flex-start; padding-top: max(18px, env(safe-area-inset-top, 0px)); }
-.lang { display: inline-flex; border: 2px solid rgba(255, 241, 168, .35); border-radius: 8px; overflow: hidden; }
-.lang button { appearance: none; border: 0; background: transparent; color: var(--lilac); font: 700 12px/1 var(--pixel); padding: 9px 12px; min-height: 36px; cursor: pointer; }
-.lang button[aria-pressed="true"] { background: var(--gold); color: var(--ink); }
-.ident { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 18px; padding-block: 34px 28px; }
-.emblem { position: relative; flex: none; width: calc(64px * var(--px)); height: calc(60px * var(--px)); background: url(assets/emblem.png) 0 0 / 100% 100%; image-rendering: pixelated; }
-.emblem::before { content: ""; position: absolute; inset: -22%; z-index: -1; background: radial-gradient(closest-side, rgba(155, 201, 224, .32), transparent); }
-.flame { position: absolute; top: calc(28px * var(--px)); width: calc(7px * var(--px)); height: calc(11px * var(--px)); background: url(assets/flame.png) 0 0 / 400% 100%; image-rendering: pixelated; animation: flame .62s steps(4) infinite; }
-.f1 { left: calc(7px * var(--px)); }
-.f2 { left: calc(51px * var(--px)); animation-delay: -.2s; }
-@keyframes flame { to { background-position: 133.34% 0; } }
-h1 { margin: 0; font: 700 48px/1.08 var(--pixel); color: var(--gold); text-shadow: 0 4px 0 var(--navy); letter-spacing: 0; }
-.studio { margin: 12px 0 0; font: 700 12px/1 var(--pixel); letter-spacing: .5em; color: var(--lilac); }
-.lead { margin: 18px 0 0; font-size: 21px; line-height: 1.5; color: #fff; text-shadow: 0 2px 0 rgba(27, 18, 50, .55); }
-.skyline { position: relative; height: 140px; background: url(assets/skyline.png) center bottom / 640px 140px repeat-x; image-rendering: pixelated; }
-
-/* ---------- street: the game's lobby, closed shops light up one by one ---------- */
-.street { position: relative; overflow: hidden; height: calc(var(--shop) + var(--hero) * .62); background: linear-gradient(to bottom, var(--roof) 0, var(--roof) var(--shop), var(--kerb) var(--shop), var(--kerb) calc(var(--shop) + 4px), #281c42 calc(var(--shop) + 4px), var(--street) 100%); }
-.shops { position: absolute; top: 0; left: 50%; display: flex; transform: translateX(-50%); }
-.shop { position: relative; flex: none; width: var(--shop); height: var(--shop); background: url(assets/shops.webp) calc(var(--n) * 20%) 100% / 600% 200%; }
-.shop::after { content: ""; position: absolute; inset: 0; background: url(assets/shops.webp) calc(var(--n) * 20%) 0 / 600% 200%; animation: on .3s steps(2) calc(.5s + var(--o) * .22s) both; }
-@keyframes on { from { opacity: 0; } to { opacity: 1; } }
-.cast { position: absolute; bottom: 0; left: 50%; display: flex; transform: translateX(-50%); }
-.hero { flex: none; width: var(--hero); height: var(--hero); background: url(assets/heroes.webp) calc(var(--p) * 33.3333%) calc(var(--r) * 20%) / 400% 600%; animation: bob 1.1s steps(2) calc(var(--r) * -.17s) infinite alternate; }
-@keyframes bob { to { transform: translateY(-3px); } }
-
-/* ---------- the game ---------- */
-.game { padding-block: 44px 20px; }
-.game-grid { display: grid; gap: 34px; }
-.about { min-width: 0; display: grid; gap: 18px; justify-items: start; }
-.eyebrow { margin: 0; font: 700 16px/1.3 var(--pixel); color: var(--sun); }
-h2 { margin: 0; line-height: 1; }
-.logo { display: block; width: min(100%, 340px); height: auto; }
-.word { display: block; font: 700 36px/1.2 var(--pixel); text-shadow: 0 3px 0 #120b22; }
-.tag { margin: 0; font-size: 21px; line-height: 1.5; color: #fff; max-width: 34em; }
-.story { margin: 0; color: var(--lilac); max-width: 34em; }
-.facts { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
-.facts li { display: flex; gap: 10px; align-items: baseline; }
-.facts li::before { content: ""; flex: none; width: 12px; height: 12px; border-radius: 3px; background: var(--c); box-shadow: inset 0 -3px 0 rgba(0, 0, 0, .22), inset 0 2px 0 rgba(255, 255, 255, .4); transform: translateY(1px); }
-.note { width: 100%; max-width: 460px; background: var(--cream); color: var(--ink); border-radius: 16px; padding: 0 18px 16px; box-shadow: 0 6px 0 #b9a98a; }
-.note h3 { margin: -14px auto 12px; width: fit-content; padding: 9px 22px; background: #33214f; color: var(--sun); font: 700 16px/1 var(--pixel); border-radius: 10px; box-shadow: 0 3px 0 #1a1030; }
-.note ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
-.note small { display: block; margin-top: 10px; font-size: 15px; color: #6a5d85; }
-.status { margin: 0; color: var(--lilac); max-width: 34em; }
-.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; }
-.btn { display: inline-block; padding: 14px 22px 17px; border-radius: 12px; font: 700 16px/1.1 var(--pixel); text-decoration: none; }
-.btn.off { background: linear-gradient(to bottom, #dfdaea 0 50%, var(--grey) 50% 100%); color: var(--ink); box-shadow: inset 0 -5px 0 var(--grey-lo); }
-/* the game's own green "go" button: the way forward, here to the store */
-.btn.go { background: linear-gradient(to bottom, var(--green-hi) 0 50%, var(--green) 50% 100%); color: var(--ink); box-shadow: inset 0 -5px 0 var(--green-lo), 0 4px 0 rgba(10, 6, 22, .45); transition: transform .08s, filter .08s; }
-.btn.go:hover { color: var(--ink); filter: brightness(1.08); }
-.btn.go:active { transform: translateY(2px); box-shadow: inset 0 -3px 0 var(--green-lo), 0 2px 0 rgba(10, 6, 22, .45); }
-
-/* screenshots: the feature graphic's tilted cards */
-.shots { min-width: 0; display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 8px 2px 16px; -webkit-overflow-scrolling: touch; }
-.shot { flex: none; width: min(68vw, 280px); margin: 0; scroll-snap-align: center; border: 6px solid var(--cream); border-radius: 18px; overflow: hidden; background: var(--sky-top); box-shadow: 0 10px 0 rgba(10, 6, 22, .55); }
-.shot img { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; }
-
-/* video */
-.reel { padding-block: 26px 10px; display: grid; gap: 14px; }
-.reel h3, .town h3 { margin: 0; font: 700 24px/1.25 var(--pixel); color: var(--gold); text-shadow: 0 3px 0 #120b22; }
-.reel video { display: block; width: 100%; max-width: 100%; aspect-ratio: 16 / 9; height: auto; background: #000; border: 6px solid var(--cream); border-radius: 18px; box-shadow: 0 10px 0 rgba(10, 6, 22, .55); }
-
-/* neighbours */
-.town { padding-block: 40px 30px; display: grid; gap: 10px; }
-.town p { margin: 0; color: var(--lilac); max-width: 34em; }
-.crowd { display: flex; overflow: hidden; margin-top: 8px; gap: 2px; border-bottom: 4px solid var(--kerb); }
-.life { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 6px; max-width: 40em; }
-.life li { position: relative; padding-left: 22px; }
-.life li::before { content: ""; position: absolute; left: 0; top: .55em; width: 10px; height: 10px; border-radius: 3px; background: var(--sun); box-shadow: inset 0 -3px 0 rgba(0, 0, 0, .22); }
-.days { min-width: 0; display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 14px 2px 16px; -webkit-overflow-scrolling: touch; }
-.day { flex: none; width: min(42vw, 200px); margin: 0; scroll-snap-align: start; }
-.day img { display: block; width: 100%; height: auto; aspect-ratio: 600 / 1054; border: 5px solid var(--cream); border-radius: 14px; background: var(--sky-top); box-shadow: 0 8px 0 rgba(10, 6, 22, .55); image-rendering: auto; }
-.day figcaption { margin-top: 12px; text-align: center; font: 700 14px/1.2 var(--pixel); color: var(--gold); }
-.face { flex: none; width: 76px; height: 76px; background: url(assets/neighbors.webp) calc(var(--x) * 20%) calc(var(--y) * 25%) / 600% 500%; }
-
-/* ---------- 밑장: the second game, a noir band under the town (its own colours: lamp gold, felt, the dealer's red) ---------- */
-.mj { background: linear-gradient(to bottom, #0b0808 0, #150e0d 40%, #0e0a0a 100%); border-top: 4px solid #3a1c18; color: #efe6d6; padding-block: 0 34px; }
-.mj-banner { max-width: 1120px; margin-inline: auto; }
-.mj-banner img { display: block; width: 100%; height: auto; aspect-ratio: 1024 / 500; }
-.mj .game-grid { padding-block: 38px 10px; }
-.mj .eyebrow { color: #e8c06c; }
-.mj .logo { width: min(100%, 320px); }
-.mj .tag { color: #fff4e0; }
-.mj .story { color: #c8b9a4; }
-.mj .facts li::before { border-radius: 2px; }
-.mj .note { background: #f1e6cd; color: #2a1c16; box-shadow: 0 6px 0 #6b4b2a; }
-.mj .note h3 { background: #3a1c18; color: #e8c06c; box-shadow: 0 3px 0 #1c0d0b; }
-.mj .note small { color: #6e5a48; }
-.mj .status { color: #c8b9a4; }
-.mj .shot { border-color: #d9b46a; background: #0e0a0a; }
-.mj .reel h3 { color: #e8c06c; }
-.mj .reel video { border-color: #d9b46a; }
-/* two cuts of the opening side by side: the webtoon and the live-action */
-.pair { display: grid; gap: 22px; }
-.pair figure { margin: 0; min-width: 0; }
-.pair figcaption { margin-top: 14px; text-align: center; font: 700 15px/1.2 var(--pixel); color: #e8c06c; }
-
-/* ---------- 어서옵쇼: the third game, a moonlit alley of eight shops (its own colours: night navy, lamp yellow, awning stripes) ---------- */
-.eo { background: linear-gradient(to bottom, #1d2140 0, #232a4d 45%, #1a1d36 100%); border-top: 4px solid #3b3566; color: #f4efe2; padding-block: 0 34px; }
-.eo-banner { max-width: 1120px; margin-inline: auto; background: #252a4a; }
-.eo-banner img { display: block; width: 100%; height: auto; aspect-ratio: 1024 / 500; image-rendering: pixelated; }
-.eo .game-grid { padding-block: 38px 10px; }
-.eo .eyebrow { color: #ffd76a; }
-.eo h2 { display: flex; align-items: center; gap: 16px; margin: 0; }
-.eo .icon { width: 84px; height: 84px; border-radius: 20px; image-rendering: pixelated; box-shadow: 0 5px 0 #11132a; }
-.eo .word { color: #ffd76a; text-shadow: 0 3px 0 #11132a; }
-.eo .word small { display: block; margin-top: 6px; font-size: 15px; color: #c9c3e6; text-shadow: none; }
-.eo .tag { color: #fff8e6; }
-.eo .story { color: #c9c3e6; }
-.eo .note { background: #fbf3dc; color: #24213d; box-shadow: 0 6px 0 #8d7a52; }
-.eo .note h3 { background: #2f3463; color: #ffd76a; box-shadow: 0 3px 0 #171a36; }
-.eo .note small { color: #5f5a7d; }
-.eo .status { color: #c9c3e6; }
-.eo .shot { border-color: #ffe9a8; background: #1a1d36; }
-
-footer { background: #150f24; padding-block: 28px max(28px, env(safe-area-inset-bottom, 0px)); }
-.foot { display: grid; gap: 14px; color: var(--lilac); font-size: 17px; }
-.foot p { margin: 0; }
-.foot .mini { font-size: 14px; color: #998cb8; }
-.foot-name { font: 700 16px/1.2 var(--pixel); color: var(--gold); }
-
-@media (min-width: 720px) {
-  :root { --px: 4; }
-  .ident { flex-direction: row; align-items: center; gap: 44px; padding-block: 30px 34px; }
-  h1 { font-size: 72px; text-shadow: 0 6px 0 var(--navy); }
-  .studio { font-size: 16px; }
-  .lead { font-size: 24px; }
-  .moon { width: 192px; height: 192px; top: 44px; }
-  .skyline { height: 210px; background-size: 960px 210px; }
-  .top { justify-content: flex-start; }
-  .word { font-size: 48px; }
-  .reel h3, .town h3 { font-size: 36px; }
-}
-@media (min-width: 1000px) {
-  .game { padding-block: 60px 20px; }
-  .game-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr); gap: 40px; align-items: center; }
-  .shots { display: block; position: relative; height: 620px; overflow: visible; padding: 0; }
-  .shot { position: absolute; width: 270px; }
-  .shot.s1 { left: 0; top: 74px; transform: rotate(-5deg); z-index: 1; }
-  .shot.s2 { left: calc(50% - 150px); top: 0; width: 300px; z-index: 2; }
-  .shot.s3 { right: 0; top: 74px; transform: rotate(5deg); z-index: 1; }
-  .shot.s4 { display: none; }
-  .reel { padding-block: 40px 10px; }
-  .pair { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 26px; }
-  .days { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); overflow: visible; }
-  .day { width: auto; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .stars2, .flame, .hero, .shop::after { animation: none; }
-}
-</style>
 </head>
 <body>
 
@@ -276,381 +65,83 @@ footer { background: #150f24; padding-block: 28px max(28px, env(safe-area-inset-
   <div class="skyline" aria-hidden="true"></div>
 </header>
 
-<div class="street" aria-hidden="true">
-  <div class="shops">
-    <i class="shop" style="--n:2;--o:7"></i><i class="shop" style="--n:3;--o:6"></i><i class="shop" style="--n:4;--o:5"></i><i class="shop" style="--n:5;--o:4"></i><i class="shop" style="--n:0;--o:3"></i>
-    <i class="shop" style="--n:1;--o:2"></i><i class="shop" style="--n:2;--o:1"></i><i class="shop" style="--n:3;--o:0"></i><i class="shop" style="--n:4;--o:1"></i><i class="shop" style="--n:5;--o:2"></i>
-    <i class="shop" style="--n:0;--o:3"></i><i class="shop" style="--n:1;--o:4"></i><i class="shop" style="--n:2;--o:5"></i><i class="shop" style="--n:3;--o:6"></i><i class="shop" style="--n:4;--o:7"></i>
-  </div>
-  <div class="cast">
-    <i class="hero" style="--r:0;--p:0"></i><i class="hero" style="--r:1;--p:0"></i><i class="hero" style="--r:2;--p:0"></i><i class="hero" style="--r:3;--p:0"></i><i class="hero" style="--r:4;--p:0"></i><i class="hero" style="--r:5;--p:1"></i>
-  </div>
-</div>
-
-<main class="game" id="zombie-color-defense">
-  <div class="wrap game-grid">
-    <div class="about">
-      <p class="eyebrow ko" lang="ko">새로 나온 게임</p>
-      <p class="eyebrow en" lang="en">Just out of the workshop</p>
-      <p class="eyebrow ja" lang="ja">新作ゲーム</p>
-      <h2>
-        <img class="logo ko" lang="ko" src="assets/zcd_logo.webp" width="640" height="385" alt="좀비 컬러 디펜스">
-        <span class="word en" lang="en"><span style="color:#62d96b">ZOMBIE</span><br><span style="color:var(--red)">CO</span><span style="color:var(--sun)">LOR</span> <span style="color:var(--blue)">DE</span><span style="color:var(--violet)">FE</span><span style="color:var(--red)">NSE</span></span>
-        <span class="word ja" lang="ja"><span style="color:#62d96b">ゾンビ</span><br><span class="nw"><span style="color:var(--red)">カ</span><span style="color:var(--sun)">ラー</span></span><wbr><span class="nw"><span style="color:var(--blue)">ディ</span><span style="color:var(--violet)">フェ</span><span style="color:var(--red)">ンス</span></span></span>
-      </h2>
-      <p class="tag ko" lang="ko">물감총으로 같은 색 젤리를 터뜨려 갇힌 이웃을 구하고, 동네를 되살리는 컬러 퍼즐이에요.</p>
-      <p class="tag en" lang="en">Splash paint on same-color jellies, rescue the neighbors and revive your town.</p>
-      <p class="tag ja" lang="ja">ペンキガンで同じ色のゼリーを割って、閉じこめられたご近所さんを助け、町をよみがえらせるカラーパズルです。</p>
-      <p class="story ko" lang="ko">아무도 다치지 않아요. 젤리에서 풀려난 이웃들은 잠옷 차림으로 집에 돌아간답니다.</p>
-      <p class="story en" lang="en">Nobody gets hurt. Neighbors rescued from their jelly shells simply walk home in their pajamas.</p>
-      <p class="story ja" lang="ja">だれもけがをしません。ゼリーから出られたご近所さんは、パジャマ姿で家に帰っていきます。</p>
-      <ul class="facts ko" lang="ko">
-        <li style="--c:#62d96b">500개 레벨, 아홉 시즌과 500화 노을 라디오 이야기 (3부 “바다 건너 배달” 시작)</li>
-        <li style="--c:var(--red)">10레벨마다 기다리는 보스 젤리 50마리, 보스마다 다른 기술</li>
-        <li style="--c:#4fd1c5">시즌 8 “보름달 배달”과 시즌 9 “고래 우표 배달”: 붙은 같은 색 젤리까지 함께 터뜨리는 물뿌리개 대원, 맞히면 안의 젤리가 튀어나오는 택배 상자 젤리, 두 시즌의 오프닝 영상</li>
-        <li style="--c:var(--sun)">20레벨부터 열리는 도전: 오늘의 판, 대결 길, 끝없는 구조, 이번 주 경주</li>
-        <li style="--c:var(--blue)">동네 게임센터의 열린 방에서 친구 최대 4명과 대결, 둘이 함께 구조 (베타)</li>
-        <li style="--c:#ff7fbf">게임센터의 젤리 뽑기와 젤리 쌓기: 솜씨로 집어 젤리 카드 97장을 모으고, 젤리를 높이 쌓아 메달을 받아요</li>
-        <li style="--c:var(--violet)">구한 이웃이 모여 사는 우리 동네: 벽돌로 가게를 짓고, 개업 잔치를 열고, 신상품을 만들어요</li>
-        <li style="--c:#ff9f6b">지은 가게의 주인이 판에 함께 와서 특기로 도와요</li>
-        <li style="--c:#c3e88d">졌을 때는 진 이유에 맞는 아이템과 쓰는 법을 알려 줘요</li>
-        <li style="--c:#7fd6ff">휴대폰을 바꿔도 기기 백업으로 진행을 이어 가요</li>
-      </ul>
-      <ul class="facts en" lang="en">
-        <li style="--c:#62d96b">500 levels in nine seasons, and the 500-episode Dusk Radio comic (part three, “Delivery Across the Sea”, has begun)</li>
-        <li style="--c:var(--red)">50 boss jellies, one every 10 levels, each with its own move</li>
-        <li style="--c:#4fd1c5">Seasons 8 and 9, “Full Moon Delivery” and “Whale Stamp Delivery”: a sprinkler that pops the same-color jellies touching its target, boxed jellies that let more jellies out, and an opening video for each</li>
-        <li style="--c:var(--sun)">Challenges from level 20: a daily level, the Versus Road, Endless Rescue and a weekly race</li>
-        <li style="--c:var(--blue)">Versus with up to 4 friends in the town's game center, co-op rescue for two (beta)</li>
-        <li style="--c:#ff7fbf">The game center's Jelly Claw and Jelly Stack: grab by skill to collect 97 jelly cards, and stack jellies high for medals</li>
-        <li style="--c:var(--violet)">A town of the neighbors you save: build shops with bricks, throw opening parties, make new products</li>
-        <li style="--c:#ff9f6b">The owners of the places you build come along and help in levels</li>
-        <li style="--c:#c3e88d">Lose a level and the game names the item that would help, and how to use it</li>
-        <li style="--c:#7fd6ff">Change phones and keep going: device backup carries your progress</li>
-      </ul>
-      <ul class="facts ja" lang="ja">
-        <li style="--c:#62d96b">500ステージ、9つのシーズンと夕焼けラジオのマンガ500話（第3部「海の向こうへの配達」開始）</li>
-        <li style="--c:var(--red)">10ステージごとに待つボスゼリー50体、ボスごとに違う技</li>
-        <li style="--c:#4fd1c5">シーズン8「満月の配達」とシーズン9「クジラ切手の配達」：くっついた同じ色のゼリーまで一緒に割るじょうろ隊員、割ると中のゼリーが飛び出す箱入りゼリー、2つのシーズンのオープニング動画</li>
-        <li style="--c:var(--sun)">20ステージから開くチャレンジ：今日のステージ、対戦ロード、エンドレス救出、今週のレース</li>
-        <li style="--c:var(--blue)">町のゲームセンターで友だちと最大4人の対戦、2人での協力救出（ベータ）</li>
-        <li style="--c:#ff7fbf">ゲームセンターのゼリークレーンとゼリー積み：腕前で取ってゼリーカード97枚を集め、ゼリーを高く積んでメダルをもらいます</li>
-        <li style="--c:var(--violet)">助けたご近所さんが暮らす、ぼくらの町：レンガでお店を建て、開店パーティーを開き、新商品を作ります</li>
-        <li style="--c:#ff9f6b">建てたお店の店主がステージに一緒に来て、特技で手伝ってくれます</li>
-        <li style="--c:#c3e88d">負けたときは、負けた理由に合うアイテムと使い方を教えてくれます</li>
-        <li style="--c:#7fd6ff">機種変更しても、端末のバックアップで進行状況を引き継げます</li>
-      </ul>
-      <div class="note">
-        <h3 class="ko" lang="ko">약속</h3>
-        <h3 class="en" lang="en">Our promise</h3>
-        <ul class="ko" lang="ko">
-          <li>하트 제한이 없어요.</li>
-          <li>확률형 뽑기가 없어요. 젤리 뽑기도 솜씨로 집어요.</li>
-          <li>모든 판은 아이템 없이 깰 수 있어요.</li>
-            <li>코인과 도구, 뽑기 동전은 돈으로 팔지 않아요.</li>
-        </ul>
-        <ul class="en" lang="en">
-          <li>No lives or energy.</li>
-          <li>No loot boxes: the claw is a skill game.</li>
-          <li>Every level can be cleared without items.</li>
-            <li>Coins, items and claw coins are never sold for money.</li>
-        </ul>
-        <h3 class="ja" lang="ja">お約束</h3>
-        <ul class="ja" lang="ja">
-          <li>ハート（スタミナ）制限はありません。</li>
-          <li>ガチャはありません。ゼリークレーンも腕前で取るゲームです。</li>
-          <li>どのステージもアイテムなしでクリアできます。</li>
-          <li>コインとアイテム、クレーンコインは販売しません。</li>
-        </ul>
-        <small class="ko" lang="ko">전체이용가예요. 광고와 인앱 구매(광고 제거)가 있어요.</small>
-        <small class="en" lang="en">Rated for all ages. Contains ads and an in-app purchase (Remove Ads).</small>
-        <small class="ja" lang="ja">全年齢向けです。広告とアプリ内課金（広告削除）あり。</small>
+<main class="games" id="games">
+  <div class="wrap">
+    <h2 class="shelf"><span class="ko" lang="ko">우리가 만든 게임</span><span class="en" lang="en">Our games</span><span class="ja" lang="ja">わたしたちのゲーム</span></h2>
+    <ul class="cards">
+    <li class="card c-zcd">
+      <div class="card-art">
+        <img class="art px" src="assets/zcd_card.webp" width="1056" height="516" alt="">
+        <span class="badge out"><span class="ko" lang="ko">출시</span><span class="en" lang="en">Out now</span><span class="ja" lang="ja">配信中</span></span>
+        <img class="card-icon" src="assets/zcd_icon.webp" width="192" height="192" alt="">
       </div>
-      <p class="status ko" lang="ko">2026년 11월 27일 Google Play, 12월 2일 App&nbsp;Store에 정식&nbsp;출시했어요. 12월부터 일본 · 캐나다 · 호주 · 뉴질랜드 · 싱가포르 · 홍콩에서도 받을 수 있어요. 12월 6일부터 아이패드에서도 큰&nbsp;화면으로 즐길 수 있어요.</p>
-      <p class="status en" lang="en">Launched in Korea on Google Play (27&nbsp;November&nbsp;2026) and the App&nbsp;Store (2&nbsp;December&nbsp;2026), and since December in Japan, Canada, Australia, New&nbsp;Zealand, Singapore and Hong&nbsp;Kong too. Since 6&nbsp;December it runs on iPad as well, filling the big&nbsp;screen.</p>
-      <p class="status ja" lang="ja">2026年11月に韓国で配信を開始し、12月からは日本の Google&nbsp;Play と App&nbsp;Store でも遊べます。12月6日から <span class="nw">iPad の大きな画面</span>にも対応しました。</p>
-      <div class="actions">
-        <a class="btn go ko" lang="ko" href="https://play.google.com/store/apps/details?id=com.moonlightcraft.zombiecolordefense&amp;hl=ko">Google Play에서 받기</a>
-        <a class="btn go en" lang="en" href="https://play.google.com/store/apps/details?id=com.moonlightcraft.zombiecolordefense&amp;hl=en">Get it on Google Play</a>
-        <a class="btn go ko" lang="ko" href="https://apps.apple.com/kr/app/id6841274161">App Store에서 받기</a>
-        <a class="btn go en" lang="en" href="https://apps.apple.com/kr/app/id6841274161">Download on the App Store</a>
-        <a class="ko" lang="ko" href="zombie-color-defense/privacy/">개인정보처리방침</a>
-        <a class="en" lang="en" href="zombie-color-defense/privacy/">Privacy Policy</a>
-        <a class="btn go ja" lang="ja" href="https://play.google.com/store/apps/details?id=com.moonlightcraft.zombiecolordefense&amp;hl=ja">Google Play で手に入れよう</a>
-        <a class="btn go ja" lang="ja" href="https://apps.apple.com/jp/app/id6841274161">App Store からダウンロード</a>
-        <a class="ja" lang="ja" href="zombie-color-defense/privacy/#ja">プライバシーポリシー</a>
+      <div class="card-body">
+        <h3><a href="zombie-color-defense/" data-nav="zombie-color-defense/"><span class="ko" lang="ko">좀비 컬러 디펜스</span><span class="en" lang="en">Zombie Color Defense</span><span class="ja" lang="ja">ゾンビカラーディフェンス</span></a></h3>
+        <p class="card-tag ko" lang="ko">물감총으로 같은 색 젤리를 터뜨려 갇힌 이웃을 구하고, 동네를 되살리는 컬러 퍼즐이에요.</p>
+        <p class="card-tag en" lang="en">Splash paint on same-color jellies, rescue the neighbors and revive your town.</p>
+        <p class="card-tag ja" lang="ja">ペンキガンで同じ色のゼリーを割って、閉じこめられたご近所さんを助け、町をよみがえらせるカラーパズルです。</p>
+        <div class="card-foot">
+          <a class="btn go ko" lang="ko" href="https://play.google.com/store/apps/details?id=com.moonlightcraft.zombiecolordefense&amp;hl=ko">Google Play에서 받기</a>
+          <a class="btn go en" lang="en" href="https://play.google.com/store/apps/details?id=com.moonlightcraft.zombiecolordefense&amp;hl=en">Get it on Google Play</a>
+          <a class="btn go ko" lang="ko" href="https://apps.apple.com/kr/app/id6841274161">App Store에서 받기</a>
+          <a class="btn go en" lang="en" href="https://apps.apple.com/kr/app/id6841274161">Download on the App Store</a>
+          <a class="btn go ja" lang="ja" href="https://play.google.com/store/apps/details?id=com.moonlightcraft.zombiecolordefense&amp;hl=ja">Google Play で手に入れよう</a>
+          <a class="btn go ja" lang="ja" href="https://apps.apple.com/jp/app/id6841274161">App Store からダウンロード</a>
+          <span class="more" aria-hidden="true"><span class="ko" lang="ko">자세히 보기 ›</span><span class="en" lang="en">More ›</span><span class="ja" lang="ja">くわしく ›</span></span>
+        </div>
       </div>
-    </div>
-    <div class="shots" tabindex="0" role="group" aria-label="게임 화면 · Screenshots · ゲーム画面">
-      <figure class="shot s1"><img class="ko" lang="ko" src="assets/shot_ko_rescue.webp?v=20261210" width="540" height="960" loading="lazy" alt="젤리에 갇힌 이웃을 구하는 판 화면"><img class="en" lang="en" src="assets/shot_en_rescue.webp?v=20261210" width="540" height="960" loading="lazy" alt="A level: rescuing neighbors stuck in jelly"><img class="ja" lang="ja" src="assets/shot_ja_rescue.webp?v=20261205" width="540" height="960" loading="lazy" alt="ゼリーに閉じこめられたご近所さんを助けるステージ"></figure>
-      <figure class="shot s2"><img class="ko" lang="ko" src="assets/shot_ko_season.webp?v=20261210" width="540" height="960" loading="lazy" alt="바다 건너 항구 도시로 가는 새 시즌의 판 화면"><img class="en" lang="en" src="assets/shot_en_season.webp?v=20261210" width="540" height="960" loading="lazy" alt="A level from the new season across the sea"><img class="ja" lang="ja" src="assets/shot_ja_season.webp?v=20261210" width="540" height="960" loading="lazy" alt="海の向こうの港町へ向かう新シーズンのステージ"></figure>
-      <figure class="shot s3"><img class="ko" lang="ko" src="assets/shot_ko_boss.webp?v=20261210" width="540" height="960" loading="lazy" alt="보름달 젤리 보스가 나오는 보스 판"><img class="en" lang="en" src="assets/shot_en_boss.webp?v=20261210" width="540" height="960" loading="lazy" alt="A boss level with the full-moon jelly"><img class="ja" lang="ja" src="assets/shot_ja_boss.webp?v=20261210" width="540" height="960" loading="lazy" alt="満月ゼリーのボスが登場するボスステージ"></figure>
-      <figure class="shot s4"><img class="ko" lang="ko" src="assets/shot_ko_village.webp?v=20261210" width="540" height="960" loading="lazy" alt="들판 마을과 바다 건너 항구 도시, 되살릴 이웃 마을 목록"><img class="en" lang="en" src="assets/shot_en_village.webp?v=20261210" width="540" height="960" loading="lazy" alt="Villages to bring back: the field village and the harbor town across the sea"><img class="ja" lang="ja" src="assets/shot_ja_village.webp?v=20261210" width="540" height="960" loading="lazy" alt="よみがえらせるとなり町：野原の町と海の向こうの港町"></figure>
-    </div>
+    </li>
+    <li class="card c-sb">
+      <div class="card-art">
+        <img class="art px" src="assets/sb_key.webp" width="1024" height="500" alt="">
+        <span class="badge test"><span class="ko" lang="ko">테스트 중</span><span class="en" lang="en">In testing</span><span class="ja" lang="ja">テスト中</span></span>
+        <img class="card-icon" src="assets/sb_icon.png" width="512" height="512" alt="">
+      </div>
+      <div class="card-body">
+        <h3><a href="snowball-battle/" data-nav="snowball-battle/"><span class="ko" lang="ko">눈싸움 대작전</span><span class="en" lang="en">Snowball Battle</span><span class="ja" lang="ja">雪合戦大作戦</span></a></h3>
+        <p class="card-tag ko" lang="ko">아이 여덟 명이 눈덩이를 주고받는 도트 턴제 눈싸움이에요. 바람을 읽고, 각도와 힘을 맞춰 던져요.</p>
+        <p class="card-tag en" lang="en">A turn-based pixel snowball fight for eight kids. Read the wind, set your angle and power, and throw.</p>
+        <p class="card-tag ja" lang="ja">子ども8人が雪玉を投げ合う、ドットのターン制雪合戦です。風を読み、角度と力を合わせて投げます。</p>
+        <div class="card-foot">
+          <span class="more" aria-hidden="true"><span class="ko" lang="ko">자세히 보기 ›</span><span class="en" lang="en">More ›</span><span class="ja" lang="ja">くわしく ›</span></span>
+        </div>
+      </div>
+    </li>
+    <li class="card c-eo">
+      <div class="card-art">
+        <img class="art px" src="assets/eo_banner.png" width="1024" height="500" alt="">
+        <span class="badge soon r"><span class="ko" lang="ko">출시 준비 중</span><span class="en" lang="en">Coming soon</span><span class="ja" lang="ja">配信準備中</span></span>
+        <img class="card-icon" src="assets/eo_icon.png" width="256" height="256" alt="">
+      </div>
+      <div class="card-body">
+        <h3><a href="eoseoopsyo/" data-nav="eoseoopsyo/"><span class="ko" lang="ko">어서옵쇼</span><span class="en" lang="en">Eoseoopsyo</span><span class="ja" lang="ja">オソオプショ</span></a></h3>
+        <p class="card-tag ko" lang="ko">달빛동 골목에 가게 여덟이 문을 열었어요. 가게 하나가 미니게임 하나, 한 앱에 모은 동네 미니게임이에요.</p>
+        <p class="card-tag en" lang="en">Eight shops have opened on a moonlit street. Every shop is a minigame, all gathered in one app.</p>
+        <p class="card-tag ja" lang="ja">月明かりの路地に、お店が8軒開きました。お店ひとつがミニゲームひとつ。ひとつのアプリに集めた、町のミニゲーム集です。</p>
+        <div class="card-foot">
+          <span class="more" aria-hidden="true"><span class="ko" lang="ko">자세히 보기 ›</span><span class="en" lang="en">More ›</span><span class="ja" lang="ja">くわしく ›</span></span>
+        </div>
+      </div>
+    </li>
+    <li class="card c-mj">
+      <div class="card-art">
+        <img class="art" src="assets/mj_banner.webp" width="1024" height="500" alt="">
+        <span class="badge test"><span class="ko" lang="ko">테스트 중</span><span class="en" lang="en">In testing</span><span class="ja" lang="ja">テスト中</span></span>
+        <img class="card-icon logo" src="assets/mj_logo.webp" width="640" height="360" alt="">
+      </div>
+      <div class="card-body">
+        <h3><a href="mitjang/" data-nav="mitjang/"><span class="ko" lang="ko">밑장</span><span class="en" lang="en">Mitjang</span><span class="ja" lang="ja">底札</span></a></h3>
+        <p class="card-tag ko" lang="ko">족보로 점수를 쌓고, 모자라면 밑장을 빼요. 들키면 값을 치르는 누아르 카드 로그라이크예요.</p>
+        <p class="card-tag en" lang="en">Build poker hands, and when the score falls short, deal from the bottom. A noir card roguelike where getting caught has its price.</p>
+        <p class="card-tag ja" lang="ja">役で点数を重ね、足りなければ山札の底から札を抜きます。見破られたら代償を払う、ノワールなカードローグライクです。</p>
+        <div class="card-foot">
+          <span class="more" aria-hidden="true"><span class="ko" lang="ko">자세히 보기 ›</span><span class="en" lang="en">More ›</span><span class="ja" lang="ja">くわしく ›</span></span>
+        </div>
+      </div>
+    </li>
+    </ul>
   </div>
-
-  <section class="wrap reel">
-    <h3 class="ko" lang="ko">30초로 보기</h3>
-    <h3 class="en" lang="en">See it in 30 seconds</h3>
-    <h3 class="ja" lang="ja">30秒で見る</h3>
-    <video class="ko" lang="ko" controls playsinline preload="none" poster="assets/promo_ko.webp?v=20261210" aria-label="좀비 컬러 디펜스 홍보 영상"><source src="assets/promo_ko.mp4?v=20261210" type="video/mp4"></video>
-    <video class="en" lang="en" controls playsinline preload="none" poster="assets/promo_en.webp?v=20261210" aria-label="Zombie Color Defense trailer"><source src="assets/promo_en.mp4?v=20261210" type="video/mp4"></video>
-    <video class="ja" lang="ja" controls playsinline preload="none" poster="assets/promo_ja.webp?v=20261210" aria-label="ゾンビカラーディフェンス 紹介動画"><source src="assets/promo_ja.mp4?v=20261210" type="video/mp4"></video>
-  </section>
-
-  <section class="wrap town">
-    <h3 class="ko" lang="ko">구한 이웃이 모여 사는 우리 동네</h3>
-    <h3 class="en" lang="en">A town for everyone you rescue</h3>
-    <h3 class="ja" lang="ja">助けたご近所さんが暮らす、ぼくらの町</h3>
-    <p class="ko" lang="ko">구한 이웃은 도감에 모이고 동네로 이사 와요. 판에서 모은 벽돌로 가게와 공공 건물을 지으면 주인이 돌아와 다시 문을 열어요. 동네의 하루는 휴대폰 시계를 따라 아침부터 밤까지 흘러가요.</p>
-    <p class="en" lang="en">Everyone you rescue joins your album and moves into the town. Build shops and public places with the bricks you earn in levels, and their owners come back to open the doors again. The town's day follows your phone's clock, from morning till late at night.</p>
-    <p class="ja" lang="ja">助けたご近所さんは図鑑に集まり、町に引っ越してきます。ステージで集めたレンガでお店や公共の建物を建てると、店主が戻ってきてまたお店を開きます。町の一日はスマホの時計に合わせて、朝から夜まで流れます。</p>
-    <ul class="life ko" lang="ko">
-      <li>낮에는 이웃들이 산책하고 장을 보고, 밤에는 창문 불이 하나씩 꺼지며 잠들어요.</li>
-      <li>비가 오면 우산을 쓰고, 눈이 오면 눈사람을 만들고 눈싸움을 해요.</li>
-      <li>봄꽃과 텃밭, 단풍, 겨울 눈밭까지 계절마다 동네가 달라져요.</li>
-      <li>가게마다 하루 손님과 단골이 생기고, 이웃과 함께 신상품을 만들어 맛보기 점수를 받아요.</li>
-      <li>광장을 장식으로 꾸미고, 마을 등급이 오를수록 동네가 넓어져요.</li>
-      <li>가게 안에서는 주인이 빵을 굽고, 손님이 줄을 서서 사고 먹어요.</li>
-      <li>다섯 동네 대항전과 월요일 마을 신문, 가게 앞 보급 상자가 기다려요.</li>
-            <li>강 건너·산 너머·바닷가·들판 이웃 마을과 바다 건너 항구 도시를 되살리면 그곳 사람들이 판을 돕고 특산물을 보내요.</li>
-            <li>동네 게임센터에서 친구와 대결하고 함께 구조해요.</li>
-    </ul>
-    <ul class="life en" lang="en">
-      <li>By day neighbors stroll and shop; at night the windows go dark one by one.</li>
-      <li>Umbrellas come out in the rain, and snow brings snowmen and snowball fights.</li>
-      <li>Spring blossom and gardens, autumn leaves and winter snow change the town.</li>
-      <li>Every shop has its daily guests and regulars, and makes new products with your neighbors for a taste test.</li>
-      <li>Decorate the plaza, and watch the town spread as its grade goes up.</li>
-      <li>Inside, the owners bake and serve while customers queue, buy and eat.</li>
-      <li>Street contests, a Monday paper and supply crates at the shop doors.</li>
-            <li>Revive the villages across the river, over the hills, by the sea and in the fields, and the harbor town across the sea: their people help you and send local goods.</li>
-            <li>Meet friends in the town's game center for versus and co-op.</li>
-    </ul>
-    <ul class="life ja" lang="ja">
-      <li>昼はご近所さんが散歩や買い物をし、夜は窓の明かりがひとつずつ消えて眠りにつきます。</li>
-      <li>雨の日は傘をさし、雪の日は雪だるまを作って雪合戦をします。</li>
-      <li>春の花と家庭菜園、紅葉、冬の雪景色まで、季節ごとに町が変わります。</li>
-      <li>お店ごとに一日のお客さんと常連さんができ、ご近所さんと新商品を作って試食会の点数をもらいます。</li>
-      <li>広場を飾りつけ、町のランクが上がるほど町が広がります。</li>
-      <li>お店の中では店主がパンを焼き、お客さんが列に並んで買って食べます。</li>
-      <li>5つの町内が競う町内対抗戦、月曜日の町新聞、お店の前の補給箱が待っています。</li>
-      <li>川向こう・山の向こう・海辺・野原のとなり町と海の向こうの港町をよみがえらせると、そこの人たちがステージを手伝い、特産品を送ってくれます。</li>
-      <li>町のゲームセンターで、友だちと対戦したり、いっしょに救出したりできます。</li>
-    </ul>
-    <div class="days" tabindex="0" role="group" aria-label="우리 동네 · The town · ぼくらの町">
-      <figure class="day"><img src="assets/town_day.webp?v=20261110" width="600" height="1054" loading="lazy" alt=""><figcaption><span class="ko" lang="ko">맑은 낮</span><span class="en" lang="en">A clear day</span><span class="ja" lang="ja">晴れた昼</span></figcaption></figure>
-      <figure class="day"><img src="assets/town_rain.webp?v=20261110" width="600" height="1054" loading="lazy" alt=""><figcaption><span class="ko" lang="ko">비 오는 날</span><span class="en" lang="en">Rain</span><span class="ja" lang="ja">雨の日</span></figcaption></figure>
-      <figure class="day"><img src="assets/town_snow.webp?v=20261110" width="600" height="1054" loading="lazy" alt=""><figcaption><span class="ko" lang="ko">눈 오는 날</span><span class="en" lang="en">Snow</span><span class="ja" lang="ja">雪の日</span></figcaption></figure>
-      <figure class="day"><img src="assets/town_night.webp?v=20261110" width="600" height="1054" loading="lazy" alt=""><figcaption><span class="ko" lang="ko">밤</span><span class="en" lang="en">Night</span><span class="ja" lang="ja">夜</span></figcaption></figure>
-      <figure class="day"><img src="assets/town_spring.webp?v=20261110" width="600" height="1054" loading="lazy" alt=""><figcaption><span class="ko" lang="ko">봄</span><span class="en" lang="en">Spring</span><span class="ja" lang="ja">春</span></figcaption></figure>
-      <figure class="day"><img src="assets/town_autumn.webp?v=20261110" width="600" height="1054" loading="lazy" alt=""><figcaption><span class="ko" lang="ko">가을</span><span class="en" lang="en">Autumn</span><span class="ja" lang="ja">秋</span></figcaption></figure>
-    </div>
-    <div class="crowd" aria-hidden="true">
-      <i class="face" style="--x:0;--y:0"></i><i class="face" style="--x:1;--y:0"></i><i class="face" style="--x:2;--y:0"></i><i class="face" style="--x:3;--y:0"></i><i class="face" style="--x:4;--y:0"></i><i class="face" style="--x:5;--y:0"></i>
-      <i class="face" style="--x:0;--y:1"></i><i class="face" style="--x:1;--y:1"></i><i class="face" style="--x:2;--y:1"></i><i class="face" style="--x:3;--y:1"></i><i class="face" style="--x:4;--y:1"></i><i class="face" style="--x:5;--y:1"></i>
-      <i class="face" style="--x:0;--y:2"></i><i class="face" style="--x:1;--y:2"></i><i class="face" style="--x:2;--y:2"></i><i class="face" style="--x:3;--y:2"></i><i class="face" style="--x:4;--y:2"></i><i class="face" style="--x:5;--y:2"></i>
-    </div>
-  </section>
 </main>
-
-<section class="mj" id="mitjang">
-  <div class="mj-banner"><img src="assets/mj_banner.webp" width="1024" height="500" loading="lazy" alt=""></div>
-  <div class="wrap game-grid">
-    <div class="about">
-      <p class="eyebrow ko" lang="ko">또 하나의 게임</p>
-      <p class="eyebrow en" lang="en">Also in the workshop</p>
-      <p class="eyebrow ja" lang="ja">もうひとつのゲーム</p>
-      <h2><img class="logo" src="assets/mj_logo.webp" width="640" height="360" alt="밑장 MITJANG"></h2>
-      <p class="tag ko" lang="ko">족보로 점수를 쌓고, 모자라면 밑장을 빼요. 들키면 값을 치르는 누아르 카드 로그라이크예요.</p>
-      <p class="tag en" lang="en">Build poker hands, and when the score falls short, deal from the bottom. A noir card roguelike where getting caught has its price.</p>
-      <p class="tag ja" lang="ja">役で点数を重ね、足りなければ山札の底から札を抜きます。見破られたら代償を払う、ノワールなカードローグライクです。</p>
-      <p class="story ko" lang="ko">빚을 진 꾼 차운의 하룻밤. 해 뜨기 전까지 부둣가 창고에서 펜트하우스 회장실까지 여덟 하우스를 돌고, 바다 건너 여덟 집까지 가요.</p>
-      <p class="story en" lang="en">One night for Chaun, a card sharp deep in debt: eight houses, from a dockside warehouse to a penthouse boardroom, then eight more across the sea, before the sun comes up.</p>
-      <p class="story ja" lang="ja">借金を背負った勝負師チャウンの一夜。夜が明けるまでに、波止場の倉庫からペントハウスの会長室まで8つの賭場を回り、さらに海の向こうの8つの賭場へ向かいます。</p>
-      <ul class="facts ko" lang="ko">
-        <li style="--c:#e8c06c">밑장을 켜면 배수가 크게 뛰지만 의심이 올라요. 딜러의 눈길을 읽어요</li>
-        <li style="--c:#c8443a">꾼 113명과 여섯 패거리, 큰손을 꺾은 밤에 찾아오는 신화 꾼</li>
-        <li style="--c:#3f8f6a">손질 열 가지와 소품 스물두 가지로 내 덱에 손대기, 로열플러시 위의 숨은 족보 셋</li>
-        <li style="--c:#e6cff7">여덟 하우스와 시즌 2의 바다 건너 여덟 집, 큰손마다 제 룰과 제 수, 집이 좋아하는 족보</li>
-        <li style="--c:#f2a7c3">판 사이로 흐르는 웹툰 시즌 1·2 16화와 외전 15편</li>
-        <li style="--c:#9fb4d8">시작 덱 여덟, 판돈 여덟 단계, 도전 판 열 가지, 매일 바뀌는 오늘의 판</li>
-        <li style="--c:#d97a4a">사람과 1:1로 붙는 타짜 대결 (베타): 같은 패로 3판 2점, 밑장을 고발하고 판돈을 올려요</li>
-      </ul>
-      <ul class="facts en" lang="en">
-        <li style="--c:#e8c06c">Turn the bottom deal on and the multiplier leaps, but suspicion rises. Read the dealer's eye</li>
-        <li style="--c:#c8443a">113 card sharps in six crews, and the mythic ones who come on the night you beat a boss</li>
-        <li style="--c:#3f8f6a">Ten ways to work your deck and twenty-two pocket tricks, and three hidden hands above the royal flush</li>
-        <li style="--c:#e6cff7">Eight houses, then eight more across the sea in season 2: every boss brings his own rule and move, every house its favourite hand</li>
-        <li style="--c:#f2a7c3">A webtoon told between the tables: sixteen episodes over two seasons and fifteen side stories</li>
-        <li style="--c:#9fb4d8">Eight starting decks, eight stakes, ten challenges and a new daily table</li>
-        <li style="--c:#d97a4a">Card-sharp duels with real people, one on one (beta): the same cards, best of three; call out a bottom deal and raise the stakes</li>
-      </ul>
-      <ul class="facts ja" lang="ja">
-        <li style="--c:#e8c06c">底札抜きをオンにすると倍率が大きく跳ね上がりますが、疑いも高まります。ディーラーの視線を読みましょう</li>
-        <li style="--c:#c8443a">113人の勝負師と6つの一味、大物を倒した夜に現れる神話の勝負師</li>
-        <li style="--c:#3f8f6a">10種の仕込みと22種の小道具でデッキに手を加え、ロイヤルフラッシュの上には隠された3つの役</li>
-        <li style="--c:#e6cff7">8つの賭場とシーズン2の海の向こうの8つの賭場。大物ごとに独自のルールと手口、賭場ごとに好みの役</li>
-        <li style="--c:#f2a7c3">勝負の合間に流れるウェブトゥーン：シーズン1・2の全16話と外伝15編</li>
-        <li style="--c:#9fb4d8">スタートデッキ8種、賭け金8段階、チャレンジ10種、毎日変わる今日の勝負</li>
-        <li style="--c:#d97a4a">人と1対1で戦う勝負師対決（ベータ）：同じ手札で2本先取の3本勝負、底札抜きを告発して賭け金を吊り上げます</li>
-      </ul>
-      <div class="note">
-        <h3 class="ko" lang="ko">약속</h3>
-        <h3 class="en" lang="en">Our promise</h3>
-        <ul class="ko" lang="ko">
-          <li>실제 돈을 걸지 않아요.</li>
-          <li>뽑기가 없어요.</li>
-          <li>광고가 없어요.</li>
-          <li>혼자 하는 판은 인터넷 없이 돼요.</li>
-        </ul>
-        <ul class="en" lang="en">
-          <li>No real-money betting.</li>
-          <li>No loot boxes.</li>
-          <li>No ads.</li>
-          <li>Solo play works without the internet.</li>
-        </ul>
-        <h3 class="ja" lang="ja">お約束</h3>
-        <ul class="ja" lang="ja">
-          <li>本物のお金は賭けません。</li>
-          <li>ガチャはありません。</li>
-          <li>広告はありません。</li>
-          <li>ひとりプレイはインターネットなしで遊べます。</li>
-        </ul>
-        <small class="ko" lang="ko">15세 이상 이용가예요. 무료로 시작하고, 정식판은 한 번 구매해요.</small>
-        <small class="en" lang="en">Rated 15+ in Korea. Free to start; the full game is a one-time purchase.</small>
-        <small class="ja" lang="ja">韓国では15歳以上対象です。無料で始められ、製品版は一度の購入で遊べます。</small>
-      </div>
-      <p class="status ko" lang="ko">지금은 비공개 테스트 중이에요. 한국 Google Play에 출시할 예정이에요.</p>
-      <p class="status en" lang="en">In closed testing now. Coming to Google Play in Korea.</p>
-      <p class="status ja" lang="ja">現在クローズドテスト中です。韓国語版を韓国の Google&nbsp;Play で配信する予定です。</p>
-      <div class="actions">
-        <span class="btn off ko" lang="ko">Google Play 곧 출시</span>
-        <span class="btn off en" lang="en">Coming to Google Play</span>
-        <a class="ko" lang="ko" href="mitjang/privacy/">개인정보처리방침</a>
-        <a class="en" lang="en" href="mitjang/privacy/#en">Privacy Policy</a>
-        <span class="btn off ja" lang="ja">Google Play で近日配信</span>
-        <a class="ja" lang="ja" href="mitjang/privacy/#ja">プライバシーポリシー</a>
-        <a class="ja" lang="ja" href="mitjang/tokushoho/">特定商取引法に基づく表記</a>
-      </div>
-    </div>
-    <div class="shots" tabindex="0" role="group" aria-label="밑장 게임 화면 · Mitjang screenshots · ゲーム画面">
-      <figure class="shot s1"><img src="assets/mj_shot_cascade.webp?v=20261203" width="540" height="960" loading="lazy" alt="꾼이 발동하며 연쇄가 터지는 판 화면"></figure>
-      <figure class="shot s2"><img src="assets/mj_shot_legend.webp?v=20261203" width="540" height="960" loading="lazy" alt="전설의 꾼이 한 컷으로 들어오는 장면"></figure>
-      <figure class="shot s3"><img src="assets/mj_shot_caught.webp?v=20261203" width="540" height="960" loading="lazy" alt="의심이 차서 들킨 판 화면"></figure>
-      <figure class="shot s4"><img src="assets/mj_shot_map.webp?v=20261203" width="540" height="960" loading="lazy" alt="바다 건너 여덟 집의 지도"></figure>
-    </div>
-  </div>
-  <section class="wrap reel">
-    <h3 class="ko" lang="ko">오프닝 15초</h3>
-    <h3 class="en" lang="en">The opening, 15 seconds</h3>
-    <h3 class="ja" lang="ja">オープニング 15秒</h3>
-    <div class="pair">
-      <figure><video controls playsinline preload="none" poster="assets/mj_opening_webtoon.webp?v=20261126" aria-label="밑장 오프닝 웹툰판 · Mitjang opening, webtoon · オープニング ウェブトゥーン版"><source src="assets/mj_opening_webtoon.mp4?v=20261126" type="video/mp4"></video><figcaption><span class="ko" lang="ko">웹툰판</span><span class="en" lang="en">Webtoon</span><span class="ja" lang="ja">ウェブトゥーン版</span></figcaption></figure>
-      <figure><video controls playsinline preload="none" poster="assets/mj_opening_real.webp?v=20261126" aria-label="밑장 오프닝 실사판 · Mitjang opening, live-action · オープニング 実写版"><source src="assets/mj_opening_real.mp4?v=20261126" type="video/mp4"></video><figcaption><span class="ko" lang="ko">실사판</span><span class="en" lang="en">Live-action</span><span class="ja" lang="ja">実写版</span></figcaption></figure>
-    </div>
-  </section>
-</section>
-
-<section class="eo" id="eoseoopsyo">
-  <div class="eo-banner"><img src="assets/eo_banner.png" width="1024" height="500" loading="lazy" alt=""></div>
-  <div class="wrap game-grid">
-    <div class="about">
-      <p class="eyebrow ko" lang="ko">곧 문을 여는 게임</p>
-      <p class="eyebrow en" lang="en">Opening soon</p>
-      <p class="eyebrow ja" lang="ja">まもなく開店するゲーム</p>
-      <h2><img class="icon" src="assets/eo_icon.png" width="256" height="256" alt=""><span class="word">어서옵쇼<small class="en" lang="en">Eoseoopsyo: a street of minigames</small><small class="ja" lang="ja">オソオプショ：町のミニゲーム</small></span></h2>
-      <p class="tag ko" lang="ko">달빛동 골목에 가게 여덟이 문을 열었어요. 가게 하나가 미니게임 하나, 한 앱에 모은 동네 미니게임이에요.</p>
-      <p class="tag en" lang="en">Eight shops have opened on a moonlit street. Every shop is a minigame, all gathered in one app.</p>
-      <p class="tag ja" lang="ja">月明かりの路地に、お店が8軒開きました。お店ひとつがミニゲームひとつ。ひとつのアプリに集めた、町のミニゲーム集です。</p>
-      <p class="story ko" lang="ko">엄지 하나로 5초 안에 알 수 있는 규칙, 한 판 30초에서 2분. 판을 할수록 작은 가게가 넓어지고 2층으로 올라가고, 동네가 북적여요. 혼자서도, 한 폰으로 둘이서도, 멀리 있는 친구와도 겨뤄요.</p>
-      <p class="story en" lang="en">Rules you get in five seconds with one thumb, rounds of 30 seconds to 2 minutes. The more you play, the more the little shops grow, gain a second floor, and fill the street. Play alone, face off on one phone, or take on a friend far away.</p>
-      <p class="story ja" lang="ja">親指ひとつ、5秒でわかるルールで、1回30秒から2分。遊ぶほど小さなお店が広がって2階建てになり、町がにぎわいます。ひとりでも、スマホ1台でふたりでも、遠くの友だちとも競えます。</p>
-      <ul class="facts ko" lang="ko">
-        <li style="--c:#e05a4f">편의점 「되감기 탐정」: CCTV를 앞뒤로 돌려 사라진 물건과 범인을 찾아요</li>
-        <li style="--c:#f2a33a">시장 「눈대중」: 꾹 눌러 저울에 담고, 딱 그 무게를 맞혀요</li>
-        <li style="--c:#d98a3a">붕어빵 노점 「붕어빵 굽기」: 딱 좋을 때 뒤집어 노릇하게</li>
-        <li style="--c:#5aa86b">아파트 경비실 「깜빡 모니터」: 화면이 깜빡한 사이 달라진 곳을 찾아요</li>
-        <li style="--c:#4f8fd6">택배 집하장 「손수레 싣기」: 무게중심을 맞춰 끝까지 배달해요</li>
-        <li style="--c:#9b7fd6">동네 사진관 「단체 사진」: 모두 눈 뜬 순간을 찍어요</li>
-        <li style="--c:#f07fa8">동네 공원 「제기차기」: 떨어지는 제기를 딱 맞춰 차 올려요</li>
-        <li style="--c:#6fc2a8">분리수거장 「분리수거」: 하나씩 밀어 던져 알맞은 통에 나눠 담아요</li>
-        <li style="--c:#ffd76a">하루 5분 오늘의 동네: 매일 새 사건, 오늘의 단골, 오늘의 코스. 사건과 코스는 월요일엔 가볍게, 토요일로 갈수록 어렵게</li>
-        <li style="--c:#7fd6ff">한 폰으로 마주 보고 둘이서 가게 여섯을 겨뤄요(시장은 함께 장사도). 서툰 쪽은 도움 단계로 실력을 맞춰요</li>
-        <li style="--c:#b8e07a">혼자라면 쉬운 · 보통 · 고수 컴퓨터와, 멀리 있는 친구와는 온라인으로 겨뤄요. 도전장 코드로 똑같은 판을 보낼 수도 있어요</li>
-      </ul>
-      <ul class="facts en" lang="en">
-        <li style="--c:#e05a4f">The corner store, “Rewind Detective”: scrub the CCTV back and forth to find what went missing, and who took it</li>
-        <li style="--c:#f2a33a">The market, “Eyeball It”: press and hold to fill the scale, and hit the exact weight</li>
-        <li style="--c:#d98a3a">The fish-bun stall, “Fish-Bun Bake”: flip each one at just the right moment</li>
-        <li style="--c:#5aa86b">The guard post, “Blink Monitor”: spot what changed while the screen blinked</li>
-        <li style="--c:#4f8fd6">The parcel yard, “Cart Loader”: balance the load and deliver it all the way</li>
-        <li style="--c:#9b7fd6">The photo studio, “Group Photo”: catch the moment everyone's eyes are open</li>
-        <li style="--c:#f07fa8">The park, “Jegi Kick”: kick the falling jegi back up at just the right moment</li>
-        <li style="--c:#6fc2a8">The recycling corner, “Sort It Out”: flick each item into the right bin</li>
-        <li style="--c:#ffd76a">Five minutes a day on today's street: a new case every day, today's regular, today's course; cases and courses start easy on Monday and get harder toward Saturday</li>
-        <li style="--c:#7fd6ff">Face off on one phone across six shops (at the market you can also run the stall together); the less practiced player can take a help level</li>
-        <li style="--c:#b8e07a">Playing alone? Take on an easy, normal or expert computer. Race a friend far away online, or send a challenge code for the exact same round</li>
-      </ul>
-      <ul class="facts ja" lang="ja">
-        <li style="--c:#e05a4f">コンビニ「巻き戻し探偵」：防犯カメラを前後に動かして、消えた品物と犯人を探します</li>
-        <li style="--c:#f2a33a">市場「目分量」：長押しではかりに盛り、ぴったりの重さを当てます</li>
-        <li style="--c:#d98a3a">たい焼き屋台：ちょうどいい時に裏返して、こんがりと</li>
-        <li style="--c:#5aa86b">マンションの管理室「まばたきモニター」：画面がまばたきした間に変わった所を探します</li>
-        <li style="--c:#4f8fd6">宅配の集荷場「手押し車」：重心を合わせて最後まで配達します</li>
-        <li style="--c:#9b7fd6">町の写真館「集合写真」：みんなの目が開いた瞬間を撮ります</li>
-        <li style="--c:#f07fa8">町の公園「チェギ蹴り」：落ちてくるチェギを、ちょうどいい瞬間に蹴り上げます</li>
-        <li style="--c:#6fc2a8">リサイクル置き場「分別」：ひとつずつはじいて、正しい箱に分けます</li>
-        <li style="--c:#ffd76a">1日5分の今日の町：毎日新しい事件、今日の常連さん、今日のコース。事件とコースは月曜日は軽く、土曜日に向けて難しく</li>
-        <li style="--c:#7fd6ff">スマホ1台で向かい合って、6つのお店でふたり対戦（市場はいっしょにお店も回せます）。不慣れな人は「おたすけ」段階で実力をそろえます</li>
-        <li style="--c:#b8e07a">ひとりならコンピューター（やさしい・ふつう・達人）と対戦。遠くの友だちとはオンラインで競ったり、挑戦状コードで同じ回を送ったりできます</li>
-      </ul>
-      <div class="note">
-        <h3 class="ko" lang="ko">약속</h3>
-        <h3 class="en" lang="en">Our promise</h3>
-        <ul class="ko" lang="ko">
-          <li>광고는 가게를 떠날 때만 나와요. 판 도중엔 안 나오고, 첫날과 처음 10판엔 없어요.</li>
-          <li>광고 제거는 한 번만 결제하면 끝이에요.</li>
-          <li>혼자 놀이와 한 폰 둘이서는 인터넷 없이도 돼요. 로그인이 없어요.</li>
-          <li>뽑기, 에너지, 기다리기가 없어요.</li>
-        </ul>
-        <ul class="en" lang="en">
-          <li>Ads only when you leave a shop: never mid-game, none on day one or in your first 10 rounds.</li>
-          <li>Remove Ads is a single one-time purchase.</li>
-          <li>Solo play and same-phone matches work offline. No sign-in.</li>
-          <li>No loot boxes, no energy, no waiting.</li>
-        </ul>
-        <h3 class="ja" lang="ja">お約束</h3>
-        <ul class="ja" lang="ja">
-          <li>広告はお店を出るときだけ。プレイ中や初日、最初の10回は出ません。</li>
-          <li>広告の削除は一度の購入だけです。</li>
-          <li>ひとり遊びとスマホ1台のふたり対戦はオフラインでも遊べます。ログインはありません。</li>
-          <li>ガチャ、スタミナ、待ち時間はありません。</li>
-        </ul>
-        <small class="ko" lang="ko">전체이용가예요. 광고와 인앱 구매(광고 제거)가 있어요.</small>
-        <small class="en" lang="en">Rated for all ages. Contains ads and an in-app purchase (Remove Ads).</small>
-        <small class="ja" lang="ja">全年齢向けです。広告とアプリ内課金（広告削除）あり。</small>
-      </div>
-      <p class="status ko" lang="ko">지금은 출시 준비 중이에요. 한국 Google&nbsp;Play와 App&nbsp;Store에 먼저 나와요. 게임 안 글은 한국어예요.</p>
-      <p class="status en" lang="en">Getting ready for launch, first on Google&nbsp;Play and the App&nbsp;Store in Korea. The game is in Korean.</p>
-      <p class="status ja" lang="ja">現在、配信の準備中です。まず韓国の Google&nbsp;Play と App&nbsp;Store で配信します。ゲーム内の文字は韓国語です。</p>
-      <div class="actions">
-        <span class="btn off ko" lang="ko">곧 출시</span>
-        <span class="btn off en" lang="en">Coming soon</span>
-        <span class="btn off ja" lang="ja">近日配信</span>
-        <a class="ko" lang="ko" href="eoseoopsyo/privacy/">개인정보처리방침</a>
-        <a class="en" lang="en" href="eoseoopsyo/privacy/#en">Privacy Policy</a>
-        <a class="ja" lang="ja" href="eoseoopsyo/privacy/#en">プライバシーポリシー（英語）</a>
-      </div>
-    </div>
-    <div class="shots" tabindex="0" role="group" aria-label="어서옵쇼 게임 화면 · Eoseoopsyo screenshots · ゲーム画面">
-      <figure class="shot s1"><img src="assets/eo_shot_rewind.webp?v=20261212b" width="540" height="960" loading="lazy" alt="편의점 CCTV를 되감아 범인을 찾는 되감기 탐정 · Rewind Detective: scrubbing the corner store's CCTV"></figure>
-      <figure class="shot s2"><img src="assets/eo_shot_map.webp?v=20261216" width="540" height="960" loading="lazy" alt="가게 여덟이 모인 저녁 골목 지도 · The street map at dusk with its eight shops"></figure>
-      <figure class="shot s3"><img src="assets/eo_shot_duo.webp?v=20261216" width="540" height="960" loading="lazy" alt="한 폰으로 마주 보고 겨루는 사진관 둘이서 판 · Two players facing off at the photo studio on one phone"></figure>
-      <figure class="shot s4"><img src="assets/eo_shot_jegi.webp?v=20261216" width="540" height="960" loading="lazy" alt="낮 동네 공원에서 제기를 이어 차는 화면 · Keeping the jegi up in the neighbourhood park"></figure>
-    </div>
-  </div>
-</section>
 
 <footer>
   <div class="wrap foot">
@@ -666,8 +157,11 @@ footer { background: #150f24; padding-block: 28px max(28px, env(safe-area-inset-
   function show(l) {
     root.setAttribute('data-l', l);
     root.lang = l;
+    if (window.MC_TITLES && MC_TITLES[l]) document.title = MC_TITLES[l];
     buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-set') === l)); });
     document.querySelectorAll('video').forEach(function (v) { v.pause(); });
+    // links between the home and the game pages carry the language along
+    document.querySelectorAll('a[data-nav]').forEach(function (a) { a.setAttribute('href', a.getAttribute('data-nav') + '?lang=' + l); });
   }
   show(root.getAttribute('data-l'));
   buttons.forEach(function (b) {

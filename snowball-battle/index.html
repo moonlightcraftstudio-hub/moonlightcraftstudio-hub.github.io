@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ko" data-l="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>눈싸움 대작전 | MOONLIGHT CRAFT</title>
+<meta name="description" content="아이 여덟 명이 눈덩이를 주고받는 도트 턴제 눈싸움, 눈싸움 대작전. 혼자서도, 한 폰으로도, 근처 친구와 인터넷 방에서도 놀아요. 지금 비공개 테스트 중이에요.">
+<meta name="theme-color" content="#14203a">
+<link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="alternate" hreflang="ko" href="https://moonlightcraftstudio-hub.github.io/snowball-battle/?lang=ko">
+<link rel="alternate" hreflang="en" href="https://moonlightcraftstudio-hub.github.io/snowball-battle/?lang=en">
+<link rel="alternate" hreflang="ja" href="https://moonlightcraftstudio-hub.github.io/snowball-battle/?lang=ja">
+<link rel="alternate" hreflang="x-default" href="https://moonlightcraftstudio-hub.github.io/snowball-battle/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MOONLIGHT CRAFT">
+<meta property="og:title" content="눈싸움 대작전 | MOONLIGHT CRAFT">
+<meta property="og:description" content="아이 여덟 명의 도트 턴제 눈싸움. A turn-based pixel snowball fight for eight kids. 子ども8人のドットのターン制雪合戦。">
+<meta property="og:url" content="https://moonlightcraftstudio-hub.github.io/snowball-battle/">
+<meta property="og:image" content="https://moonlightcraftstudio-hub.github.io/assets/sb_og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../assets/fonts/galmuri11-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=20261220">
+<script>
+(function () {
+  var q = null, s = null;
+  try { q = new URLSearchParams(location.search).get('lang'); s = localStorage.getItem('mc-lang'); } catch (e) {}
+  var ok = ['ko', 'en', 'ja'], n = (navigator.language || 'ko').toLowerCase();
+  var l = ok.indexOf(q) >= 0 ? q : ok.indexOf(s) >= 0 ? s
+    : n.indexOf('ko') === 0 ? 'ko' : n.indexOf('ja') === 0 ? 'ja' : 'en';
+  document.documentElement.setAttribute('data-l', l);
+  document.documentElement.lang = l;
+  window.MC_TITLES = { ko: '눈싸움 대작전 | MOONLIGHT CRAFT', en: 'Snowball Battle | MOONLIGHT CRAFT', ja: '雪合戦大作戦 | MOONLIGHT CRAFT' };
+})();
+</script>
+</head>
+<body style="background:#111b31">
+
+<div class="pagebar" style="--barbg:#14203a">
+  <div class="wrap bar">
+    <a class="home" href="../" data-nav="../" aria-label="MOONLIGHT CRAFT">← MOONLIGHT CRAFT</a>
+    <div class="lang" role="group" aria-label="언어 · Language · 言語">
+      <button type="button" id="l-ko" data-set="ko" aria-pressed="true">한국어</button>
+      <button type="button" id="l-en" data-set="en" aria-pressed="false">EN</button>
+      <button type="button" id="l-ja" data-set="ja" aria-pressed="false">日本語</button>
+    </div>
+  </div>
+</div>
+
+<section class="sb" id="snowball-battle">
+  <div class="sb-banner"><img src="../assets/sb_key.webp" width="1024" height="500" alt="썰매를 타고 눈덩이를 든 아이 넷 · Four kids on sleds with snowballs · そりに乗って雪玉を持つ子ども4人"></div>
+  <div class="wrap game-grid">
+    <div class="about">
+      <p class="eyebrow ko" lang="ko">새로 만드는 게임</p>
+      <p class="eyebrow en" lang="en">New in the workshop</p>
+      <p class="eyebrow ja" lang="ja">新しく作っているゲーム</p>
+      <h2><img class="icon" src="../assets/sb_icon.png" width="512" height="512" alt=""><span class="word"><span class="ko" lang="ko">눈싸움 대작전</span><span class="en" lang="en">Snowball Battle</span><span class="ja" lang="ja">雪合戦大作戦</span><small class="en" lang="en">눈싸움 대작전 · a pixel snowball fight</small><small class="ja" lang="ja">눈싸움 대작전：ドットの雪合戦</small></span></h2>
+      <p class="tag ko" lang="ko">아이 여덟 명이 눈덩이를 주고받는 도트 턴제 눈싸움이에요. 바람을 읽고, 각도와 힘을 맞춰 던져요.</p>
+      <p class="tag en" lang="en">A turn-based pixel snowball fight for eight kids. Read the wind, set your angle and power, and throw.</p>
+      <p class="tag ja" lang="ja">子ども8人が雪玉を投げ合う、ドットのターン制雪合戦です。風を読み、角度と力を合わせて投げます。</p>
+      <p class="story ko" lang="ko">아이마다 던지는 눈덩이와 필살기가 달라요. 특수 눈덩이와 두 번 던지기 같은 아이템으로 판을 뒤집어요. 혼자서도, 한 폰으로 둘이서도, 멀리 있는 친구와도 놀아요.</p>
+      <p class="story en" lang="en">Every kid has their own snowballs and super throw. Turn a match around with special snowballs and items like the double throw. Play alone, share one phone, or meet friends far away.</p>
+      <p class="story ja" lang="ja">子どもごとに投げる雪玉と必殺技がちがいます。特別な雪玉や2回投げなどのアイテムで逆転をねらいます。ひとりでも、スマホ1台でふたりでも、遠くの友だちとも遊べます。</p>
+      <ul class="facts ko" lang="ko">
+        <li style="--c:#bfe6ff">혼자서: 바로 한 판, 단계 도전 30단계와 끝없는 도전(세계 여행 지도), 9단계 튜토리얼</li>
+        <li style="--c:#e8c06c">같이: 1&nbsp;대&nbsp;1, 2&nbsp;대&nbsp;2, 3&nbsp;대&nbsp;3, 대장 놀이(2&nbsp;대&nbsp;1, 3&nbsp;대&nbsp;1), 세 판 승부</li>
+        <li style="--c:#ff7f7f">개인전: 3명부터 6명까지 모두 따로 싸워, 마지막까지 버티면 1등</li>
+        <li style="--c:#7fe0a0">깃발 가까이: 깃발에 가장 가까이 던질수록 점수</li>
+        <li style="--c:#c9a7ff">사람마다 고르는 도움(없음, 조금, 많이): 체력이 늘고 조준선이 길어져서 서툰 친구도 함께 겨뤄요</li>
+        <li style="--c:#7fd6ff">한 폰으로, 같은 와이파이의 근처 친구와, 인터넷 방(열린 방 목록, 비밀번호 방)에서. 중간에 나간 자리는 컴퓨터가 이어 받아요</li>
+        <li style="--c:#ffb36b">전장 14곳을 세계 지도에서 골라요</li>
+      </ul>
+      <ul class="facts en" lang="en">
+        <li style="--c:#bfe6ff">Solo: a quick match, Stage Challenge with 30 stages plus Endless Challenge on a world travel map, and a 9-step tutorial</li>
+        <li style="--c:#e8c06c">Together: 1 vs 1, 2 vs 2, 3 vs 3, Boss Play (2 vs 1, 3 vs 1) and best of three</li>
+        <li style="--c:#ff7f7f">Free-for-all for 3 to 6: everyone on their own, and the last one standing wins</li>
+        <li style="--c:#7fe0a0">Closest to the Flag: the nearer your snowball lands to the flag, the more points</li>
+        <li style="--c:#c9a7ff">Everyone picks their own help (none, a little, a lot): more health and a longer aim line, so new players can keep up</li>
+        <li style="--c:#7fd6ff">Play on one phone, with friends nearby on the same Wi-Fi, or in internet rooms (an open room list, PIN rooms). If someone leaves, the computer takes their place</li>
+        <li style="--c:#ffb36b">14 battlefields to pick on a world map</li>
+      </ul>
+      <ul class="facts ja" lang="ja">
+        <li style="--c:#bfe6ff">ひとりで：すぐに1回、ステージチャレンジ30ステージとエンドレスチャレンジ（世界旅行マップ）、9ステップのチュートリアル</li>
+        <li style="--c:#e8c06c">みんなで：1対1、2対2、3対3、ボスあそび（2対1、3対1）、3本勝負</li>
+        <li style="--c:#ff7f7f">個人戦（3〜6人）：全員がばらばらに戦い、最後まで残った人が1位</li>
+        <li style="--c:#7fe0a0">旗ねらい：旗の近くに投げるほど高い点数</li>
+        <li style="--c:#c9a7ff">人ごとに選べるおたすけ（なし・少し・たくさん）：体力が増え、ねらい線が長くなるので、慣れていない友だちもいっしょに競えます</li>
+        <li style="--c:#7fd6ff">スマホ1台で、同じWi-Fiの近くの友だちと、インターネットの部屋（公開ルーム一覧、パスワード付きルーム）で。途中で抜けた席はコンピューターが引き継ぎます</li>
+        <li style="--c:#ffb36b">世界地図から選べるバトルフィールド14か所</li>
+      </ul>
+      <div class="note">
+        <h3 class="ko" lang="ko">약속</h3>
+        <h3 class="en" lang="en">Our promise</h3>
+        <h3 class="ja" lang="ja">お約束</h3>
+        <ul class="ko" lang="ko">
+          <li>광고와 결제가 없어요.</li>
+          <li>확률형 뽑기가 없어요.</li>
+          <li>채팅과 자유 글이 없어요. 별명은 게임이 지어 줘요.</li>
+          <li>혼자 놀기, 한 폰으로 같이 하기, 같은 와이파이의 근처 친구와는 인터넷 없이 돼요.</li>
+        </ul>
+        <ul class="en" lang="en">
+          <li>No ads and no purchases.</li>
+          <li>No loot boxes.</li>
+          <li>No chat and no free text: the game picks your nickname.</li>
+          <li>Solo play, one-phone play and friends nearby on the same Wi-Fi work without the internet.</li>
+        </ul>
+        <ul class="ja" lang="ja">
+          <li>広告も課金もありません。</li>
+          <li>ガチャはありません。</li>
+          <li>チャットや自由入力はありません。ニックネームはゲームがつけます。</li>
+          <li>ひとり遊び、スマホ1台のふたり遊び、同じWi-Fiの近くの友だちとの対戦は、インターネットなしで遊べます。</li>
+        </ul>
+        <small class="ko" lang="ko">전체이용가예요. 게임이 멈췄을 때의 오류 기록과, 인터넷 방에서 놀 때의 연결 정보만 보내요.</small>
+        <small class="en" lang="en">Rated for all ages. The game sends only crash reports, plus connection details while you play in an internet room.</small>
+        <small class="ja" lang="ja">全年齢向けです。送るのは、ゲームが止まったときのエラー記録と、インターネットの部屋で遊ぶときの接続情報だけです。</small>
+      </div>
+      <p class="status ko" lang="ko">지금은 비공개 테스트 중이에요. 한국 Google&nbsp;Play와 App&nbsp;Store에 먼저 나와요. 게임 안 글은 한국어예요.</p>
+      <p class="status en" lang="en">In closed testing now, coming first to Google&nbsp;Play and the App&nbsp;Store in Korea. The game is in Korean.</p>
+      <p class="status ja" lang="ja">現在クローズドテスト中です。まず韓国の Google&nbsp;Play と App&nbsp;Store で配信します。ゲーム内の文字は韓国語です。</p>
+      <div class="actions">
+        <span class="btn off ko" lang="ko">곧 출시</span>
+        <span class="btn off en" lang="en">Coming soon</span>
+        <span class="btn off ja" lang="ja">近日配信</span>
+        <a class="ko" lang="ko" href="privacy/">개인정보처리방침</a>
+        <a class="en" lang="en" href="privacy/#en">Privacy Policy</a>
+        <a class="ja" lang="ja" href="privacy/#en">プライバシーポリシー（英語）</a>
+      </div>
+    </div>
+    <div class="wshots" tabindex="0" role="group" aria-label="눈싸움 대작전 게임 화면 · Snowball Battle screenshots · ゲーム画面">
+      <figure class="wshot"><img src="../assets/sb_worldmap.webp" width="960" height="540" loading="lazy" alt="세계 지도에서 전장을 고르는 화면 · Picking a battlefield on the world map · 世界地図でバトルフィールドを選ぶ画面"><figcaption><span class="ko" lang="ko">세계 지도에서 전장 고르기</span><span class="en" lang="en">Pick a battlefield on the world map</span><span class="ja" lang="ja">世界地図でバトルフィールド選び</span></figcaption></figure>
+      <figure class="wshot"><img src="../assets/sb_ffa.webp" width="960" height="540" loading="lazy" alt="여섯 아이가 겨루는 개인전 판 · A six-player free-for-all · 6人の個人戦"><figcaption><span class="ko" lang="ko">여섯 명이 겨루는 개인전</span><span class="en" lang="en">A six-player free-for-all</span><span class="ja" lang="ja">6人で戦う個人戦</span></figcaption></figure>
+      <figure class="wshot"><img src="../assets/sb_dune.webp" width="960" height="540" loading="lazy" alt="모래 놀이 사막의 사암 아치 앞 판 · Sandbox Desert, by the sandstone arch · 砂あそびの砂漠、砂岩のアーチの前"><figcaption><span class="ko" lang="ko">모래 놀이 사막: 모래로 모래싸움</span><span class="en" lang="en">Sandbox Desert: a sand fight</span><span class="ja" lang="ja">砂あそびの砂漠：砂で砂合戦</span></figcaption></figure>
+      <figure class="wshot"><img src="../assets/sb_aurora.webp" width="960" height="540" loading="lazy" alt="오로라가 뜬 밤의 오로라 마을 · Aurora Village at night · オーロラが出た夜のオーロラの村"><figcaption><span class="ko" lang="ko">오로라 마을의 밤</span><span class="en" lang="en">Night in Aurora Village</span><span class="ja" lang="ja">オーロラの村の夜</span></figcaption></figure>
+    </div>
+  </div>
+  <section class="wrap fields">
+    <h3 class="ko" lang="ko">세계 지도 위 전장 14곳</h3>
+    <h3 class="en" lang="en">14 battlefields around the world map</h3>
+    <h3 class="ja" lang="ja">世界地図のバトルフィールド14か所</h3>
+    <p class="ko" lang="ko">전장마다 땅과 장치가 달라요. 모래 놀이 사막에선 눈 대신 모래로 싸우고, 학교 운동장에선 정글짐과 골대가 눈덩이를 막고, 제주 돌담길엔 바닷바람이 불어요.</p>
+    <p class="en" lang="en">Every battlefield has its own ground and gadgets. In Sandbox Desert you fight with sand instead of snow, the jungle gym and the goal on the school playground stop your snowballs, and a sea breeze blows along Jeju's stone walls.</p>
+    <p class="ja" lang="ja">バトルフィールドごとに地面としかけがちがいます。砂あそびの砂漠では雪のかわりに砂で戦い、学校の運動場ではジャングルジムとゴールが雪玉をさえぎり、済州の石垣道には海風が吹きます。</p>
+    <ul class="chips ko" lang="ko">
+      <li>눈언덕</li><li>얼음 호수</li><li>절벽 산장</li><li>눈썰매장</li><li>크리스마스 마을</li><li>소나무 숲</li><li>빌딩 옥상</li><li>풍차 마을</li><li>사막 눈 축제</li><li>일본 산골 마을</li><li class="sand">모래 놀이 사막</li><li>학교 운동장</li><li>제주 돌담길</li><li>오로라 마을</li>
+    </ul>
+    <ul class="chips en" lang="en">
+      <li>Snow Hill</li><li>Frozen Lake</li><li>Cliffside Lodge</li><li>Sledding Slope</li><li>Christmas Village</li><li>Pine Forest</li><li>Rooftops</li><li>Windmill Village</li><li>Desert Snow Festival</li><li>Japanese Mountain Village</li><li class="sand">Sandbox Desert</li><li>School Playground</li><li>Jeju Stone Walls</li><li>Aurora Village</li>
+    </ul>
+    <ul class="chips ja" lang="ja">
+      <li>雪の丘</li><li>凍った湖</li><li>崖の山小屋</li><li>そり場</li><li>クリスマスの村</li><li>松の森</li><li>ビルの屋上</li><li>風車の村</li><li>砂漠の雪まつり</li><li>日本の山里</li><li class="sand">砂あそびの砂漠</li><li>学校の運動場</li><li>済州の石垣道</li><li>オーロラの村</li>
+    </ul>
+    <p class="ko" lang="ko">바람은 차례마다 바뀌고, 날씨는 맑음, 돌풍, 함박눈, 눈부심 넷이에요. 판 막바지엔 눈보라가 몰려와요.</p>
+    <p class="en" lang="en">The wind changes every turn, and the weather can be clear, gusty, heavy snow or blinding glare. Near the end of a match, a blizzard rolls in.</p>
+    <p class="ja" lang="ja">風はターンごとに変わり、天気は晴れ、突風、大雪、まぶしさの4つ。試合の終盤には吹雪がやってきます。</p>
+  </section>
+</section>
+
+<div class="wrap back"><a class="btn blue" href="../" data-nav="../"><span class="ko" lang="ko">← 모든 게임 보기</span><span class="en" lang="en">← All games</span><span class="ja" lang="ja">← すべてのゲーム</span></a></div>
+
+<footer>
+  <div class="wrap foot">
+    <p class="foot-name">MOONLIGHT CRAFT</p>
+    <p><span class="ko" lang="ko">문의</span><span class="en" lang="en">Contact</span><span class="ja" lang="ja">お問い合わせ</span>: <a href="mailto:moonlight.craft.studio@gmail.com">moonlight.craft.studio@gmail.com</a></p>
+    <p class="mini">© 2026 MOONLIGHT CRAFT · <span class="ko" lang="ko">글꼴</span><span class="en" lang="en">Fonts</span><span class="ja" lang="ja">フォント</span>: <a href="../assets/fonts/Galmuri_OFL_License.txt">Galmuri</a>, <a href="../assets/fonts/Jua_OFL_License.txt">Jua</a>, <a href="../assets/fonts/DotGothic16_OFL_License.txt">DotGothic16</a>, <a href="../assets/fonts/MPLUSRounded1c_OFL_License.txt">M PLUS Rounded 1c</a> (SIL OFL 1.1)</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement, buttons = document.querySelectorAll('.lang button');
+  function show(l) {
+    root.setAttribute('data-l', l);
+    root.lang = l;
+    if (window.MC_TITLES && MC_TITLES[l]) document.title = MC_TITLES[l];
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-set') === l)); });
+    document.querySelectorAll('video').forEach(function (v) { v.pause(); });
+    // links between the home and the game pages carry the language along
+    document.querySelectorAll('a[data-nav]').forEach(function (a) { a.setAttribute('href', a.getAttribute('data-nav') + '?lang=' + l); });
+  }
+  show(root.getAttribute('data-l'));
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var l = b.getAttribute('data-set');
+      show(l);
+      try { localStorage.setItem('mc-lang', l); } catch (e) {}
+    });
+  });
+})();
+</script>
+</body>
+</html>
