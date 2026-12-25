@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ko" data-l="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>달빛 활빈당 | MOONLIGHT CRAFT</title>
+<meta name="description" content="달이 뜨지 않는 마을을 위해 밤마다 궁궐 담을 넘는 도트 카드 게임, 달빛 활빈당. 주인공 일곱과 요괴 43가지, 광고 없이 인터넷 없이. 지금 비공개 테스트 중이에요.">
+<meta name="theme-color" content="#1a1d3f">
+<link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="alternate" hreflang="ko" href="https://moonlightcraftstudio-hub.github.io/hwalbindang/?lang=ko">
+<link rel="alternate" hreflang="en" href="https://moonlightcraftstudio-hub.github.io/hwalbindang/?lang=en">
+<link rel="alternate" hreflang="ja" href="https://moonlightcraftstudio-hub.github.io/hwalbindang/?lang=ja">
+<link rel="alternate" hreflang="x-default" href="https://moonlightcraftstudio-hub.github.io/hwalbindang/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MOONLIGHT CRAFT">
+<meta property="og:title" content="달빛 활빈당 | MOONLIGHT CRAFT">
+<meta property="og:description" content="밤마다 궁궐 담을 넘어 달빛을 되찾는 도트 카드 게임. Slip over the palace wall and bring the moonlight home. 夜ごと宮殿の塀をこえて、月の光を取りもどす。">
+<meta property="og:url" content="https://moonlightcraftstudio-hub.github.io/hwalbindang/">
+<meta property="og:image" content="https://moonlightcraftstudio-hub.github.io/assets/hw_og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../assets/fonts/galmuri11-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=20261225">
+<script>
+(function () {
+  var q = null, s = null;
+  try { q = new URLSearchParams(location.search).get('lang'); s = localStorage.getItem('mc-lang'); } catch (e) {}
+  var ok = ['ko', 'en', 'ja'], n = (navigator.language || 'ko').toLowerCase();
+  var l = ok.indexOf(q) >= 0 ? q : ok.indexOf(s) >= 0 ? s
+    : n.indexOf('ko') === 0 ? 'ko' : n.indexOf('ja') === 0 ? 'ja' : 'en';
+  document.documentElement.setAttribute('data-l', l);
+  document.documentElement.lang = l;
+  window.MC_TITLES = { ko: '달빛 활빈당 | MOONLIGHT CRAFT', en: 'Moonlight Outlaws | MOONLIGHT CRAFT', ja: '月あかり活貧党 | MOONLIGHT CRAFT' };
+})();
+</script>
+</head>
+<body style="background:#12142e">
+
+<div class="pagebar" style="--barbg:#1a1d3f">
+  <div class="wrap bar">
+    <a class="home" href="../" data-nav="../" aria-label="MOONLIGHT CRAFT">← MOONLIGHT CRAFT</a>
+    <div class="lang" role="group" aria-label="언어 · Language · 言語">
+      <button type="button" id="l-ko" data-set="ko" aria-pressed="true">한국어</button>
+      <button type="button" id="l-en" data-set="en" aria-pressed="false">EN</button>
+      <button type="button" id="l-ja" data-set="ja" aria-pressed="false">日本語</button>
+    </div>
+  </div>
+</div>
+
+<section class="hw" id="hwalbindang">
+  <div class="hw-banner"><img class="ko" src="../assets/hw_key_ko.webp" width="1024" height="500" alt="보름달 아래 담장 위에 모인 주인공 일곱"><img class="en" src="../assets/hw_key_en.webp" width="1024" height="500" alt="The seven heroes gathered on a wall under the full moon"><img class="ja" src="../assets/hw_key_ja.webp" width="1024" height="500" alt="満月の下、塀の上に集まった主人公七人"></div>
+  <div class="wrap game-grid">
+    <div class="about">
+<p class="eyebrow ko" lang="ko">새로 만드는 게임</p>
+<p class="eyebrow en" lang="en">New in the workshop</p>
+<p class="eyebrow ja" lang="ja">新しく作っているゲーム</p>
+      <h2><img class="icon" src="../assets/hw_icon.png" width="512" height="512" alt=""><span class="word"><span class="ko" lang="ko">달빛 활빈당</span><span class="en" lang="en">Moonlight Outlaws</span><span class="ja" lang="ja">月あかり活貧党</span><small class="en" lang="en">달빛 활빈당 · a pixel art card game</small><small class="ja" lang="ja">달빛 활빈당：ドット絵のカードゲーム</small></span></h2>
+<p class="tag ko" lang="ko">달이 뜨지 않는 마을을 위해 밤마다 궁궐 담을 넘어, 갇힌 달빛을 되찾아 오는 도트 카드 게임이에요.</p>
+<p class="tag en" lang="en">The moon never rises over this village. Slip over the palace wall each night and bring its moonlight home, in a pixel art card game.</p>
+<p class="tag ja" lang="ja">月ののぼらない村のために、夜ごと宮殿の塀をこえて、閉じこめられた月の光を取りもどすドット絵カードゲームです。</p>
+<p class="story ko" lang="ko">센 카드를 내려면 달빛이 들어요. 그런데 마을의 불을 켜는 것도 싸움에서 모은 달빛이에요. 지금 쓸지, 아껴서 가져갈지 밤마다 골라요. 보름달이 뜨는 차례를 기다렸다가 크게 터뜨리는 재미도 있어요.</p>
+<p class="story en" lang="en">Strong cards cost moonlight, and so does every lamp in the village. Spend it now or carry it home? You decide all night long, waiting for the turn when the moon is full to let everything go at once.</p>
+<p class="story ja" lang="ja">強い札を出すには月の光がいります。でも、村のあかりをともすのも戦いで集めた月の光。いま使うか、持ち帰るか、毎晩えらびます。満月の番を待って大きく決めるのも楽しみです。</p>
+      <ul class="facts ko" lang="ko">
+        <li style="--c:#ffe9a8">주인공 일곱: 저마다 다른 재주로 밤을 이끌어요</li>
+        <li style="--c:#a9d0ff">카드 327장과 둘이 친해지면 생기는 둘만의 카드 21장</li>
+        <li style="--c:#ff9d7a">둘이 순서를 맞추면 터지는 합동 공격 12가지</li>
+        <li style="--c:#c9a7ff">요괴 43가지, 그 가운데 우두머리 11</li>
+        <li style="--c:#8fe3c0">보물 150가지로 그날 밤만의 덱 만들기</li>
+        <li style="--c:#ffb36b">날마다 하나씩 푸는 문제 &#8216;오늘의 한 수&#8217;</li>
+      </ul>
+      <ul class="facts en" lang="en">
+        <li style="--c:#ffe9a8">Seven heroes, each leading the night with a talent of their own</li>
+        <li style="--c:#a9d0ff">327 cards, plus 21 shared cards for heroes who grow close</li>
+        <li style="--c:#ff9d7a">12 combos that go off when two heroes get the order right</li>
+        <li style="--c:#c9a7ff">43 spirits, 11 of them bosses</li>
+        <li style="--c:#8fe3c0">150 relics to build a new deck every night</li>
+        <li style="--c:#ffb36b">Move of the Day: one small battle puzzle a day</li>
+      </ul>
+      <ul class="facts ja" lang="ja">
+        <li style="--c:#ffe9a8">主人公は七人。それぞれちがう特技で夜をひっぱります</li>
+        <li style="--c:#a9d0ff">札327枚と、仲よくなった二人だけの札21枚</li>
+        <li style="--c:#ff9d7a">二人で順番を合わせると決まる合わせ技12種類</li>
+        <li style="--c:#c9a7ff">妖怪43種、そのうち親玉が11体</li>
+        <li style="--c:#8fe3c0">宝物150種で、その夜だけの山札を作ります</li>
+        <li style="--c:#ffb36b">一日一問の「今日の一手」</li>
+      </ul>
+      <div class="note">
+<h3 class="ko" lang="ko">약속</h3>
+<h3 class="en" lang="en">Our promise</h3>
+<h3 class="ja" lang="ja">お約束</h3>
+      <ul class="ko" lang="ko">
+        <li>광고가 없어요.</li>
+        <li>게임 안에서 따로 파는 것이 없어요. 새 옷도 놀아서 받아요.</li>
+        <li>인터넷 없이 할 수 있어요.</li>
+        <li>회원 가입이 없고, 개인정보를 모으지 않아요.</li>
+      </ul>
+      <ul class="en" lang="en">
+        <li>No ads.</li>
+        <li>Nothing extra to buy in the game. New outfits are earned by playing.</li>
+        <li>Plays without the internet.</li>
+        <li>No sign-up, and we collect no personal information.</li>
+      </ul>
+      <ul class="ja" lang="ja">
+        <li>広告はありません。</li>
+        <li>ゲームの中で別に買うものはありません。新しい服も遊んで手に入れます。</li>
+        <li>インターネットなしで遊べます。</li>
+        <li>会員登録はなく、個人情報も集めません。</li>
+      </ul>
+<small class="ko" lang="ko">기록은 폰 안에 저장돼요. 한국어, 영어, 일본어로 할 수 있어요.</small>
+<small class="en" lang="en">Your progress is saved on your phone. Playable in Korean, English and Japanese.</small>
+<small class="ja" lang="ja">記録はスマホの中に保存されます。韓国語、英語、日本語で遊べます。</small>
+      </div>
+<p class="status ko" lang="ko">지금은 Google&nbsp;Play에서 비공개 테스트 중이에요. App&nbsp;Store에도 준비하고 있어요.</p>
+<p class="status en" lang="en">In closed testing on Google&nbsp;Play now, with the App&nbsp;Store to follow.</p>
+<p class="status ja" lang="ja">現在 Google&nbsp;Play でクローズドテスト中です。App&nbsp;Store の準備も進めています。</p>
+      <div class="actions">
+        <span class="btn off ko" lang="ko">곧 출시</span><span class="btn off en" lang="en">Coming soon</span><span class="btn off ja" lang="ja">近日配信</span>
+        <a class="ko" lang="ko" href="privacy/">개인정보처리방침</a>
+        <a class="en" lang="en" href="privacy/#en">Privacy Policy</a>
+        <a class="ja" lang="ja" href="privacy/#ja">プライバシーポリシー</a>
+      </div>
+    </div>
+    <div class="shots hw-shots" tabindex="0" role="group" aria-label="달빛 활빈당 게임 화면 · Moonlight Outlaws screenshots · ゲーム画面">
+      <figure class="shot"><img class="ko" src="../assets/hw_shot_ko_fight.webp" width="540" height="960" loading="lazy" alt="카드를 고르는 싸움 화면"><img class="en" src="../assets/hw_shot_en_fight.webp" width="540" height="960" loading="lazy" alt="Choosing a card in battle"><img class="ja" src="../assets/hw_shot_ja_fight.webp" width="540" height="960" loading="lazy" alt="札をえらぶ戦いの画面"></figure>
+      <figure class="shot"><img class="ko" src="../assets/hw_shot_ko_boss.webp" width="540" height="960" loading="lazy" alt="불개와 싸우는 화면"><img class="en" src="../assets/hw_shot_en_boss.webp" width="540" height="960" loading="lazy" alt="Facing Bulgae, the fire dog"><img class="ja" src="../assets/hw_shot_ja_boss.webp" width="540" height="960" loading="lazy" alt="火の犬との戦い"></figure>
+      <figure class="shot"><img class="ko" src="../assets/hw_shot_ko_village.webp" width="540" height="960" loading="lazy" alt="모아 온 달빛을 마을에 붓는 화면"><img class="en" src="../assets/hw_shot_en_village.webp" width="540" height="960" loading="lazy" alt="Pouring moonlight into the village"><img class="ja" src="../assets/hw_shot_ja_village.webp" width="540" height="960" loading="lazy" alt="集めた月の光を村に注ぐ画面"></figure>
+      <figure class="shot"><img class="ko" src="../assets/hw_shot_ko_heroes.webp" width="540" height="960" loading="lazy" alt="새 옷을 입은 주인공 일곱"><img class="en" src="../assets/hw_shot_en_heroes.webp" width="540" height="960" loading="lazy" alt="The seven heroes in new outfits"><img class="ja" src="../assets/hw_shot_ja_heroes.webp" width="540" height="960" loading="lazy" alt="新しい服を着た主人公七人"></figure>
+    </div>
+  </div>
+  <div class="wrap hw-two">
+  <section class="hw-crew">
+<h3 class="ko" lang="ko">밤을 이끄는 일곱 사람</h3>
+<h3 class="en" lang="en">Seven who lead the night</h3>
+<h3 class="ja" lang="ja">夜をひっぱる七人</h3>
+    <ul>
+      <li style="--c:#ffe9a8"><b><span class="ko" lang="ko">윤슬</span><span class="en" lang="en">Yunseul</span><span class="ja" lang="ja">ユンスル</span></b><span class="ko" lang="ko">모아 둔 달빛이 많을수록 칼이 세져요.</span><span class="en" lang="en">Her sword grows stronger the more moonlight you save.</span><span class="ja" lang="ja">ためた月の光が多いほど、刀が強くなります。</span></li>
+      <li style="--c:#a9d0ff"><b><span class="ko" lang="ko">바우</span><span class="en" lang="en">Bawoo</span><span class="ja" lang="ja">バウ</span></b><span class="ko" lang="ko">앞에서 막고, 막은 만큼 되갚아요.</span><span class="en" lang="en">Stands in front, blocks, and pays it back.</span><span class="ja" lang="ja">前に立って受け止め、その分をやり返します。</span></li>
+      <li style="--c:#ff9d7a"><b><span class="ko" lang="ko">초롱</span><span class="en" lang="en">Chorong</span><span class="ja" lang="ja">チョロン</span></b><span class="ko" lang="ko">붙인 불씨가 옆 요괴에게 번져요.</span><span class="en" lang="en">Her fires jump from one spirit to the next.</span><span class="ja" lang="ja">つけた火が、となりの妖怪に燃えうつります。</span></li>
+      <li style="--c:#c9a7ff"><b><span class="ko" lang="ko">덩실</span><span class="en" lang="en">Dungsil</span><span class="ja" lang="ja">ドンシル</span></b><span class="ko" lang="ko">탈을 바꿔 쓰며 장단을 맞춰요.</span><span class="en" lang="en">Swaps masks and keeps the beat.</span><span class="ja" lang="ja">面をつけ替えながら拍子を合わせます。</span></li>
+      <li style="--c:#8fe3c0"><b><span class="ko" lang="ko">그리메</span><span class="en" lang="en">Geurime</span><span class="ja" lang="ja">クリメ</span></b><span class="ko" lang="ko">그린 호랑이가 종이에서 나와 싸워요.</span><span class="en" lang="en">The tigers she paints climb off the paper and fight.</span><span class="ja" lang="ja">描いたトラが紙から出てきて戦います。</span></li>
+      <li style="--c:#ffb36b"><b><span class="ko" lang="ko">솔메</span><span class="en" lang="en">Solme</span><span class="ja" lang="ja">ソルメ</span></b><span class="ko" lang="ko">부적을 겹겹이 붙였다 한 번에 터뜨려요.</span><span class="en" lang="en">Layers Seal upon Seal, then bursts them all.</span><span class="ja" lang="ja">お札を何枚もはって、一度にはじけさせます。</span></li>
+      <li style="--c:#ff7f7f"><b><span class="ko" lang="ko">마루</span><span class="en" lang="en">Maru</span><span class="ja" lang="ja">マル</span></b><span class="ko" lang="ko">화살을 모았다가 한꺼번에 쏴요.</span><span class="en" lang="en">Readies arrows and lets them go together.</span><span class="ja" lang="ja">矢をためて、まとめて放ちます。</span></li>
+    </ul>
+  </section>
+  <section class="hw-film">
+<h3 class="ko" lang="ko">오프닝</h3>
+<h3 class="en" lang="en">Opening</h3>
+<h3 class="ja" lang="ja">オープニング</h3>
+    <video controls playsinline preload="none" poster="../assets/hw_opening.webp" width="540" height="1170" aria-label="달빛 활빈당 오프닝 · Opening film · オープニング"><source src="../assets/hw_opening.mp4" type="video/mp4"></video>
+<p class="credit ko" lang="ko">이 게임은 국립국악원이 공공누리 제1유형으로 개방한 &#8217;국악기 디지털 음원&#8217;을 이용했으며, 원본은 국립국악원 누리집(www.gugak.go.kr/digitaleum)에서 무료로 받을 수 있습니다. 위 공공기관과 저작권자는 이 게임을 후원하거나 보증하지 않습니다.</p>
+<p class="credit en" lang="en">This game uses &quot;Digital Sound Sources of Traditional Korean Instruments&quot;, released by the National Gugak Center under KOGL Type 1. The originals are available free of charge on the National Gugak Center website (www.gugak.go.kr/digitaleum). The public institution and copyright holders named above do not sponsor or endorse this game.</p>
+<p class="credit ja" lang="ja">このゲームは、国立国楽院が公共ヌリ第1類型として開放した「国楽器デジタル音源」を利用しており、原本は国立国楽院のウェブサイト(www.gugak.go.kr/digitaleum)から無料で入手できます。 上記の公共機関および著作権者は、このゲームを後援または保証するものではありません。</p>
+  </section>
+  </div>
+</section>
+
+<div class="wrap back"><a class="btn blue" href="../" data-nav="../"><span class="ko" lang="ko">← 모든 게임 보기</span><span class="en" lang="en">← All games</span><span class="ja" lang="ja">← すべてのゲーム</span></a></div>
+
+<footer>
+  <div class="wrap foot">
+    <p class="foot-name">MOONLIGHT CRAFT</p>
+    <p><span class="ko" lang="ko">문의</span><span class="en" lang="en">Contact</span><span class="ja" lang="ja">お問い合わせ</span>: <a href="mailto:moonlight.craft.studio@gmail.com">moonlight.craft.studio@gmail.com</a></p>
+    <p class="mini">© 2026 MOONLIGHT CRAFT · <span class="ko" lang="ko">글꼴</span><span class="en" lang="en">Fonts</span><span class="ja" lang="ja">フォント</span>: <a href="../assets/fonts/Galmuri_OFL_License.txt">Galmuri</a>, <a href="../assets/fonts/Jua_OFL_License.txt">Jua</a>, <a href="../assets/fonts/DotGothic16_OFL_License.txt">DotGothic16</a>, <a href="../assets/fonts/MPLUSRounded1c_OFL_License.txt">M PLUS Rounded 1c</a> (SIL OFL 1.1)</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement, buttons = document.querySelectorAll('.lang button');
+  function show(l) {
+    root.setAttribute('data-l', l);
+    root.lang = l;
+    if (window.MC_TITLES && MC_TITLES[l]) document.title = MC_TITLES[l];
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-set') === l)); });
+    document.querySelectorAll('video').forEach(function (v) { v.pause(); });
+    // links between the home and the game pages carry the language along
+    document.querySelectorAll('a[data-nav]').forEach(function (a) { a.setAttribute('href', a.getAttribute('data-nav') + '?lang=' + l); });
+  }
+  show(root.getAttribute('data-l'));
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var l = b.getAttribute('data-set');
+      show(l);
+      try { localStorage.setItem('mc-lang', l); } catch (e) {}
+    });
+  });
+})();
+</script>
+</body>
+</html>
