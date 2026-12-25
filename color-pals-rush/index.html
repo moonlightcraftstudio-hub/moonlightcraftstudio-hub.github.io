@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="ko" data-l="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>뿅뿅 컬러 원정대 | MOONLIGHT CRAFT</title>
+<meta name="description" content="뿅뿅 컬러 원정대: 같은 색 친구를 모아 무리를 키우고, 거인으로 합체해 보스를 날려 버리는 달리기 게임이에요.">
+<meta name="theme-color" content="#26104f">
+<link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="alternate" hreflang="ko" href="https://moonlightcraftstudio-hub.github.io/color-pals-rush/?lang=ko">
+<link rel="alternate" hreflang="en" href="https://moonlightcraftstudio-hub.github.io/color-pals-rush/?lang=en">
+<link rel="alternate" hreflang="ja" href="https://moonlightcraftstudio-hub.github.io/color-pals-rush/?lang=ja">
+<link rel="alternate" hreflang="x-default" href="https://moonlightcraftstudio-hub.github.io/color-pals-rush/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MOONLIGHT CRAFT">
+<meta property="og:title" content="뿅뿅 컬러 원정대 | MOONLIGHT CRAFT">
+<meta property="og:description" content="같은 색 친구를 모아 무리를 키우고, 거인으로 합체해 보스를 날려 버리는 달리기 게임이에요. Gather pals of the same color, grow your crowd, then merge into a giant and send the boss flying. 同じ色の友だちを集めて仲間を増やし、巨人に合体してボスをふっとばすランゲームです。">
+<meta property="og:url" content="https://moonlightcraftstudio-hub.github.io/color-pals-rush/">
+<meta property="og:image" content="https://moonlightcraftstudio-hub.github.io/assets/cp_og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../assets/fonts/galmuri11-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=20261220">
+<script>
+(function () {
+  var q = null, s = null;
+  try { q = new URLSearchParams(location.search).get('lang'); s = localStorage.getItem('mc-lang'); } catch (e) {}
+  var ok = ['ko', 'en', 'ja'], n = (navigator.language || 'ko').toLowerCase();
+  var l = ok.indexOf(q) >= 0 ? q : ok.indexOf(s) >= 0 ? s
+    : n.indexOf('ko') === 0 ? 'ko' : n.indexOf('ja') === 0 ? 'ja' : 'en';
+  document.documentElement.setAttribute('data-l', l);
+  document.documentElement.lang = l;
+  window.MC_TITLES = { ko: '뿅뿅 컬러 원정대 | MOONLIGHT CRAFT', en: 'Color Pals Rush | MOONLIGHT CRAFT', ja: 'カラーパルズ・ラッシュ | MOONLIGHT CRAFT' };
+})();
+</script>
+<style>
+/* Color Pals Rush: the snowball page's layout in this game's own colours. */
+.cp { background: linear-gradient(to bottom, #26104f 0, #43208a 45%, #1b0b3c 100%); border-top-color: #7446d0; color: #f5efff; }
+.cp .sb-banner { background: #26104f; }
+.cp .eyebrow, .cp .wshot figcaption { color: #c3a8ff; }
+.cp .icon { border-color: #c3a8ff; box-shadow: 0 5px 0 #1b0b3c; image-rendering: auto; }
+.cp .word { color: #ffdc55; text-shadow: 0 3px 0 #1b0b3c; }
+.cp .word small, .cp .story, .cp .status { color: #dacdff; }
+.cp .note { background: #fff3fb; color: #2c1458; box-shadow: 0 6px 0 #7446d0; }
+.cp .note h3 { background: #2c1458; color: #ffdc55; box-shadow: 0 3px 0 #1b0b3c; }
+.cp .shot, .cp .wshot img { border-color: #fff3fb; background: #1b0b3c; }
+.cp .sb-banner img, .cp .icon { image-rendering: auto; }
+</style>
+</head>
+<body style="background:#1b0b3c">
+
+<div class="pagebar" style="--barbg:#26104f">
+  <div class="wrap bar">
+    <a class="home" href="../" data-nav="../" aria-label="MOONLIGHT CRAFT">← MOONLIGHT CRAFT</a>
+    <div class="lang" role="group" aria-label="언어 · Language · 言語">
+      <button type="button" id="l-ko" data-set="ko" aria-pressed="true">한국어</button>
+      <button type="button" id="l-en" data-set="en" aria-pressed="false">EN</button>
+      <button type="button" id="l-ja" data-set="ja" aria-pressed="false">日本語</button>
+    </div>
+  </div>
+</div>
+
+<section class="sb cp" id="color-pals-rush">
+  <div class="sb-banner"><img src="../assets/cp_banner.webp?v=20261225" width="1024" height="500" alt="무지개 길을 달려오는 보라뿅과 원정대 · The purple captain and crew on a rainbow road · にじの道を走る隊長と遠征隊"></div>
+  <div class="wrap game-grid">
+    <div class="about">
+      <p class="eyebrow ko" lang="ko">테스트 중인 게임</p>
+      <p class="eyebrow en" lang="en">Now in testing</p>
+      <p class="eyebrow ja" lang="ja">テスト中のゲーム</p>
+      <h2><img class="icon" src="../assets/cp_icon.webp?v=20261225" width="192" height="192" alt=""><span class="word"><span class="ko" lang="ko">뿅뿅 컬러 원정대</span><span class="en" lang="en">Color Pals Rush</span><span class="ja" lang="ja">カラーパルズ・ラッシュ</span><small class="en" lang="en">뿅뿅 컬러 원정대 · a color crowd runner</small><small class="ja" lang="ja">뿅뿅 컬러 원정대：色を集めるランナー</small></span></h2>
+      <p class="tag ko" lang="ko">같은 색 친구를 모아 무리를 키우고, 거인으로 합체해 보스를 날려 버리는 달리기 게임이에요.</p>
+      <p class="tag en" lang="en">Gather pals of the same color, grow your crowd, then merge into a giant and send the boss flying.</p>
+      <p class="tag ja" lang="ja">同じ色の友だちを集めて仲間を増やし、巨人に合体してボスをふっとばすランゲームです。</p>
+      <p class="story ko" lang="ko">잿빛 칙칙단이 별마다 색을 훔쳐 갔어요. 보라뿅 대장과 원정대가 행성 열 곳을 돌며 친구들을 구하고, 잃어버린 색을 되찾아요.</p>
+      <p class="story en" lang="en">A gray gang has stolen the colors from every planet. Led by a little purple captain, the crew visits ten planets to rescue friends and bring the colors back.</p>
+      <p class="story ja" lang="ja">灰色の一味が、星という星から色をぬすんでいきました。むらさき色の隊長と遠征隊が10の惑星をめぐり、友だちを助けて、なくした色を取りもどします。</p>
+      <ul class="facts ko" lang="ko">
+        <li style="--c:#b79cff">같은 색은 친구: 같은 색 무리를 만나면 싸우지 않고 통째로 합류해요</li>
+        <li style="--c:#ff9f4a">물감 게이트: 지나가면 원정대 전체가 그 색으로 바뀌어요</li>
+        <li style="--c:#ff7fb0">무지개 뿅타임: 같은 색을 이어서 모으면 잠깐 동안 모든 색이 내 편이 돼요</li>
+        <li style="--c:#ffdc55">거인 합체: 결승선을 지나면 거인 한 명이 되어 보스와 맞붙어요</li>
+        <li style="--c:#6fd6ff">행성 열 곳, 이야기 100판: 얼음길, 용암 틈, 젤리 발판처럼 별마다 길이 달라요</li>
+        <li style="--c:#7fe0a0">꾸미기: 코인으로 모자와 꼬리를 사서 원정대를 꾸며요</li>
+      </ul>
+      <ul class="facts en" lang="en">
+        <li style="--c:#b79cff">Same color, same team: a crowd of your color joins you without a fight</li>
+        <li style="--c:#ff9f4a">Paint gates: run through one and the whole crew changes color</li>
+        <li style="--c:#ff7fb0">Rainbow time: keep collecting one color and, for a moment, every color is on your side</li>
+        <li style="--c:#ffdc55">Giant merge: past the finish line, the crew becomes one giant and takes on the boss</li>
+        <li style="--c:#6fd6ff">Ten planets, 100 story levels: icy roads, lava gaps and jelly pads change the way on every planet</li>
+        <li style="--c:#7fe0a0">Dress up: spend coins on hats and trails for your crew</li>
+      </ul>
+      <ul class="facts ja" lang="ja">
+        <li style="--c:#b79cff">同じ色は友だち：同じ色の集団に会うと、戦わずにまるごと仲間になります</li>
+        <li style="--c:#ff9f4a">ペンキのゲート：通りぬけると、遠征隊がまるごとその色に変わります</li>
+        <li style="--c:#ff7fb0">にじいろタイム：同じ色を続けて集めると、少しの間すべての色が味方になります</li>
+        <li style="--c:#ffdc55">巨人に合体：ゴールをこえると、ひとりの巨人になってボスと戦います</li>
+        <li style="--c:#6fd6ff">10の惑星、物語は100ステージ：氷の道、溶岩のすき間、ゼリーの足場など、星ごとに道がちがいます</li>
+        <li style="--c:#7fe0a0">おしゃれ：コインで帽子やしっぽを買って、遠征隊をかざります</li>
+      </ul>
+      <div class="note">
+        <h3 class="ko" lang="ko">미리 알려 드려요</h3>
+        <h3 class="en" lang="en">Good to know</h3>
+        <h3 class="ja" lang="ja">ご案内</h3>
+        <ul class="ko" lang="ko">
+          <li>손가락 하나로 할 수 있어요.</li>
+          <li>광고가 있어요. 대부분은 원할 때만 눌러서 보는 광고예요.</li>
+          <li>광고 제거 상품을 사면 전면 광고가 나오지 않아요.</li>
+          <li>인터넷 없이도 할 수 있어요.</li>
+        </ul>
+        <ul class="en" lang="en">
+          <li>One finger is all you need.</li>
+          <li>There are ads, and most of them play only when you choose to watch.</li>
+          <li>Buying ad removal turns off the full-screen ads.</li>
+          <li>You can play offline.</li>
+        </ul>
+        <ul class="ja" lang="ja">
+          <li>指1本で遊べます。</li>
+          <li>広告があります。ほとんどは、見たいときだけ押して見る広告です。</li>
+          <li>広告除去を購入すると、全画面広告が出なくなります。</li>
+          <li>インターネットなしでも遊べます。</li>
+        </ul>
+      </div>
+      <p class="status ko" lang="ko">지금은 Google&nbsp;Play에서 비공개 테스트 중이에요. 게임 안 글은 한국어예요.</p>
+      <p class="status en" lang="en">In closed testing on Google&nbsp;Play now. The game is in Korean.</p>
+      <p class="status ja" lang="ja">現在 Google&nbsp;Play でクローズドテスト中です。ゲーム内の文字は韓国語です。</p>
+      <div class="actions">
+        <span class="btn off ko" lang="ko">비공개 테스트 중</span>
+        <span class="btn off en" lang="en">In closed testing</span>
+        <span class="btn off ja" lang="ja">クローズドテスト中</span>
+      </div>
+    </div>
+    <div class="shots" tabindex="0" role="group" aria-label="뿅뿅 컬러 원정대 게임 화면 · Color Pals Rush screenshots · ゲーム画面">
+      <figure class="shot s1"><img src="../assets/cp_shot_join.webp?v=20261225" width="540" height="960" loading="lazy" alt="같은 색 친구가 우르르 합류 · Pals of the same color join in · 同じ色の友だちがどっと合流"></figure>
+      <figure class="shot s2"><img src="../assets/cp_shot_boss.webp?v=20261225" width="540" height="960" loading="lazy" alt="거인으로 합체해 보스와 대결 · The giant takes on a boss · 巨人になってボスと対決"></figure>
+      <figure class="shot s3"><img src="../assets/cp_shot_rainbow.webp?v=20261225" width="540" height="960" loading="lazy" alt="모든 색이 내 편, 무지개 뿅타임 · Rainbow time · にじいろタイム"></figure>
+      <figure class="shot s4"><img src="../assets/cp_shot_lava.webp?v=20261225" width="540" height="960" loading="lazy" alt="용암이 흐르는 행성 · A planet of lava · 溶岩の惑星"></figure>
+    </div>
+  </div>
+</section>
+
+<div class="wrap back"><a class="btn blue" href="../" data-nav="../"><span class="ko" lang="ko">← 모든 게임 보기</span><span class="en" lang="en">← All games</span><span class="ja" lang="ja">← すべてのゲーム</span></a></div>
+
+<footer>
+  <div class="wrap foot">
+    <p class="foot-name">MOONLIGHT CRAFT</p>
+    <p><span class="ko" lang="ko">문의</span><span class="en" lang="en">Contact</span><span class="ja" lang="ja">お問い合わせ</span>: <a href="mailto:moonlight.craft.studio@gmail.com">moonlight.craft.studio@gmail.com</a></p>
+    <p class="mini">© 2026 MOONLIGHT CRAFT · <span class="ko" lang="ko">글꼴</span><span class="en" lang="en">Fonts</span><span class="ja" lang="ja">フォント</span>: <a href="../assets/fonts/Galmuri_OFL_License.txt">Galmuri</a>, <a href="../assets/fonts/Jua_OFL_License.txt">Jua</a>, <a href="../assets/fonts/DotGothic16_OFL_License.txt">DotGothic16</a>, <a href="../assets/fonts/MPLUSRounded1c_OFL_License.txt">M PLUS Rounded 1c</a> (SIL OFL 1.1)</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement, buttons = document.querySelectorAll('.lang button');
+  function show(l) {
+    root.setAttribute('data-l', l);
+    root.lang = l;
+    if (window.MC_TITLES && MC_TITLES[l]) document.title = MC_TITLES[l];
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-set') === l)); });
+    document.querySelectorAll('video').forEach(function (v) { v.pause(); });
+    // links between the home and the game pages carry the language along
+    document.querySelectorAll('a[data-nav]').forEach(function (a) { a.setAttribute('href', a.getAttribute('data-nav') + '?lang=' + l); });
+  }
+  show(root.getAttribute('data-l'));
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var l = b.getAttribute('data-set');
+      show(l);
+      try { localStorage.setItem('mc-lang', l); } catch (e) {}
+    });
+  });
+})();
+</script>
+</body>
+</html>

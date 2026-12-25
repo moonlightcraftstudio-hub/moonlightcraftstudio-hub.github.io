@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ko" data-l="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>프로젝트 시타델 | MOONLIGHT CRAFT</title>
+<meta name="description" content="프로젝트 시타델: 무너진 서울에서 사람을 구해 산성 아래 벙커로 데려오고, 구조선이 뜨는 21일째까지 버티는 도트 생존 게임이에요.">
+<meta name="theme-color" content="#1a1626">
+<link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="alternate" hreflang="ko" href="https://moonlightcraftstudio-hub.github.io/project-citadel/?lang=ko">
+<link rel="alternate" hreflang="en" href="https://moonlightcraftstudio-hub.github.io/project-citadel/?lang=en">
+<link rel="alternate" hreflang="ja" href="https://moonlightcraftstudio-hub.github.io/project-citadel/?lang=ja">
+<link rel="alternate" hreflang="x-default" href="https://moonlightcraftstudio-hub.github.io/project-citadel/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MOONLIGHT CRAFT">
+<meta property="og:title" content="프로젝트 시타델 | MOONLIGHT CRAFT">
+<meta property="og:description" content="무너진 서울에서 사람을 구해 산성 아래 벙커로 데려오고, 구조선이 뜨는 21일째까지 버티는 도트 생존 게임이에요. Rescue people from the ruins of Seoul, bring them to your bunker under an old fortress, and hold out 21 days for the ship. 崩れたソウルで人々を助け、山城の下のシェルターに連れ帰り、救助船が出る21日目まで生きのびるドット絵のサバイバルゲームです。">
+<meta property="og:url" content="https://moonlightcraftstudio-hub.github.io/project-citadel/">
+<meta property="og:image" content="https://moonlightcraftstudio-hub.github.io/assets/pc_og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../assets/fonts/galmuri11-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=20261220">
+<script>
+(function () {
+  var q = null, s = null;
+  try { q = new URLSearchParams(location.search).get('lang'); s = localStorage.getItem('mc-lang'); } catch (e) {}
+  var ok = ['ko', 'en', 'ja'], n = (navigator.language || 'ko').toLowerCase();
+  var l = ok.indexOf(q) >= 0 ? q : ok.indexOf(s) >= 0 ? s
+    : n.indexOf('ko') === 0 ? 'ko' : n.indexOf('ja') === 0 ? 'ja' : 'en';
+  document.documentElement.setAttribute('data-l', l);
+  document.documentElement.lang = l;
+  window.MC_TITLES = { ko: '프로젝트 시타델 | MOONLIGHT CRAFT', en: 'Project Citadel | MOONLIGHT CRAFT', ja: 'プロジェクト・シタデル | MOONLIGHT CRAFT' };
+})();
+</script>
+<style>
+/* Project Citadel: the snowball page's layout in this game's own colours. */
+.pc { background: linear-gradient(to bottom, #1a1626 0, #33243a 45%, #120f1a 100%); border-top-color: #6d4350; color: #f5e9e4; }
+.pc .sb-banner { background: #1a1626; }
+.pc .eyebrow, .pc .wshot figcaption { color: #f0a565; }
+.pc .icon { border-color: #f0a565; box-shadow: 0 5px 0 #120f1a; image-rendering: auto; }
+.pc .word { color: #ffc88a; text-shadow: 0 3px 0 #120f1a; }
+.pc .word small, .pc .story, .pc .status { color: #d6c1c4; }
+.pc .note { background: #f4e3cf; color: #2a1d2c; box-shadow: 0 6px 0 #6d4350; }
+.pc .note h3 { background: #2a1d2c; color: #ffc88a; box-shadow: 0 3px 0 #120f1a; }
+.pc .shot, .pc .wshot img { border-color: #f4e3cf; background: #120f1a; }
+</style>
+</head>
+<body style="background:#120f1a">
+
+<div class="pagebar" style="--barbg:#1a1626">
+  <div class="wrap bar">
+    <a class="home" href="../" data-nav="../" aria-label="MOONLIGHT CRAFT">← MOONLIGHT CRAFT</a>
+    <div class="lang" role="group" aria-label="언어 · Language · 言語">
+      <button type="button" id="l-ko" data-set="ko" aria-pressed="true">한국어</button>
+      <button type="button" id="l-en" data-set="en" aria-pressed="false">EN</button>
+      <button type="button" id="l-ja" data-set="ja" aria-pressed="false">日本語</button>
+    </div>
+  </div>
+</div>
+
+<section class="sb pc" id="project-citadel">
+  <div class="sb-banner"><img src="../assets/pc_banner.webp?v=20261225" width="1024" height="500" alt="해가 뜨는 남한산성 · Sunrise over Namhansanseong fortress · 朝日がのぼる南漢山城"></div>
+  <div class="wrap game-grid">
+    <div class="about">
+      <p class="eyebrow ko" lang="ko">테스트 중인 게임</p>
+      <p class="eyebrow en" lang="en">Now in testing</p>
+      <p class="eyebrow ja" lang="ja">テスト中のゲーム</p>
+      <h2><img class="icon" src="../assets/pc_icon.webp?v=20261225" width="192" height="192" alt=""><span class="word"><span class="ko" lang="ko">프로젝트 시타델</span><span class="en" lang="en">Project Citadel</span><span class="ja" lang="ja">プロジェクト・シタデル</span><small class="en" lang="en">프로젝트 시타델 · a bunker under the fortress</small><small class="ja" lang="ja">프로젝트 시타델：山城の下のシェルター</small></span></h2>
+      <p class="tag ko" lang="ko">무너진 서울에서 사람을 구해 산성 아래 벙커로 데려오고, 구조선이 뜨는 21일째까지 버티는 도트 생존 게임이에요.</p>
+      <p class="tag en" lang="en">Rescue people from the ruins of Seoul, bring them to your bunker under an old fortress, and hold out 21 days for the ship.</p>
+      <p class="tag ja" lang="ja">崩れたソウルで人々を助け、山城の下のシェルターに連れ帰り、救助船が出る21日目まで生きのびるドット絵のサバイバルゲームです。</p>
+      <p class="story ko" lang="ko">변이체가 퍼지고 사흘 만에 서울이 무너졌어요. 이날을 대비해 온 주인공은 남한산성 아래의 벙커, 시타델로 올라가요. 그리고 마지막 날, 동쪽 바다로 떠날지 벙커에 남을지 정해요.</p>
+      <p class="story en" lang="en">Three days after the outbreak, Seoul fell. You saw it coming, and you climb to the Citadel, the bunker you prepared under Namhansanseong fortress. On the last day you choose: leave for the eastern sea, or stay.</p>
+      <p class="story ja" lang="ja">感染が広がって3日で、ソウルは崩れました。この日に備えてきた主人公は、南漢山城の下のシェルター「シタデル」へ向かいます。そして最後の日、東の海へ旅立つか、シェルターに残るかを決めます。</p>
+      <ul class="facts ko" lang="ko">
+        <li style="--c:#ffb86b">하루의 흐름: 아침엔 지도에서 갈 곳을 고르고, 낮엔 서울을 뒤지고, 밤엔 벙커로 돌아와요</li>
+        <li style="--c:#8ecbe0">서울 운전: 기름과 차 상태를 살피며 길 위를 직접 달려요</li>
+        <li style="--c:#f0e08a">건물 탐험: 손전등 하나로 아파트와 병원, 호텔을 뒤져요. 장롱에 숨고, 병을 던져 변이체를 꾀어내요</li>
+        <li style="--c:#7fd08a">전문가 열 명: 의사, 전기 기사, 정비공, 농부를 구해 오면 벙커에 새 시설이 열려요</li>
+        <li style="--c:#c9a7ff">벙커 생활: 식구에게 일을 맡기고, 배급과 규칙을 정하고, 밤의 습격에 대비해요</li>
+        <li style="--c:#ff8a7a">이야기 다섯 장: 내가 고른 일을 기억했다가 뒤의 장면이 달라져요</li>
+      </ul>
+      <ul class="facts en" lang="en">
+        <li style="--c:#ffb86b">A day: pick a place on the morning map, search Seoul by day, and get back to the bunker by night</li>
+        <li style="--c:#8ecbe0">Driving through Seoul: take the wheel and keep an eye on your fuel and your car</li>
+        <li style="--c:#f0e08a">Inside the buildings: search apartments, hospitals and hotels by flashlight, hide in wardrobes, and throw bottles to lure the infected</li>
+        <li style="--c:#7fd08a">Ten experts: bring home a doctor, an electrician, a mechanic or a farmer, and a new facility opens</li>
+        <li style="--c:#c9a7ff">Life underground: give everyone a job, set the rations and rules, and get ready for night raids</li>
+        <li style="--c:#ff8a7a">Five chapters: your choices are remembered and change what happens later</li>
+      </ul>
+      <ul class="facts ja" lang="ja">
+        <li style="--c:#ffb86b">1日の流れ：朝は地図で行き先を選び、昼はソウルを探し回り、夜はシェルターに戻ります</li>
+        <li style="--c:#8ecbe0">ソウルを運転：燃料と車の状態を見ながら、自分で道を走ります</li>
+        <li style="--c:#f0e08a">建物の探索：懐中電灯ひとつでマンションや病院、ホテルを調べます。たんすに隠れ、びんを投げて感染者をおびき寄せます</li>
+        <li style="--c:#7fd08a">10人の専門家：医者、電気技師、整備士、農家などを助けると、シェルターに新しい設備が開きます</li>
+        <li style="--c:#c9a7ff">シェルターの暮らし：家族に仕事を任せ、配給と決まりを決め、夜の襲撃に備えます</li>
+        <li style="--c:#ff8a7a">全5章の物語：選んだことを覚えていて、あとの場面が変わります</li>
+      </ul>
+      <div class="note">
+        <h3 class="ko" lang="ko">약속</h3>
+        <h3 class="en" lang="en">Our promise</h3>
+        <h3 class="ja" lang="ja">お約束</h3>
+        <ul class="ko" lang="ko">
+          <li>광고와 대기 시간이 없어요.</li>
+          <li>5일째까지는 무료로 할 수 있어요.</li>
+          <li>마음에 들면 한 번 결제로 21일째까지 모두 열리고, 하던 판이 그대로 이어져요.</li>
+        </ul>
+        <ul class="en" lang="en">
+          <li>No ads and no waiting.</li>
+          <li>Days 1 to 5 are free to play.</li>
+          <li>One purchase unlocks everything through day 21 and continues from your save.</li>
+        </ul>
+        <ul class="ja" lang="ja">
+          <li>広告も待ち時間もありません。</li>
+          <li>5日目までは無料で遊べます。</li>
+          <li>気に入ったら一度の購入で21日目まですべて開き、続きからそのまま遊べます。</li>
+        </ul>
+      </div>
+      <p class="status ko" lang="ko">지금은 Google&nbsp;Play에서 비공개 테스트 중이에요. 게임 안 글은 한국어예요.</p>
+      <p class="status en" lang="en">In closed testing on Google&nbsp;Play now. The game is in Korean.</p>
+      <p class="status ja" lang="ja">現在 Google&nbsp;Play でクローズドテスト中です。ゲーム内の文字は韓国語です。</p>
+      <div class="actions">
+        <span class="btn off ko" lang="ko">비공개 테스트 중</span>
+        <span class="btn off en" lang="en">In closed testing</span>
+        <span class="btn off ja" lang="ja">クローズドテスト中</span>
+      </div>
+    </div>
+    <div class="wshots" tabindex="0" role="group" aria-label="프로젝트 시타델 게임 화면 · Project Citadel screenshots · ゲーム画面">
+      <figure class="wshot"><img src="../assets/pc_shot_bunker.webp?v=20261225" width="1056" height="594" loading="lazy" alt="벙커에서 함께하는 저녁 · Supper in the bunker · シェルターでみんなの夕ごはん"><figcaption><span class="ko" lang="ko">벙커에서 함께하는 저녁</span><span class="en" lang="en">Supper in the bunker</span><span class="ja" lang="ja">シェルターでみんなの夕ごはん</span></figcaption></figure>
+      <figure class="wshot"><img src="../assets/pc_shot_drive.webp?v=20261225" width="1056" height="594" loading="lazy" alt="무너진 서울을 달리는 길 · Driving through fallen Seoul · 崩れたソウルを走る道"><figcaption><span class="ko" lang="ko">무너진 서울을 달리는 길</span><span class="en" lang="en">Driving through fallen Seoul</span><span class="ja" lang="ja">崩れたソウルを走る道</span></figcaption></figure>
+      <figure class="wshot"><img src="../assets/pc_shot_inside.webp?v=20261225" width="1056" height="594" loading="lazy" alt="손전등 하나로 뒤지는 건물 안 · Searching a building by flashlight · 懐中電灯で調べる建物の中"><figcaption><span class="ko" lang="ko">손전등 하나로 뒤지는 건물 안</span><span class="en" lang="en">Searching a building by flashlight</span><span class="ja" lang="ja">懐中電灯で調べる建物の中</span></figcaption></figure>
+      <figure class="wshot"><img src="../assets/pc_shot_night.webp?v=20261225" width="960" height="540" loading="lazy" alt="차 안에서 보내는 밤 · A night in the car · 車の中で過ごす夜"><figcaption><span class="ko" lang="ko">차 안에서 보내는 밤</span><span class="en" lang="en">A night in the car</span><span class="ja" lang="ja">車の中で過ごす夜</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<div class="wrap back"><a class="btn blue" href="../" data-nav="../"><span class="ko" lang="ko">← 모든 게임 보기</span><span class="en" lang="en">← All games</span><span class="ja" lang="ja">← すべてのゲーム</span></a></div>
+
+<footer>
+  <div class="wrap foot">
+    <p class="foot-name">MOONLIGHT CRAFT</p>
+    <p><span class="ko" lang="ko">문의</span><span class="en" lang="en">Contact</span><span class="ja" lang="ja">お問い合わせ</span>: <a href="mailto:moonlight.craft.studio@gmail.com">moonlight.craft.studio@gmail.com</a></p>
+    <p class="mini">© 2026 MOONLIGHT CRAFT · <span class="ko" lang="ko">글꼴</span><span class="en" lang="en">Fonts</span><span class="ja" lang="ja">フォント</span>: <a href="../assets/fonts/Galmuri_OFL_License.txt">Galmuri</a>, <a href="../assets/fonts/Jua_OFL_License.txt">Jua</a>, <a href="../assets/fonts/DotGothic16_OFL_License.txt">DotGothic16</a>, <a href="../assets/fonts/MPLUSRounded1c_OFL_License.txt">M PLUS Rounded 1c</a> (SIL OFL 1.1)</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement, buttons = document.querySelectorAll('.lang button');
+  function show(l) {
+    root.setAttribute('data-l', l);
+    root.lang = l;
+    if (window.MC_TITLES && MC_TITLES[l]) document.title = MC_TITLES[l];
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-set') === l)); });
+    document.querySelectorAll('video').forEach(function (v) { v.pause(); });
+    // links between the home and the game pages carry the language along
+    document.querySelectorAll('a[data-nav]').forEach(function (a) { a.setAttribute('href', a.getAttribute('data-nav') + '?lang=' + l); });
+  }
+  show(root.getAttribute('data-l'));
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var l = b.getAttribute('data-set');
+      show(l);
+      try { localStorage.setItem('mc-lang', l); } catch (e) {}
+    });
+  });
+})();
+</script>
+</body>
+</html>

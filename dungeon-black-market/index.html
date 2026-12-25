@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ko" data-l="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>던전 앞 암시장 | MOONLIGHT CRAFT</title>
+<meta name="description" content="던전 앞 암시장: 낮에는 장비를 만들고, 밤에는 던전 앞에서 몰래 가게를 여는 도트 장사 게임이에요.">
+<meta name="theme-color" content="#1d1411">
+<link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="alternate" hreflang="ko" href="https://moonlightcraftstudio-hub.github.io/dungeon-black-market/?lang=ko">
+<link rel="alternate" hreflang="en" href="https://moonlightcraftstudio-hub.github.io/dungeon-black-market/?lang=en">
+<link rel="alternate" hreflang="ja" href="https://moonlightcraftstudio-hub.github.io/dungeon-black-market/?lang=ja">
+<link rel="alternate" hreflang="x-default" href="https://moonlightcraftstudio-hub.github.io/dungeon-black-market/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MOONLIGHT CRAFT">
+<meta property="og:title" content="던전 앞 암시장 | MOONLIGHT CRAFT">
+<meta property="og:description" content="낮에는 장비를 만들고, 밤에는 던전 앞에서 몰래 가게를 여는 도트 장사 게임이에요. Forge gear by day and run a secret shop at the dungeon gate by night, in a pixel art trading game. 昼は装備を作り、夜はダンジョンの前でこっそり店を開く、ドット絵のお店経営ゲームです。">
+<meta property="og:url" content="https://moonlightcraftstudio-hub.github.io/dungeon-black-market/">
+<meta property="og:image" content="https://moonlightcraftstudio-hub.github.io/assets/bm_og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../assets/fonts/galmuri11-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=20261220">
+<script>
+(function () {
+  var q = null, s = null;
+  try { q = new URLSearchParams(location.search).get('lang'); s = localStorage.getItem('mc-lang'); } catch (e) {}
+  var ok = ['ko', 'en', 'ja'], n = (navigator.language || 'ko').toLowerCase();
+  var l = ok.indexOf(q) >= 0 ? q : ok.indexOf(s) >= 0 ? s
+    : n.indexOf('ko') === 0 ? 'ko' : n.indexOf('ja') === 0 ? 'ja' : 'en';
+  document.documentElement.setAttribute('data-l', l);
+  document.documentElement.lang = l;
+  window.MC_TITLES = { ko: '던전 앞 암시장 | MOONLIGHT CRAFT', en: 'Dungeon Black Market | MOONLIGHT CRAFT', ja: 'ダンジョン前の闇市 | MOONLIGHT CRAFT' };
+})();
+</script>
+<style>
+/* Dungeon Black Market: the snowball page's layout in this game's own colours. */
+.bm { background: linear-gradient(to bottom, #1d1411 0, #352117 45%, #140d0a 100%); border-top-color: #7a4a22; color: #f6eadb; }
+.bm .sb-banner { background: #1d1411; }
+.bm .eyebrow, .bm .wshot figcaption { color: #f0b545; }
+.bm .icon { border-color: #f0b545; box-shadow: 0 5px 0 #140d0a; image-rendering: auto; }
+.bm .word { color: #ffd27a; text-shadow: 0 3px 0 #140d0a; }
+.bm .word small, .bm .story, .bm .status { color: #dcc6ab; }
+.bm .note { background: #f7e6c4; color: #2b1a10; box-shadow: 0 6px 0 #7a4a22; }
+.bm .note h3 { background: #2b1a10; color: #ffd27a; box-shadow: 0 3px 0 #140d0a; }
+.bm .shot, .bm .wshot img { border-color: #f7e6c4; background: #140d0a; }
+</style>
+</head>
+<body style="background:#140d0a">
+
+<div class="pagebar" style="--barbg:#1d1411">
+  <div class="wrap bar">
+    <a class="home" href="../" data-nav="../" aria-label="MOONLIGHT CRAFT">← MOONLIGHT CRAFT</a>
+    <div class="lang" role="group" aria-label="언어 · Language · 言語">
+      <button type="button" id="l-ko" data-set="ko" aria-pressed="true">한국어</button>
+      <button type="button" id="l-en" data-set="en" aria-pressed="false">EN</button>
+      <button type="button" id="l-ja" data-set="ja" aria-pressed="false">日本語</button>
+    </div>
+  </div>
+</div>
+
+<section class="sb bm" id="dungeon-black-market">
+  <div class="sb-banner"><img src="../assets/bm_banner.webp?v=20261225" width="1024" height="500" alt="진열장 앞에 선 전사와 상인과 마법사 · A warrior, a merchant and a mage at the shop counter · 陳列棚の前に立つ戦士と商人と魔法使い"></div>
+  <div class="wrap game-grid">
+    <div class="about">
+      <p class="eyebrow ko" lang="ko">테스트 중인 게임</p>
+      <p class="eyebrow en" lang="en">Now in testing</p>
+      <p class="eyebrow ja" lang="ja">テスト中のゲーム</p>
+      <h2><img class="icon" src="../assets/bm_icon.webp?v=20261225" width="192" height="192" alt=""><span class="word"><span class="ko" lang="ko">던전 앞 암시장</span><span class="en" lang="en">Dungeon Black Market</span><span class="ja" lang="ja">ダンジョン前の闇市</span><small class="en" lang="en">던전 앞 암시장 · a secret pixel shop</small><small class="ja" lang="ja">던전 앞 암시장：ドット絵のお店経営</small></span></h2>
+      <p class="tag ko" lang="ko">낮에는 장비를 만들고, 밤에는 던전 앞에서 몰래 가게를 여는 도트 장사 게임이에요.</p>
+      <p class="tag en" lang="en">Forge gear by day and run a secret shop at the dungeon gate by night, in a pixel art trading game.</p>
+      <p class="tag ja" lang="ja">昼は装備を作り、夜はダンジョンの前でこっそり店を開く、ドット絵のお店経営ゲームです。</p>
+      <p class="story ko" lang="ko">빚더미에 오른 주인공이 던전 입구에 몰래 가게를 열었어요. 내가 판 장비가 용사의 생사를 가르고, 살아 돌아온 용사는 전리품을 들고 다시 찾아와요. 28일 뒤, 가게는 어떤 이름으로 남을까요?</p>
+      <p class="story en" lang="en">Deep in debt, you open a secret shop at the mouth of a dungeon. The gear you sell decides who lives, and the heroes who make it back return with loot. After 28 days, what name will your shop leave behind?</p>
+      <p class="story ja" lang="ja">借金まみれの主人公が、ダンジョンの入口でこっそり店を開きました。売った装備が勇者の生死を分け、生きて帰った勇者は戦利品を持ってまたやってきます。28日後、店はどんな名前で残るでしょうか。</p>
+      <ul class="facts ko" lang="ko">
+        <li style="--c:#ffb347">망치질: 때를 맞춰 세 번 모두 완벽하게 내리치면 전설 장비가 태어나요</li>
+        <li style="--c:#7fd08a">흥정: 용사마다 주머니 사정과 성격이 달라요. 표정을 읽고 값을 매겨요</li>
+        <li style="--c:#e8806a">출신 넷: 대장장이, 전직 모험가, 떠돌이 행상, 연금술사 견습. 시작과 이야기가 저마다 달라요</li>
+        <li style="--c:#8fb8ff">마을 키우기: 주점, 여관, 견습 공방, 의뢰 게시판을 짓고 직원을 고용해요</li>
+        <li style="--c:#c9a7ff">던전 탐험: 단골이 동료가 되면 함께 내려가 재료를 캐고 몬스터와 싸워요</li>
+        <li style="--c:#ff7f6b">28일째의 결전: 내가 키운 용사단이 고대 용에게 맞서요. 엔딩은 네 가지예요</li>
+      </ul>
+      <ul class="facts en" lang="en">
+        <li style="--c:#ffb347">Hammer time: land three perfect strikes and you can forge a legend</li>
+        <li style="--c:#7fd08a">Haggling: every hero has a different purse and temper, so read their faces and set your price</li>
+        <li style="--c:#e8806a">Four origins: blacksmith, retired adventurer, peddler or alchemist’s apprentice, each with a story of their own</li>
+        <li style="--c:#8fb8ff">Grow the village: build a tavern, an inn, a workshop and a quest board, and hire your staff</li>
+        <li style="--c:#c9a7ff">Into the dungeon: regulars become companions who go down with you to gather materials and fight</li>
+        <li style="--c:#ff7f6b">The final battle: on day 28 your party faces the Ancient Dragon, with four endings</li>
+      </ul>
+      <ul class="facts ja" lang="ja">
+        <li style="--c:#ffb347">ハンマー打ち：タイミングよく3回とも完璧に決めると、伝説の装備が生まれます</li>
+        <li style="--c:#7fd08a">値段の交渉：勇者ごとにふところ具合も性格もちがいます。表情を読んで値段をつけます</li>
+        <li style="--c:#e8806a">4つの生い立ち：鍛冶屋、元冒険者、行商人、錬金術師の見習い。始まりも物語もそれぞれちがいます</li>
+        <li style="--c:#8fb8ff">村づくり：酒場、宿屋、見習い工房、依頼の掲示板を建てて、店員をやといます</li>
+        <li style="--c:#c9a7ff">ダンジョン探検：常連が仲間になったら、いっしょに下りて素材を集め、モンスターと戦います</li>
+        <li style="--c:#ff7f6b">28日目の決戦：育てた勇者団が古代の竜にいどみます。エンディングは4種類です</li>
+      </ul>
+      <div class="note">
+        <h3 class="ko" lang="ko">약속</h3>
+        <h3 class="en" lang="en">Our promise</h3>
+        <h3 class="ja" lang="ja">お約束</h3>
+        <ul class="ko" lang="ko">
+          <li>광고와 대기 시간이 없어요.</li>
+          <li>첫 1주는 무료로 끝까지 할 수 있어요.</li>
+          <li>마음에 들면 한 번 결제로 나머지가 모두 열리고, 하던 판이 그대로 이어져요.</li>
+        </ul>
+        <ul class="en" lang="en">
+          <li>No ads and no waiting.</li>
+          <li>The first week is free to play to the end.</li>
+          <li>One purchase unlocks everything else and continues from your save.</li>
+        </ul>
+        <ul class="ja" lang="ja">
+          <li>広告も待ち時間もありません。</li>
+          <li>最初の1週間は無料で最後まで遊べます。</li>
+          <li>気に入ったら一度の購入で残りがすべて開き、続きからそのまま遊べます。</li>
+        </ul>
+      </div>
+      <p class="status ko" lang="ko">지금은 Google&nbsp;Play에서 비공개 테스트 중이에요. 게임 안 글은 한국어예요.</p>
+      <p class="status en" lang="en">In closed testing on Google&nbsp;Play now. The game is in Korean.</p>
+      <p class="status ja" lang="ja">現在 Google&nbsp;Play でクローズドテスト中です。ゲーム内の文字は韓国語です。</p>
+      <div class="actions">
+        <span class="btn off ko" lang="ko">비공개 테스트 중</span>
+        <span class="btn off en" lang="en">In closed testing</span>
+        <span class="btn off ja" lang="ja">クローズドテスト中</span>
+      </div>
+    </div>
+    <div class="shots" tabindex="0" role="group" aria-label="던전 앞 암시장 게임 화면 · Dungeon Black Market screenshots · ゲーム画面">
+      <figure class="shot s1"><img src="../assets/bm_shot_night.webp?v=20261225" width="720" height="1280" loading="lazy" alt="밤에 문을 연 가게 · The shop open at night · 夜に開いたお店"></figure>
+      <figure class="shot s2"><img src="../assets/bm_shot_tavern.webp?v=20261225" width="720" height="1280" loading="lazy" alt="손님이 모이는 주점 · The village tavern · お客が集まる酒場"></figure>
+      <figure class="shot s3"><img src="../assets/bm_shot_dragon.webp?v=20261225" width="720" height="1280" loading="lazy" alt="고대 용과의 결전 · Facing the Ancient Dragon · 古代の竜との決戦"></figure>
+      <figure class="shot s4"><img src="../assets/bm_shot_forge.webp?v=20261225" width="720" height="1280" loading="lazy" alt="때를 맞춰 내리치는 망치질 · Timing the hammer · タイミングを合わせるハンマー打ち"></figure>
+    </div>
+  </div>
+</section>
+
+<div class="wrap back"><a class="btn blue" href="../" data-nav="../"><span class="ko" lang="ko">← 모든 게임 보기</span><span class="en" lang="en">← All games</span><span class="ja" lang="ja">← すべてのゲーム</span></a></div>
+
+<footer>
+  <div class="wrap foot">
+    <p class="foot-name">MOONLIGHT CRAFT</p>
+    <p><span class="ko" lang="ko">문의</span><span class="en" lang="en">Contact</span><span class="ja" lang="ja">お問い合わせ</span>: <a href="mailto:moonlight.craft.studio@gmail.com">moonlight.craft.studio@gmail.com</a></p>
+    <p class="mini">© 2026 MOONLIGHT CRAFT · <span class="ko" lang="ko">글꼴</span><span class="en" lang="en">Fonts</span><span class="ja" lang="ja">フォント</span>: <a href="../assets/fonts/Galmuri_OFL_License.txt">Galmuri</a>, <a href="../assets/fonts/Jua_OFL_License.txt">Jua</a>, <a href="../assets/fonts/DotGothic16_OFL_License.txt">DotGothic16</a>, <a href="../assets/fonts/MPLUSRounded1c_OFL_License.txt">M PLUS Rounded 1c</a> (SIL OFL 1.1)</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement, buttons = document.querySelectorAll('.lang button');
+  function show(l) {
+    root.setAttribute('data-l', l);
+    root.lang = l;
+    if (window.MC_TITLES && MC_TITLES[l]) document.title = MC_TITLES[l];
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-set') === l)); });
+    document.querySelectorAll('video').forEach(function (v) { v.pause(); });
+    // links between the home and the game pages carry the language along
+    document.querySelectorAll('a[data-nav]').forEach(function (a) { a.setAttribute('href', a.getAttribute('data-nav') + '?lang=' + l); });
+  }
+  show(root.getAttribute('data-l'));
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var l = b.getAttribute('data-set');
+      show(l);
+      try { localStorage.setItem('mc-lang', l); } catch (e) {}
+    });
+  });
+})();
+</script>
+</body>
+</html>
