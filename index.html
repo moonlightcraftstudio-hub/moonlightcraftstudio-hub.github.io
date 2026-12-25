@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>MOONLIGHT CRAFT</title>
-<meta name="description" content="달빛 아래에서 작은 게임을 만드는 MOONLIGHT CRAFT. Google Play와 App Store에 나온 좀비 컬러 디펜스와 만들고 있는 달빛 활빈당, 눈싸움 대작전, 어서옵쇼, 밑장을 소개합니다.">
+<meta name="description" content="달빛 아래에서 작은 게임을 만드는 MOONLIGHT CRAFT. Google Play와 App Store에 나온 좀비 컬러 디펜스와 만들고 있는 달빛 활빈당, 눈싸움 대작전, 어서옵쇼, 밑장, 마감(가제)을 소개합니다.">
 <meta name="theme-color" content="#1c133a">
 <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -25,7 +25,7 @@
 <link rel="stylesheet" href="assets/site.css?v=20261225">
 <script>
 (function () {
-  var games = { 'hwalbindang': 1, 'zombie-color-defense': 1, 'mitjang': 1, 'eoseoopsyo': 1, 'snowball-battle': 1 };
+  var games = { 'hwalbindang': 1, 'zombie-color-defense': 1, 'mitjang': 1, 'eoseoopsyo': 1, 'snowball-battle': 1, 'magam': 1 };
   var h = (location.hash || '').slice(1);
   if (Object.prototype.hasOwnProperty.call(games, h)) { location.replace(h + '/' + location.search); return; }
   var q = null, s = null;
@@ -150,6 +150,22 @@
         <p class="card-tag ko" lang="ko">족보로 점수를 쌓고, 모자라면 밑장을 빼요. 들키면 값을 치르는 누아르 카드 로그라이크예요.</p>
         <p class="card-tag en" lang="en">Build poker hands, and when the score falls short, deal from the bottom. A noir card roguelike where getting caught has its price.</p>
         <p class="card-tag ja" lang="ja">役で点数を重ね、足りなければ山札の底から札を抜きます。見破られたら代償を払う、ノワールなカードローグライクです。</p>
+        <div class="card-foot">
+          <span class="more" aria-hidden="true"><span class="ko" lang="ko">자세히 보기 ›</span><span class="en" lang="en">More ›</span><span class="ja" lang="ja">くわしく ›</span></span>
+        </div>
+      </div>
+    </li>
+    <li class="card c-mg" style="--cbg:#0a1118;--cedge:#b8433a;--ctitle:#f0dcae;--ctext:#efe6d6;--cmuted:#b9c0bd">
+      <div class="card-art">
+        <img class="art" src="assets/mg_banner.webp?v=20261225" width="1024" height="500" alt="">
+        <span class="badge soon r"><span class="ko" lang="ko">만드는 중</span><span class="en" lang="en">In development</span><span class="ja" lang="ja">開発中</span></span>
+        <img class="card-icon" src="assets/mg_icon.webp?v=20261225" width="192" height="192" alt="" style="image-rendering:auto">
+      </div>
+      <div class="card-body">
+        <h3><a href="magam/" data-nav="magam/"><span class="ko" lang="ko">마감 (가제)</span><span class="en" lang="en">Deadline (working title)</span><span class="ja" lang="ja">締め切り（仮題）</span></a></h3>
+        <p class="card-tag ko" lang="ko">거짓말하는 사람의 말에서 거짓을 찾아내고, 증거를 들이대 무너뜨리는 신문사 누아르 추리 게임이에요.</p>
+        <p class="card-tag en" lang="en">A newsroom noir where you find the lies in what people say, then break them with evidence.</p>
+        <p class="card-tag ja" lang="ja">相手の話から嘘を見つけ、証拠を突きつけて崩していく、新聞社が舞台のノワール推理ゲームです。</p>
         <div class="card-foot">
           <span class="more" aria-hidden="true"><span class="ko" lang="ko">자세히 보기 ›</span><span class="en" lang="en">More ›</span><span class="ja" lang="ja">くわしく ›</span></span>
         </div>

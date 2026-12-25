@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ko" data-l="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>마감 (가제) | MOONLIGHT CRAFT</title>
+<meta name="description" content="거짓말하는 사람의 말에서 거짓을 찾아내고 증거로 무너뜨리는 신문사 누아르 추리 게임, 마감(가제). 지금 만들고 있어요.">
+<meta name="theme-color" content="#0a1118">
+<link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="alternate" hreflang="ko" href="https://moonlightcraftstudio-hub.github.io/magam/?lang=ko">
+<link rel="alternate" hreflang="en" href="https://moonlightcraftstudio-hub.github.io/magam/?lang=en">
+<link rel="alternate" hreflang="ja" href="https://moonlightcraftstudio-hub.github.io/magam/?lang=ja">
+<link rel="alternate" hreflang="x-default" href="https://moonlightcraftstudio-hub.github.io/magam/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MOONLIGHT CRAFT">
+<meta property="og:title" content="마감 (가제) | MOONLIGHT CRAFT">
+<meta property="og:description" content="거짓말을 찾아내고 증거를 들이대는 신문사 누아르 추리 게임. A newsroom noir about breaking lies with evidence. 嘘を証拠で崩す、新聞社のノワール推理ゲーム。">
+<meta property="og:url" content="https://moonlightcraftstudio-hub.github.io/magam/">
+<meta property="og:image" content="https://moonlightcraftstudio-hub.github.io/assets/mg_og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../assets/fonts/galmuri11-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=20261220">
+<script>
+(function () {
+  var q = null, s = null;
+  try { q = new URLSearchParams(location.search).get('lang'); s = localStorage.getItem('mc-lang'); } catch (e) {}
+  var ok = ['ko', 'en', 'ja'], n = (navigator.language || 'ko').toLowerCase();
+  var l = ok.indexOf(q) >= 0 ? q : ok.indexOf(s) >= 0 ? s
+    : n.indexOf('ko') === 0 ? 'ko' : n.indexOf('ja') === 0 ? 'ja' : 'en';
+  document.documentElement.setAttribute('data-l', l);
+  document.documentElement.lang = l;
+  window.MC_TITLES = { ko: '마감 (가제) | MOONLIGHT CRAFT', en: 'Deadline (working title) | MOONLIGHT CRAFT', ja: '締め切り（仮題） | MOONLIGHT CRAFT' };
+})();
+</script>
+<style>
+/* 마감: the newsroom noir (deep teal night, lamp amber, red thread). Uses the noir band of site.css and recolours it here. */
+.mg { background: linear-gradient(to bottom, #070d14 0, #0c161d 45%, #0a0e12 100%); border-top-color: #7a1f1c; }
+.mg .note { background: #ece2c8; color: #1c2226; box-shadow: 0 6px 0 #5b4a33; }
+.mg .note h3 { background: #7a1f1c; color: #ffe9bd; box-shadow: 0 3px 0 #3d0f0d; }
+.mg .note ol { margin: 0; padding-left: 1.3em; display: grid; gap: 4px; }
+.mg .shot { border-color: #e6d9b8; }
+.mg .logo { width: min(100%, 300px); }
+</style>
+</head>
+<body style="background:#0a0e12">
+
+<div class="pagebar" style="--barbg:#0a1118">
+  <div class="wrap bar">
+    <a class="home" href="../" data-nav="../" aria-label="MOONLIGHT CRAFT">← MOONLIGHT CRAFT</a>
+    <div class="lang" role="group" aria-label="언어 · Language · 言語">
+      <button type="button" id="l-ko" data-set="ko" aria-pressed="true">한국어</button>
+      <button type="button" id="l-en" data-set="en" aria-pressed="false">EN</button>
+      <button type="button" id="l-ja" data-set="ja" aria-pressed="false">日本語</button>
+    </div>
+  </div>
+</div>
+
+<section class="mj mg" id="magam">
+  <div class="mj-banner"><img src="../assets/mg_banner.webp?v=20261225" width="1024" height="500" alt="사건판에 붉은 실을 잇는 기자 · A reporter linking photos with red thread · 事件ボードに赤い糸をつなぐ記者"></div>
+  <div class="wrap game-grid">
+    <div class="about">
+      <p class="eyebrow ko" lang="ko">새로 만드는 게임</p>
+      <p class="eyebrow en" lang="en">New in the workshop</p>
+      <p class="eyebrow ja" lang="ja">新しく作っているゲーム</p>
+      <h2><span class="word"><span class="ko" lang="ko">마감 (가제)</span><span class="en" lang="en">Deadline (working title)</span><span class="ja" lang="ja">締め切り（仮題）</span></span></h2>
+      <p class="tag ko" lang="ko">거짓말하는 사람의 말에서 거짓을 찾아내고, 증거를 들이대 무너뜨리는 신문사 누아르 추리 게임이에요.</p>
+      <p class="tag en" lang="en">A newsroom noir where you find the lies in what people say, then break them with evidence.</p>
+      <p class="tag ja" lang="ja">相手の話から嘘を見つけ、証拠を突きつけて崩していく、新聞社が舞台のノワール推理ゲームです。</p>
+      <p class="story ko" lang="ko">1970년대 항구도시, 새벽 세 시에 창고가 불탔어요. 경찰은 누전이라고 하지만, 그날 밤 온 동네가 깜깜했어요. 해문일보 기자가 되어 저녁 일곱 시부터 새벽 여섯 시까지 그날 밤을 다시 이어 붙여요.</p>
+      <p class="story en" lang="en">A port city in the 1970s. At three in the morning a warehouse burns down. The police blame a short circuit, but the whole neighborhood had no power that night. As a reporter for the Haemun Daily, you piece the night back together, from seven in the evening to six in the morning.</p>
+      <p class="story ja" lang="ja">1970年代の港町。午前3時に倉庫が燃えました。警察は漏電だと言いますが、その夜は町じゅうが停電していました。ヘムン日報の記者となり、夜7時から朝6時までの出来事をつなぎ直します。</p>
+      <ul class="facts ko" lang="ko">
+        <li style="--c:#e8c06c">증거 마흔여덟 가지: 목격담, 사진, 문서, 녹취마다 그날 밤의 이야기가 담겨 있어요</li>
+        <li style="--c:#6bd6b0">실마리 따라가기: 증거가 남긴 물음을 따라가면 다음 시각의 이야기가 이어져요</li>
+        <li style="--c:#9fb4d8">그날 밤 시간표: 상대의 말과 모은 증거를 시각마다 나란히 놓고 맞대어 봐요</li>
+        <li style="--c:#e2483d">들이대기: 맞는 증거를 대면 붉은 실이 이어지고, 거짓말이 산산이 부서져요</li>
+        <li style="--c:#f2a65a">취재원 열한 명: 전화 교환수, 사진 기자, 밤무대 가수가 저마다 다른 방법으로 거들어요</li>
+        <li style="--c:#c9a7ff">사건 사이로 이어지는 웹툰</li>
+      </ul>
+      <ul class="facts en" lang="en">
+        <li style="--c:#e8c06c">48 pieces of evidence: every witness, photo, document and tape holds a piece of that night</li>
+        <li style="--c:#6bd6b0">Follow the leads: the question each clue leaves behind takes you to the next hour</li>
+        <li style="--c:#9fb4d8">A timeline of the night: set what they said beside what you found, hour by hour</li>
+        <li style="--c:#e2483d">Confront them: the right evidence pulls the red thread tight, and the lie falls to pieces</li>
+        <li style="--c:#f2a65a">11 sources: a switchboard operator, a press photographer, a nightclub singer and more, each helping in their own way</li>
+        <li style="--c:#c9a7ff">A webtoon that runs between the cases</li>
+      </ul>
+      <ul class="facts ja" lang="ja">
+        <li style="--c:#e8c06c">証拠は48種類。目撃談、写真、書類、録音のひとつひとつに、あの夜の話が入っています</li>
+        <li style="--c:#6bd6b0">手がかりを追う：証拠が残した問いをたどると、次の時刻の話につながります</li>
+        <li style="--c:#9fb4d8">あの夜の時間表：相手の話と集めた証拠を、時刻ごとに並べて見くらべます</li>
+        <li style="--c:#e2483d">突きつける：正しい証拠を出すと赤い糸がつながり、嘘が粉々に砕けます</li>
+        <li style="--c:#f2a65a">情報提供者は11人。電話交換手、写真記者、ナイトクラブの歌手などが、それぞれのやり方で助けてくれます</li>
+        <li style="--c:#c9a7ff">事件の合間に続くウェブトゥーン</li>
+      </ul>
+      <div class="note">
+        <h3 class="ko" lang="ko">이렇게 놀아요</h3>
+        <ol class="ko" lang="ko">
+          <li>상대의 말을 듣고 수상한 말을 골라요.</li>
+          <li>갈 곳을 정해 증거를 모아요.</li>
+          <li>말과 어긋나는 증거를 들이대요.</li>
+          <li>신뢰를 지키면 기사가 1면에 실려요.</li>
+        </ol>
+        <h3 class="en" lang="en">How it plays</h3>
+        <ol class="en" lang="en">
+          <li>Listen, and pick the line that sounds wrong.</li>
+          <li>Choose where to go and gather evidence.</li>
+          <li>Confront the lie with evidence that contradicts it.</li>
+          <li>Keep your readers’ trust and make the front page.</li>
+        </ol>
+        <h3 class="ja" lang="ja">遊び方</h3>
+        <ol class="ja" lang="ja">
+          <li>話を聞いて、あやしいひと言を選びます。</li>
+          <li>行き先を決めて証拠を集めます。</li>
+          <li>話と食いちがう証拠を突きつけます。</li>
+          <li>信頼を守れば、記事が1面にのります。</li>
+        </ol>
+      </div>
+      <p class="status ko" lang="ko">지금 만들고 있어요. 이름과 그림은 바뀔 수 있어요.</p>
+      <p class="status en" lang="en">In development. The name and the art may still change.</p>
+      <p class="status ja" lang="ja">現在開発中です。タイトルや絵は変わることがあります。</p>
+      <div class="actions">
+        <span class="btn off ko" lang="ko">만드는 중</span>
+        <span class="btn off en" lang="en">In development</span>
+        <span class="btn off ja" lang="ja">開発中</span>
+      </div>
+    </div>
+    <div class="shots" tabindex="0" role="group" aria-label="마감 게임 화면 · Screenshots · ゲーム画面">
+      <figure class="shot s1"><img src="../assets/mg_shot_clock.webp?v=20261225" width="540" height="960" loading="lazy" alt="상대의 말과 증거를 시각대로 맞대어 보는 시간표"></figure>
+      <figure class="shot s2"><img src="../assets/mg_shot_break.webp?v=20261225" width="540" height="960" loading="lazy" alt="증거를 들이대자 거짓말이 산산이 부서지는 화면"></figure>
+      <figure class="shot s3"><img src="../assets/mg_shot_pick.webp?v=20261225" width="540" height="960" loading="lazy" alt="도와줄 취재원을 고르는 화면"></figure>
+      <figure class="shot s4"><img src="../assets/mg_shot_read.webp?v=20261225" width="540" height="960" loading="lazy" alt="얻은 증거에 담긴 이야기를 읽는 화면"></figure>
+    </div>
+  </div>
+</section>
+
+<div class="wrap back"><a class="btn blue" href="../" data-nav="../"><span class="ko" lang="ko">← 모든 게임 보기</span><span class="en" lang="en">← All games</span><span class="ja" lang="ja">← すべてのゲーム</span></a></div>
+
+<footer>
+  <div class="wrap foot">
+    <p class="foot-name">MOONLIGHT CRAFT</p>
+    <p><span class="ko" lang="ko">문의</span><span class="en" lang="en">Contact</span><span class="ja" lang="ja">お問い合わせ</span>: <a href="mailto:moonlight.craft.studio@gmail.com">moonlight.craft.studio@gmail.com</a></p>
+    <p class="mini">© 2026 MOONLIGHT CRAFT · <span class="ko" lang="ko">글꼴</span><span class="en" lang="en">Fonts</span><span class="ja" lang="ja">フォント</span>: <a href="../assets/fonts/Galmuri_OFL_License.txt">Galmuri</a>, <a href="../assets/fonts/Jua_OFL_License.txt">Jua</a>, <a href="../assets/fonts/DotGothic16_OFL_License.txt">DotGothic16</a>, <a href="../assets/fonts/MPLUSRounded1c_OFL_License.txt">M PLUS Rounded 1c</a> (SIL OFL 1.1)</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement, buttons = document.querySelectorAll('.lang button');
+  function show(l) {
+    root.setAttribute('data-l', l);
+    root.lang = l;
+    if (window.MC_TITLES && MC_TITLES[l]) document.title = MC_TITLES[l];
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-set') === l)); });
+    document.querySelectorAll('video').forEach(function (v) { v.pause(); });
+    // links between the home and the game pages carry the language along
+    document.querySelectorAll('a[data-nav]').forEach(function (a) { a.setAttribute('href', a.getAttribute('data-nav') + '?lang=' + l); });
+  }
+  show(root.getAttribute('data-l'));
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var l = b.getAttribute('data-set');
+      show(l);
+      try { localStorage.setItem('mc-lang', l); } catch (e) {}
+    });
+  });
+})();
+</script>
+</body>
+</html>
