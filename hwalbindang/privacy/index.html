@@ -5,15 +5,16 @@
 <nav><a href="#ko">한국어</a><a href="#en">English</a><a href="#ja">日本語</a></nav>
 <section id="ko" lang="ko">
 <h1>달빛 활빈당 개인정보처리방침</h1>
-<p><strong>시행일: 2026-12-26</strong> · 개발자: <strong>MOONLIGHT CRAFT</strong> · 문의: moonlight.craft.studio@gmail.com</p>
+<p><strong>시행일: 2026-12-27</strong> · 개발자: <strong>MOONLIGHT CRAFT</strong> · 문의: moonlight.craft.studio@gmail.com</p>
 <p>MOONLIGHT CRAFT(이하 "개발자")는 모바일 게임 <strong>달빛 활빈당</strong>(Android 패키지명, iOS 번들 ID <code>com.moonlightcraft.hwalbindang</code>, 이하 "게임")을 제공합니다. 이 방침은 게임이 어떤 정보를 어떻게 다루는지 설명합니다.</p>
 <h2>1. 한눈에 보기</h2>
 <ul>
-<li>게임은 이용자의 개인정보를 <strong>모으지 않습니다.</strong> 이름, 이메일, 전화번호, 연락처, 위치, 사진, 광고 식별자를 묻거나 읽지 않습니다.</li>
+<li>이름, 이메일, 전화번호, 연락처, 위치, 사진, 광고 식별자를 <strong>묻거나 읽지 않습니다.</strong></li>
 <li>회원가입과 로그인이 없고, 개발자는 게임을 위한 서버를 운영하지 않습니다.</li>
-<li>게임은 <strong>인터넷 없이</strong> 돌아갑니다. 이용자의 정보를 개발자나 다른 회사로 보내지 않습니다.</li>
+<li>혼자 할 때는 <strong>인터넷을 쓰지 않습니다.</strong> 이용자의 정보를 개발자나 다른 회사로 보내지 않습니다.</li>
+<li><strong>'친구와 함께'에서 방을 열거나 들어갈 때만</strong> 인터넷을 씁니다. 이때 자동으로 만들어진 임시 번호와 IP 주소가 두 기기를 이어 주는 Unity의 서버를 거칩니다(3항).</li>
 <li>게임 안에 <strong>광고, 추가 결제, 이용 통계가 없습니다.</strong></li>
-<li>게임 기록은 이용자의 <strong>기기 안에만</strong> 저장됩니다.</li>
+<li>게임 기록은 이용자의 <strong>기기 안에</strong> 저장됩니다.</li>
 </ul>
 <h2>2. 기기 안에 저장하는 정보</h2>
 <ul>
@@ -24,46 +25,58 @@
 <li>기기의 백업 기능을 켜 두었다면 운영체제가 게임 진행과 설정을 이용자 본인의 백업(Google 계정 또는 iCloud)에 함께 저장할 수 있습니다. 놀이 기록은 백업에 넣지 않습니다. 백업은 Google과 Apple이 각자의 방침에 따라 다루며, 개발자는 백업된 내용도 볼 수 없습니다.</li>
 <li>지우는 방법: 앱을 지우면 기기 안의 기록이 함께 지워집니다. 이미 백업된 사본은 기기의 백업 설정에서 지울 수 있습니다.</li>
 </ul>
-<h2>3. 권한</h2>
+<h2>3. 친구와 함께하기 (고를 때만 쓰는 기능)</h2>
 <ul>
-<li>Android판이 쓰는 권한은 <strong>진동</strong> 하나입니다. 싸움의 손맛을 위해 쓰며 게임 설정에서 끌 수 있습니다.</li>
-<li>인터넷, 위치, 연락처, 카메라, 마이크, 사진, 저장소, 전화, 광고 ID 권한은 쓰지 않습니다.</li>
-<li>iPhone판도 위와 같은 정보의 접근을 요청하지 않으며, 추적 허용을 묻지 않습니다.</li>
+<li>멀리 있는 친구와 이어 주는 일은 Unity Technologies의 서비스(Authentication, Lobby, Relay)가 개발자를 대신해 맡습니다. 쓰지 않으면 아래의 어떤 정보도 보내지 않습니다.</li>
+<li>보내는 것: <strong>무작위 번호</strong>(이름 없이 이어지기 위해 자동으로 만들어지며, 이용자가 누구인지와 이어지지 않습니다), 통신하는 동안의 <strong>IP 주소</strong>(대략적인 지역을 짐작하는 데 쓰일 수 있습니다), 방 번호, 그리고 놀이에 필요한 정보(고른 주인공과 카드, 누르고 있는 자리, 고른 표정과 정해진 한마디의 번호, 방을 연 사람의 마을 진행 정도와 꾸민 모습, 앱의 버전).</li>
+<li>이름이나 글을 적는 칸이 없고 채팅도 없습니다. 방은 목록에 보이지 않으며, 번호를 받은 친구만 들어올 수 있습니다. 친구의 기기에 IP 주소를 알려 주지 않습니다.</li>
+<li>보내는 때와 방법: '친구와 함께'에서 방을 열거나 들어갈 때부터 함께하는 밤이 끝날 때까지, 암호화된 통신으로 보냅니다.</li>
+<li>처리하는 곳과 국외 이전: Unity Technologies(미국)와 그 회사의 서버(이용자와 가까운 지역의 서버를 거치며, 한국에서는 주로 일본). 문의: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity 개인정보처리방침</a></li>
+<li>보관: 방의 정보는 방이 닫히면 지워집니다. Relay가 받은 IP 주소와 번호는 30일 뒤 지워집니다. 무작위 번호는 방에 들어갈 때마다 새로 만들어지고, 함께하는 밤이 끝나거나 방에서 나오면 게임이 Unity에서 지웁니다. 하던 밤을 남겨 두었거나 앱이 갑자기 꺼지면 남을 수 있으며, 이때는 Unity의 방침에 따라 보관됩니다. 남은 번호만으로는 누구의 것인지 알 수 없습니다. 개발자는 Unity의 관리 화면에서 무작위 번호와 사용량만 볼 수 있고, 이용자가 누구인지는 알 수 없습니다. 하던 밤을 이어 하기 위한 번호와 놀이 기록은 이용자의 기기에만 남고, 앱을 지우면 함께 지워집니다.</li>
+<li>같은 와이파이 안에서 이어질 때는 바깥 서버를 거치지 않고 두 기기가 바로 이어지며, 그동안 두 기기는 서로의 와이파이 주소를 압니다.</li>
+<li>원하지 않으면 '친구와 함께'를 누르지 않으면 됩니다. 혼자 하는 게임은 모두 그대로 할 수 있습니다.</li>
 </ul>
-<h2>4. 앱을 살 때</h2>
+<h2>4. 권한</h2>
+<ul>
+<li>Android판이 쓰는 권한은 <strong>진동</strong>과 <strong>인터넷</strong>(연결 상태 확인 포함)입니다. 진동은 싸움의 손맛을 위해 쓰며 게임 설정에서 끌 수 있고, 인터넷은 '친구와 함께'에서만 씁니다.</li>
+<li>위치, 연락처, 카메라, 마이크, 사진, 저장소, 전화, 광고 ID 권한은 쓰지 않습니다.</li>
+<li>iPhone과 iPad판도 위와 같은 정보의 접근을 요청하지 않으며, 추적 허용을 묻지 않습니다. 같은 와이파이의 친구와 이어질 때에만 로컬 네트워크 사용을 물을 수 있습니다.</li>
+</ul>
+<h2>5. 앱을 받거나 살 때</h2>
 <ul>
 <li>앱의 구입, 결제, 환불은 Google Play와 App Store가 맡습니다. 카드 번호 같은 결제 수단 정보는 개발자에게 전달되지 않습니다.</li>
 <li>스토어는 판매와 환불, 설치 수, 오류에 관한 내역과 통계를 개발자에게 보여 줄 수 있습니다. 개발자는 이를 정산과 문의 처리, 게임을 고치는 데에만 씁니다. 스토어가 정보를 다루는 방식은 각 스토어의 방침을 따릅니다.</li>
 <li><a href="https://policies.google.com/privacy">Google 개인정보처리방침</a> / <a href="https://www.apple.com/legal/privacy/">Apple 개인정보처리방침</a></li>
 </ul>
-<h2>5. 메일로 문의할 때</h2>
+<h2>6. 메일로 문의할 때</h2>
 <ul>
 <li>이용자가 메일을 보내면 메일 주소와 적어 주신 내용을 받게 됩니다. 답변하는 데에만 쓰고 다른 곳에 넘기지 않습니다.</li>
 <li>처리가 끝나고 1년이 지나면 지웁니다. 그 전이라도 요청하시면 지웁니다. 법에서 보관하도록 정한 것이 있으면 그 기간을 따릅니다.</li>
 </ul>
-<h2>6. 어린이</h2>
+<h2>7. 어린이</h2>
 <ul>
-<li>게임은 어떤 나이의 이용자에게서도 개인정보를 받지 않습니다.</li>
+<li>게임은 어떤 나이의 이용자에게도 이름이나 연락처를 묻지 않습니다. '친구와 함께'에는 글을 쓰는 채팅이 없고, 번호를 받은 친구만 들어올 수 있습니다.</li>
 </ul>
-<h2>7. 이용자의 권리와 문의</h2>
+<h2>8. 이용자의 권리와 문의</h2>
 <ul>
-<li>메일로 보내 주신 정보의 열람, 정정, 삭제를 요청할 수 있습니다. 게임 기록은 기기 안에만 있어 개발자가 보거나 지울 수 없으며, 2항의 방법으로 이용자가 직접 지웁니다.</li>
+<li>메일로 보내 주신 정보의 열람, 정정, 삭제를 요청할 수 있습니다. 게임 기록은 기기 안에 있어 개발자가 보거나 지울 수 없으며, 2항의 방법으로 이용자가 직접 지웁니다. 3항의 정보에 관한 요청도 같은 메일로 받아 Unity에 처리를 요청합니다.</li>
 <li>개인정보 보호책임자: MOONLIGHT CRAFT, moonlight.craft.studio@gmail.com</li>
 </ul>
-<h2>8. 방침의 변경</h2>
+<h2>9. 방침의 변경</h2>
 <ul>
 <li>게임이 다루는 정보가 달라지면, 그 기능이 들어간 업데이트보다 먼저 이 주소에 시행일과 함께 알립니다.</li>
 </ul>
 </section>
 <section id="en" lang="en">
 <h1>달빛 활빈당 Privacy Policy</h1>
-<p><strong>Effective date: 2026-12-26</strong> · Developer: <strong>MOONLIGHT CRAFT</strong> · Contact: moonlight.craft.studio@gmail.com</p>
+<p><strong>Effective date: 2026-12-27</strong> · Developer: <strong>MOONLIGHT CRAFT</strong> · Contact: moonlight.craft.studio@gmail.com</p>
 <p>MOONLIGHT CRAFT ("we") provides the mobile game <strong>달빛 활빈당</strong> (Android package and iOS bundle ID <code>com.moonlightcraft.hwalbindang</code>, "the game"). This policy explains what information the game handles and how.</p>
 <h2>1. Summary</h2>
 <ul>
-<li>The game does <strong>not collect</strong> personal information. It does not ask for or read your name, email, phone number, contacts, location, photos or advertising identifier.</li>
+<li>The game does <strong>not ask for or read</strong> your name, email, phone number, contacts, location, photos or advertising identifier.</li>
 <li>There is no sign-up or login, and we run no servers for the game.</li>
-<li>The game works <strong>without the internet</strong>. It does not send your information to us or to any other company.</li>
+<li>Playing alone <strong>does not use the internet</strong>. It does not send your information to us or to any other company.</li>
+<li>The internet is used <strong>only when you open or join a room in "Play Together"</strong>. A temporary number made automatically and your IP address then pass through Unity's servers, which connect the devices (section 3).</li>
 <li>There are <strong>no ads, no in-app purchases and no usage analytics</strong> in the game.</li>
 <li>Your game records stay <strong>on your device</strong>.</li>
 </ul>
@@ -76,48 +89,60 @@
 <li>If device backup is turned on, the operating system may include your progress and settings in your own backup (Google account or iCloud). Play notes are kept out of backups. Google and Apple handle backups under their own policies, and we cannot see the backed-up records either.</li>
 <li>How to delete: uninstalling the app removes the records on the device. Copies already backed up can be deleted in your device's backup settings.</li>
 </ul>
-<h2>3. Permissions</h2>
+<h2>3. Playing with friends (only if you choose it)</h2>
 <ul>
-<li>The Android version uses a single permission, <strong>vibration</strong>, for the feel of battles. You can turn it off in the game's settings.</li>
-<li>It does not use the internet, location, contacts, camera, microphone, photo, storage, phone or advertising ID permissions.</li>
-<li>The iPhone version does not request access to any of these either, and does not ask to track you.</li>
+<li>Services from Unity Technologies (Authentication, Lobby and Relay) connect you with friends far away on our behalf. If you do not use this feature, none of the information below is sent.</li>
+<li>What is sent: a <strong>random number</strong> (made automatically so you can connect without a name, and not linked to who you are), your <strong>IP address</strong> while connected (it may be used to estimate a rough region), the room code, and what the game needs (the hero and cards you pick, where you are touching, the number of the emote or preset phrase you choose, how far the host's village has come and how it is decorated, and the app version).</li>
+<li>There is no place to enter a name or text, and no chat. Rooms are not listed anywhere, and only friends who have the code can join. Your IP address is not shown to your friends' devices.</li>
+<li>When and how: from opening or joining a room until the shared night ends, over encrypted connections.</li>
+<li>Who processes it, and where: Unity Technologies (United States) and its servers, through a server near you (mainly Japan for players in Korea). See the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity privacy policy</a>.</li>
+<li>How long it is kept: room information is deleted when the room closes. The IP address and number received by Relay are deleted after 30 days. A new random number is made each time you enter a room, and the game deletes it from Unity when the shared night ends or you leave the room. It may remain if you leave a night unfinished or the app closes suddenly; it is then kept under Unity's policy. The number alone does not show whose it was. In Unity's console we can see only random numbers and usage totals, never who a player is. The number and records needed to continue an unfinished night stay on your device and are removed when you uninstall the app.</li>
+<li>When you connect over the same Wi-Fi, the devices talk directly without an outside server, and they know each other's Wi-Fi address while connected.</li>
+<li>If you do not want this, simply do not tap "Play Together". Everything in the solo game remains available.</li>
 </ul>
-<h2>4. Buying the app</h2>
+<h2>4. Permissions</h2>
+<ul>
+<li>The Android version uses <strong>vibration</strong> and the <strong>internet</strong> (including checking the connection state). Vibration is for the feel of battles and can be turned off in the game's settings. The internet is used only for "Play Together".</li>
+<li>It does not use location, contacts, camera, microphone, photo, storage, phone or advertising ID permissions.</li>
+<li>The iPhone and iPad versions do not request access to any of these either, and do not ask to track you. They may ask for local network access only when connecting to a friend on the same Wi-Fi.</li>
+</ul>
+<h2>5. Getting or buying the app</h2>
 <ul>
 <li>Purchases, payments and refunds are handled by Google Play and the App Store. Payment details such as card numbers are not passed to us.</li>
 <li>The stores may show us sales and refund records and statistics about installs and errors. We use them only for accounting, answering inquiries and fixing the game. Each store's own policy covers how it handles information.</li>
 <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a> / <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a></li>
 </ul>
-<h2>5. When you email us</h2>
+<h2>6. When you email us</h2>
 <ul>
 <li>If you email us, we receive your email address and what you write. We use it only to reply and do not share it.</li>
 <li>We delete it one year after the matter is closed, or earlier if you ask. Where the law requires us to keep something longer, we follow that period.</li>
 </ul>
-<h2>6. Children</h2>
+<h2>7. Children</h2>
 <ul>
-<li>The game does not collect personal information from users of any age.</li>
+<li>The game does not ask users of any age for a name or contact details. "Play Together" has no text chat, and only friends who have the code can join.</li>
 </ul>
-<h2>7. Your rights and contact</h2>
+<h2>8. Your rights and contact</h2>
 <ul>
-<li>You may ask to see, correct or delete the information you sent us by email. Game records exist only on your device, so we cannot see or delete them; you can delete them yourself as described in section 2.</li>
+<li>You may ask to see, correct or delete the information you sent us by email. Game records are on your device, so we cannot see or delete them; you can delete them yourself as described in section 2. You can use the same address for requests about the information in section 3, and we will ask Unity to act on them.</li>
 <li>Privacy contact: MOONLIGHT CRAFT, moonlight.craft.studio@gmail.com</li>
 </ul>
-<h2>8. Changes to this policy</h2>
+<h2>9. Changes to this policy</h2>
 <ul>
 <li>If the information the game handles changes, we will post the new policy here with its effective date before the update that includes the change.</li>
 </ul>
 </section>
 <section id="ja" lang="ja">
 <h1>달빛 활빈당 プライバシーポリシー</h1>
-<p><strong>施行日: 2026-12-26</strong> · 開発者: <strong>MOONLIGHT CRAFT</strong> · お問い合わせ: moonlight.craft.studio@gmail.com</p>
+<p><strong>施行日: 2026-12-27</strong> · 開発者: <strong>MOONLIGHT CRAFT</strong> · お問い合わせ: moonlight.craft.studio@gmail.com</p>
 <p>MOONLIGHT CRAFT(以下「開発者」)は、モバイルゲーム <strong>달빛 활빈당</strong>(AndroidパッケージID、iOSバンドルID <code>com.moonlightcraft.hwalbindang</code>、以下「ゲーム」)を提供しています。このポリシーは、ゲームがどのような情報をどのように扱うかを説明します。</p>
 <h2>1. 概要</h2>
 <ul>
-<li>ゲームは利用者の個人情報を<strong>収集しません。</strong> 名前、メールアドレス、電話番号、連絡先、位置情報、写真、広告識別子をたずねたり読み取ったりしません。</li>
+<li>名前、メールアドレス、電話番号、連絡先、位置情報、写真、広告識別子を<strong>たずねたり読み取ったりしません。</strong></li>
 <li>会員登録やログインはなく、開発者はゲームのためのサーバーを運営していません。</li>
-<li>ゲームは<strong>インターネットなしで</strong>動きます。利用者の情報を開発者やほかの会社に送りません。</li>
+<li>ひとりで遊ぶときは<strong>インターネットを使いません。</strong> 利用者の情報を開発者やほかの会社に送りません。</li>
+<li><strong>「友だちと一緒に」で部屋を開くか入るときだけ</strong>インターネットを使います。このとき、自動で作られた一時的な番号とIPアドレスが、端末どうしをつなぐUnityのサーバーを通ります(第3項)。</li>
 <li>ゲーム内に<strong>広告、追加の課金、利用統計はありません。</strong></li>
-<li>ゲームの記録は利用者の<strong>端末の中だけ</strong>に保存されます。</li>
+<li>ゲームの記録は利用者の<strong>端末の中</strong>に保存されます。</li>
 </ul>
 <h2>2. 端末に保存する情報</h2>
 <ul>
@@ -128,33 +153,44 @@
 <li>端末のバックアップをオンにしている場合、OSがゲームの進行と設定を利用者自身のバックアップ(GoogleアカウントまたはiCloud)に含めることがあります。プレイの記録はバックアップに入れません。バックアップはGoogleとAppleがそれぞれのポリシーに従って扱い、開発者はその内容も見ることができません。</li>
 <li>消す方法: アプリを削除すると、端末の中の記録も消えます。すでにバックアップされたものは、端末のバックアップ設定から消せます。</li>
 </ul>
-<h2>3. 権限</h2>
+<h2>3. 友だちといっしょに(選んだときだけ使う機能)</h2>
 <ul>
-<li>Android版が使う権限は<strong>振動</strong>ひとつだけです。戦いの手ごたえのために使い、ゲームの設定でオフにできます。</li>
-<li>インターネット、位置情報、連絡先、カメラ、マイク、写真、ストレージ、電話、広告IDの権限は使いません。</li>
-<li>iPhone版もこれらへのアクセスを求めず、トラッキングの許可もたずねません。</li>
+<li>遠くの友だちとつなぐ役目は、Unity Technologiesのサービス(Authentication、Lobby、Relay)が開発者に代わって行います。使わなければ、以下の情報は何も送りません。</li>
+<li>送るもの: <strong>ランダムな番号</strong>(名前なしでつながるために自動で作られ、利用者がだれかとは結びつきません)、通信中の<strong>IPアドレス</strong>(おおまかな地域の推定に使われることがあります)、部屋の番号、そして遊びに必要な情報(選んだ主人公とカード、触れている場所、選んだ表情と決まったひとことの番号、部屋を開いた人の村の進み具合と飾りつけ、アプリのバージョン)。</li>
+<li>名前や文を書く欄はなく、チャットもありません。部屋は一覧に出ず、番号を受け取った友だちだけが入れます。友だちの端末にIPアドレスを知らせることはありません。</li>
+<li>送る時期と方法: 部屋を開くか入ったときから、いっしょに遊ぶ夜が終わるまで、暗号化された通信で送ります。</li>
+<li>処理する会社と国外での処理: Unity Technologies(米国)とそのサーバー(利用者に近い地域のサーバーを通ります)。<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unityのプライバシーポリシー</a></li>
+<li>保管: 部屋の情報は部屋が閉じると消えます。Relayが受け取ったIPアドレスと番号は30日後に消えます。ランダムな番号は部屋に入るたびに新しく作られ、いっしょの夜が終わるか部屋を出ると、ゲームがUnityから削除します。途中の夜を残したときやアプリが突然終了したときは残ることがあり、その場合はUnityのポリシーに従って保管されます。残った番号だけでは、だれのものかわかりません。開発者がUnityの管理画面で見られるのはランダムな番号と利用量だけで、利用者がだれかはわかりません。途中の夜を続けるための番号と記録は利用者の端末にだけ残り、アプリを削除するといっしょに消えます。</li>
+<li>同じWi-Fiでつながるときは、外のサーバーを通らず端末どうしが直接つながり、その間はおたがいのWi-Fiのアドレスがわかります。</li>
+<li>望まない場合は「友だちと一緒に」を押さなければ使われません。ひとりで遊ぶゲームはすべてそのまま遊べます。</li>
 </ul>
-<h2>4. アプリの購入</h2>
+<h2>4. 権限</h2>
+<ul>
+<li>Android版が使う権限は<strong>振動</strong>と<strong>インターネット</strong>(接続状態の確認を含む)です。振動は戦いの手ごたえのために使い、ゲームの設定でオフにできます。インターネットは「友だちと一緒に」だけで使います。</li>
+<li>位置情報、連絡先、カメラ、マイク、写真、ストレージ、電話、広告IDの権限は使いません。</li>
+<li>iPhoneとiPad版もこれらへのアクセスを求めず、トラッキングの許可もたずねません。同じWi-Fiの友だちとつながるときだけ、ローカルネットワークの使用をたずねることがあります。</li>
+</ul>
+<h2>5. アプリの入手と購入</h2>
 <ul>
 <li>アプリの購入、支払い、返金はGoogle PlayとApp Storeが行います。カード番号などの支払い情報が開発者に渡ることはありません。</li>
 <li>ストアは、販売と返金の記録、インストール数やエラーの統計を開発者に示すことがあります。開発者はこれを精算、お問い合わせへの対応、ゲームの修正だけに使います。ストアでの情報の扱いは、各ストアのポリシーに従います。</li>
 <li><a href="https://policies.google.com/privacy">Googleプライバシーポリシー</a> / <a href="https://www.apple.com/legal/privacy/">Appleプライバシーポリシー</a></li>
 </ul>
-<h2>5. メールでのお問い合わせ</h2>
+<h2>6. メールでのお問い合わせ</h2>
 <ul>
 <li>メールをいただくと、メールアドレスと書かれた内容を受け取ります。返信だけに使い、ほかに渡すことはありません。</li>
 <li>対応が終わってから1年後に削除します。それより前でも、ご希望があれば削除します。法律で保管が定められているものは、その期間に従います。</li>
 </ul>
-<h2>6. お子さま</h2>
+<h2>7. お子さま</h2>
 <ul>
-<li>ゲームは、どの年齢の利用者からも個人情報を受け取りません。</li>
+<li>ゲームは、どの年齢の利用者にも名前や連絡先をたずねません。「友だちと一緒に」に文を書くチャットはなく、番号を受け取った友だちだけが入れます。</li>
 </ul>
-<h2>7. 利用者の権利とお問い合わせ</h2>
+<h2>8. 利用者の権利とお問い合わせ</h2>
 <ul>
-<li>メールで送っていただいた情報の開示、訂正、削除を求めることができます。ゲームの記録は端末の中だけにあり、開発者は見ることも消すこともできません。第2項の方法でご自身で消してください。</li>
+<li>メールで送っていただいた情報の開示、訂正、削除を求めることができます。ゲームの記録は端末の中にあり、開発者は見ることも消すこともできません。第2項の方法でご自身で消してください。第3項の情報についてのご請求も同じメールで受け付け、Unityに対応を依頼します。</li>
 <li>個人情報の責任者: MOONLIGHT CRAFT、moonlight.craft.studio@gmail.com</li>
 </ul>
-<h2>8. ポリシーの変更</h2>
+<h2>9. ポリシーの変更</h2>
 <ul>
 <li>ゲームが扱う情報が変わるときは、その機能が入るアップデートより前に、施行日とともにこのページでお知らせします。</li>
 </ul>
