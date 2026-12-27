@@ -10,11 +10,11 @@
 <h2>1. 한눈에 보기</h2>
 <ul>
 <li>이름, 이메일, 전화번호, 연락처, 위치, 사진, 광고 식별자를 <strong>묻거나 읽지 않습니다.</strong></li>
-<li>회원가입과 로그인이 없고, 개발자는 게임을 위한 서버를 운영하지 않습니다.</li>
-<li>혼자 할 때는 <strong>인터넷을 쓰지 않습니다.</strong> 이용자의 정보를 개발자나 다른 회사로 보내지 않습니다.</li>
-<li><strong>'친구와 함께'에서 방을 열거나 들어갈 때만</strong> 인터넷을 씁니다. 이때 자동으로 만들어진 임시 번호와 IP 주소가 두 기기를 이어 주는 Unity의 서버를 거칩니다(3항).</li>
+<li>게임의 회원가입이 없고, 개발자는 게임을 위한 서버를 운영하지 않습니다. Android에서 클라우드 저장을 켤 때만 Google Play 게임즈에 로그인합니다(4항).</li>
+<li>혼자 할 때는 <strong>인터넷을 쓰지 않습니다.</strong> 이용자의 정보를 개발자나 다른 회사로 보내지 않습니다. 다만 Android에서 클라우드 저장을 켰다면 저장할 때 인터넷을 씁니다.</li>
+<li><strong>'친구와 함께'에서 방을 열거나 들어갈 때</strong> 인터넷을 씁니다. 이때 자동으로 만들어진 임시 번호와 IP 주소가 두 기기를 이어 주는 Unity의 서버를 거칩니다(3항).</li>
 <li>게임 안에 <strong>광고, 추가 결제, 이용 통계가 없습니다.</strong></li>
-<li>게임 기록은 이용자의 <strong>기기 안에</strong> 저장됩니다.</li>
+<li>게임 기록은 이용자의 <strong>기기 안에</strong> 저장됩니다. Android에서 클라우드 저장을 켠 이용자의 기록만 <strong>이용자 본인의 Google 계정</strong>에도 저장됩니다.</li>
 </ul>
 <h2>2. 기기 안에 저장하는 정보</h2>
 <ul>
@@ -36,33 +36,43 @@
 <li>같은 와이파이 안에서 이어질 때는 바깥 서버를 거치지 않고 두 기기가 바로 이어지며, 그동안 두 기기는 서로의 와이파이 주소를 압니다.</li>
 <li>원하지 않으면 '친구와 함께'를 누르지 않으면 됩니다. 혼자 하는 게임은 모두 그대로 할 수 있습니다.</li>
 </ul>
-<h2>4. 권한</h2>
+<h2>4. 클라우드 저장 (Android에서 켰을 때만)</h2>
 <ul>
-<li>Android판이 쓰는 권한은 <strong>진동</strong>과 <strong>인터넷</strong>(연결 상태 확인 포함)입니다. 진동은 싸움의 손맛을 위해 쓰며 게임 설정에서 끌 수 있고, 인터넷은 '친구와 함께'에서만 씁니다.</li>
+<li>설정의 '클라우드 저장'은 <strong>처음에 꺼져 있습니다.</strong> 켜기 전에는 Google Play 게임즈가 작동하지 않고 로그인도 하지 않습니다.</li>
+<li>켜면 Google LLC의 <strong>Google Play 게임즈</strong>에 로그인하고, 게임 진행(마을, 하던 밤, 수첩)과 저장한 때, 기기의 종류(휴대폰 또는 태블릿), 두 기기의 기록을 가리기 위해 앱을 깔 때마다 만들어지는 무작위 번호, 앱의 버전을 이용자 본인의 Google 계정에 저장합니다. 설정과 놀이 기록은 저장하지 않습니다.</li>
+<li>이때 Google은 Play 게임즈 프로필(게이머 이름과 이미지, 번호), 서비스 이용과 오류에 관한 정보를 함께 처리할 수 있습니다. 개발자는 이용자의 이름과 이메일, 저장된 기록의 내용을 보지 않으며 따로 모으지 않습니다.</li>
+<li>저장하는 때: 밤이 끝나거나 마을에서 항아리를 쓴 뒤, 앱을 내려놓을 때, 그리고 '지금 저장'을 눌렀을 때 암호화된 통신으로 보냅니다.</li>
+<li>처리하는 곳과 국외 이전: Google LLC(미국)와 그 회사의 서버. 이용자가 지우거나 Google의 방침에 따라 지워질 때까지 보관됩니다. <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a></li>
+<li>끄고 지우는 방법: 설정의 '클라우드 저장'에서 끄거나 <strong>'클라우드 기록 지우기'</strong>를 누릅니다. Google Play 게임즈 앱의 설정에서도 게임의 데이터를 지울 수 있습니다. 끄거나 지워도 기기 안의 기록은 그대로이며, 켜지 않아도 게임은 모두 할 수 있습니다.</li>
+<li>iPhone과 iPad판에는 이 기능이 없습니다. 2항의 기기 백업(iCloud)만 쓰입니다.</li>
+</ul>
+<h2>5. 권한</h2>
+<ul>
+<li>Android판이 쓰는 권한은 <strong>진동</strong>과 <strong>인터넷</strong>(연결 상태 확인 포함)입니다. 진동은 싸움의 손맛을 위해 쓰며 게임 설정에서 끌 수 있고, 인터넷은 '친구와 함께'와 클라우드 저장에서만 씁니다.</li>
 <li>위치, 연락처, 카메라, 마이크, 사진, 저장소, 전화, 광고 ID 권한은 쓰지 않습니다.</li>
 <li>iPhone과 iPad판도 위와 같은 정보의 접근을 요청하지 않으며, 추적 허용을 묻지 않습니다. 같은 와이파이의 친구와 이어질 때에만 로컬 네트워크 사용을 물을 수 있습니다.</li>
 </ul>
-<h2>5. 앱을 받거나 살 때</h2>
+<h2>6. 앱을 받거나 살 때</h2>
 <ul>
 <li>앱의 구입, 결제, 환불은 Google Play와 App Store가 맡습니다. 카드 번호 같은 결제 수단 정보는 개발자에게 전달되지 않습니다.</li>
 <li>스토어는 판매와 환불, 설치 수, 오류에 관한 내역과 통계를 개발자에게 보여 줄 수 있습니다. 개발자는 이를 정산과 문의 처리, 게임을 고치는 데에만 씁니다. 스토어가 정보를 다루는 방식은 각 스토어의 방침을 따릅니다.</li>
 <li><a href="https://policies.google.com/privacy">Google 개인정보처리방침</a> / <a href="https://www.apple.com/legal/privacy/">Apple 개인정보처리방침</a></li>
 </ul>
-<h2>6. 메일로 문의할 때</h2>
+<h2>7. 메일로 문의할 때</h2>
 <ul>
 <li>이용자가 메일을 보내면 메일 주소와 적어 주신 내용을 받게 됩니다. 답변하는 데에만 쓰고 다른 곳에 넘기지 않습니다.</li>
 <li>처리가 끝나고 1년이 지나면 지웁니다. 그 전이라도 요청하시면 지웁니다. 법에서 보관하도록 정한 것이 있으면 그 기간을 따릅니다.</li>
 </ul>
-<h2>7. 어린이</h2>
+<h2>8. 어린이</h2>
 <ul>
 <li>게임은 어떤 나이의 이용자에게도 이름이나 연락처를 묻지 않습니다. '친구와 함께'에는 글을 쓰는 채팅이 없고, 번호를 받은 친구만 들어올 수 있습니다.</li>
 </ul>
-<h2>8. 이용자의 권리와 문의</h2>
+<h2>9. 이용자의 권리와 문의</h2>
 <ul>
-<li>메일로 보내 주신 정보의 열람, 정정, 삭제를 요청할 수 있습니다. 게임 기록은 기기 안에 있어 개발자가 보거나 지울 수 없으며, 2항의 방법으로 이용자가 직접 지웁니다. 3항의 정보에 관한 요청도 같은 메일로 받아 Unity에 처리를 요청합니다.</li>
+<li>메일로 보내 주신 정보의 열람, 정정, 삭제를 요청할 수 있습니다. 게임 기록은 기기 안과 이용자 본인의 계정에 있어 개발자가 보거나 지울 수 없으며, 2항과 4항의 방법으로 이용자가 직접 지웁니다. 3항의 정보에 관한 요청도 같은 메일로 받아 Unity에 처리를 요청합니다.</li>
 <li>개인정보 보호책임자: MOONLIGHT CRAFT, moonlight.craft.studio@gmail.com</li>
 </ul>
-<h2>9. 방침의 변경</h2>
+<h2>10. 방침의 변경</h2>
 <ul>
 <li>게임이 다루는 정보가 달라지면, 그 기능이 들어간 업데이트보다 먼저 이 주소에 시행일과 함께 알립니다.</li>
 </ul>
@@ -74,11 +84,11 @@
 <h2>1. Summary</h2>
 <ul>
 <li>The game does <strong>not ask for or read</strong> your name, email, phone number, contacts, location, photos or advertising identifier.</li>
-<li>There is no sign-up or login, and we run no servers for the game.</li>
-<li>Playing alone <strong>does not use the internet</strong>. It does not send your information to us or to any other company.</li>
-<li>The internet is used <strong>only when you open or join a room in "Play Together"</strong>. A temporary number made automatically and your IP address then pass through Unity's servers, which connect the devices (section 3).</li>
+<li>The game has no account of its own, and we run no servers for it. On Android, you sign in to Google Play Games only if you turn on Cloud save (section 4).</li>
+<li>Playing alone <strong>does not use the internet</strong>. It does not send your information to us or to any other company. The exception is Cloud save on Android: if you have turned it on, the internet is used when saving.</li>
+<li>The internet is used <strong>when you open or join a room in "Play Together"</strong>. A temporary number made automatically and your IP address then pass through Unity's servers, which connect the devices (section 3).</li>
 <li>There are <strong>no ads, no in-app purchases and no usage analytics</strong> in the game.</li>
-<li>Your game records stay <strong>on your device</strong>.</li>
+<li>Your game records stay <strong>on your device</strong>. Only if you turn on Cloud save on Android are they also kept in <strong>your own Google account</strong>.</li>
 </ul>
 <h2>2. Information kept on your device</h2>
 <ul>
@@ -100,33 +110,43 @@
 <li>When you connect over the same Wi-Fi, the devices talk directly without an outside server, and they know each other's Wi-Fi address while connected.</li>
 <li>If you do not want this, simply do not tap "Play Together". Everything in the solo game remains available.</li>
 </ul>
-<h2>4. Permissions</h2>
+<h2>4. Cloud save (Android, only if you turn it on)</h2>
 <ul>
-<li>The Android version uses <strong>vibration</strong> and the <strong>internet</strong> (including checking the connection state). Vibration is for the feel of battles and can be turned off in the game's settings. The internet is used only for "Play Together".</li>
+<li>"Cloud save" in the settings is <strong>off at first</strong>. Until you turn it on, Google Play Games does not run and there is no sign-in.</li>
+<li>When you turn it on, you sign in to <strong>Google Play Games</strong> from Google LLC, and your progress (village, the night in progress and notebook), the time of saving, the kind of device (phone or tablet), a random number made each time the app is installed (used only to tell the records of two devices apart) and the app version are saved in your own Google account. Settings and play notes are not saved there.</li>
+<li>Google may also process your Play Games profile (gamer name, image and ID) and information about usage and errors of the service. We do not look at or collect your name, your email or the contents of your saved records.</li>
+<li>When: after a night ends or you spend jars in the village, when you leave the app, and when you tap "Save now", over encrypted connections.</li>
+<li>Who processes it, and where: Google LLC (United States) and its servers. It is kept until you delete it or Google deletes it under its policy. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+<li>How to turn it off and delete: turn it off under "Cloud save" in the settings, or tap <strong>"Delete cloud save"</strong> there. You can also delete the game's data in the settings of the Google Play Games app. The records on your device stay as they are, and the whole game can be played without this feature.</li>
+<li>The iPhone and iPad versions do not have this feature. Only the device backup (iCloud) in section 2 applies.</li>
+</ul>
+<h2>5. Permissions</h2>
+<ul>
+<li>The Android version uses <strong>vibration</strong> and the <strong>internet</strong> (including checking the connection state). Vibration is for the feel of battles and can be turned off in the game's settings. The internet is used only for "Play Together" and Cloud save.</li>
 <li>It does not use location, contacts, camera, microphone, photo, storage, phone or advertising ID permissions.</li>
 <li>The iPhone and iPad versions do not request access to any of these either, and do not ask to track you. They may ask for local network access only when connecting to a friend on the same Wi-Fi.</li>
 </ul>
-<h2>5. Getting or buying the app</h2>
+<h2>6. Getting or buying the app</h2>
 <ul>
 <li>Purchases, payments and refunds are handled by Google Play and the App Store. Payment details such as card numbers are not passed to us.</li>
 <li>The stores may show us sales and refund records and statistics about installs and errors. We use them only for accounting, answering inquiries and fixing the game. Each store's own policy covers how it handles information.</li>
 <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a> / <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a></li>
 </ul>
-<h2>6. When you email us</h2>
+<h2>7. When you email us</h2>
 <ul>
 <li>If you email us, we receive your email address and what you write. We use it only to reply and do not share it.</li>
 <li>We delete it one year after the matter is closed, or earlier if you ask. Where the law requires us to keep something longer, we follow that period.</li>
 </ul>
-<h2>7. Children</h2>
+<h2>8. Children</h2>
 <ul>
 <li>The game does not ask users of any age for a name or contact details. "Play Together" has no text chat, and only friends who have the code can join.</li>
 </ul>
-<h2>8. Your rights and contact</h2>
+<h2>9. Your rights and contact</h2>
 <ul>
-<li>You may ask to see, correct or delete the information you sent us by email. Game records are on your device, so we cannot see or delete them; you can delete them yourself as described in section 2. You can use the same address for requests about the information in section 3, and we will ask Unity to act on them.</li>
+<li>You may ask to see, correct or delete the information you sent us by email. Game records are on your device and in your own account, so we cannot see or delete them; you can delete them yourself as described in sections 2 and 4. You can use the same address for requests about the information in section 3, and we will ask Unity to act on them.</li>
 <li>Privacy contact: MOONLIGHT CRAFT, moonlight.craft.studio@gmail.com</li>
 </ul>
-<h2>9. Changes to this policy</h2>
+<h2>10. Changes to this policy</h2>
 <ul>
 <li>If the information the game handles changes, we will post the new policy here with its effective date before the update that includes the change.</li>
 </ul>
@@ -138,11 +158,11 @@
 <h2>1. 概要</h2>
 <ul>
 <li>名前、メールアドレス、電話番号、連絡先、位置情報、写真、広告識別子を<strong>たずねたり読み取ったりしません。</strong></li>
-<li>会員登録やログインはなく、開発者はゲームのためのサーバーを運営していません。</li>
-<li>ひとりで遊ぶときは<strong>インターネットを使いません。</strong> 利用者の情報を開発者やほかの会社に送りません。</li>
-<li><strong>「友だちと一緒に」で部屋を開くか入るときだけ</strong>インターネットを使います。このとき、自動で作られた一時的な番号とIPアドレスが、端末どうしをつなぐUnityのサーバーを通ります(第3項)。</li>
+<li>ゲームの会員登録はなく、開発者はゲームのためのサーバーを運営していません。Androidでクラウド保存をオンにするときだけ、Google Play ゲームにログインします(第4項)。</li>
+<li>ひとりで遊ぶときは<strong>インターネットを使いません。</strong> 利用者の情報を開発者やほかの会社に送りません。ただし、Androidでクラウド保存をオンにしている場合は、保存するときにインターネットを使います。</li>
+<li><strong>「友だちと一緒に」で部屋を開くか入るとき</strong>にインターネットを使います。このとき、自動で作られた一時的な番号とIPアドレスが、端末どうしをつなぐUnityのサーバーを通ります(第3項)。</li>
 <li>ゲーム内に<strong>広告、追加の課金、利用統計はありません。</strong></li>
-<li>ゲームの記録は利用者の<strong>端末の中</strong>に保存されます。</li>
+<li>ゲームの記録は利用者の<strong>端末の中</strong>に保存されます。Androidでクラウド保存をオンにした利用者の記録だけは、<strong>利用者自身のGoogleアカウント</strong>にも保存されます。</li>
 </ul>
 <h2>2. 端末に保存する情報</h2>
 <ul>
@@ -164,33 +184,43 @@
 <li>同じWi-Fiでつながるときは、外のサーバーを通らず端末どうしが直接つながり、その間はおたがいのWi-Fiのアドレスがわかります。</li>
 <li>望まない場合は「友だちと一緒に」を押さなければ使われません。ひとりで遊ぶゲームはすべてそのまま遊べます。</li>
 </ul>
-<h2>4. 権限</h2>
+<h2>4. クラウド保存(Androidでオンにしたときだけ)</h2>
 <ul>
-<li>Android版が使う権限は<strong>振動</strong>と<strong>インターネット</strong>(接続状態の確認を含む)です。振動は戦いの手ごたえのために使い、ゲームの設定でオフにできます。インターネットは「友だちと一緒に」だけで使います。</li>
+<li>設定の「クラウド保存」は<strong>はじめはオフ</strong>です。オンにするまでGoogle Play ゲームは動かず、ログインもしません。</li>
+<li>オンにすると、Google LLCの<strong>Google Play ゲーム</strong>にログインし、ゲームの進行(村、途中の夜、手帳)と保存した時刻、端末の種類(スマートフォンまたはタブレット)、二つの端末の記録を見分けるためにアプリを入れるたびに作られるランダムな番号、アプリのバージョンを利用者自身のGoogleアカウントに保存します。設定とプレイの記録は保存しません。</li>
+<li>このときGoogleは、Play ゲームのプロフィール(ゲーマーの名前と画像、番号)、サービスの利用とエラーに関する情報をあわせて処理することがあります。開発者は、利用者の名前やメールアドレス、保存された記録の内容を見たり集めたりしません。</li>
+<li>保存する時期: 夜が終わったあと、村でつぼを使ったあと、アプリを離れるとき、「今すぐ保存」を押したときに、暗号化された通信で送ります。</li>
+<li>処理する会社と国外での処理: Google LLC(米国)とそのサーバー。利用者が消すか、Googleのポリシーに従って消されるまで保管されます。<a href="https://policies.google.com/privacy">Googleプライバシーポリシー</a></li>
+<li>オフにする方法と消す方法: 設定の「クラウド保存」でオフにするか、そこにある<strong>「クラウドを消去」</strong>を押します。Google Play ゲームのアプリの設定からも、ゲームのデータを消せます。端末の中の記録はそのまま残り、オンにしなくてもゲームはすべて遊べます。</li>
+<li>iPhoneとiPad版にこの機能はありません。第2項の端末のバックアップ(iCloud)だけが使われます。</li>
+</ul>
+<h2>5. 権限</h2>
+<ul>
+<li>Android版が使う権限は<strong>振動</strong>と<strong>インターネット</strong>(接続状態の確認を含む)です。振動は戦いの手ごたえのために使い、ゲームの設定でオフにできます。インターネットは「友だちと一緒に」とクラウド保存だけで使います。</li>
 <li>位置情報、連絡先、カメラ、マイク、写真、ストレージ、電話、広告IDの権限は使いません。</li>
 <li>iPhoneとiPad版もこれらへのアクセスを求めず、トラッキングの許可もたずねません。同じWi-Fiの友だちとつながるときだけ、ローカルネットワークの使用をたずねることがあります。</li>
 </ul>
-<h2>5. アプリの入手と購入</h2>
+<h2>6. アプリの入手と購入</h2>
 <ul>
 <li>アプリの購入、支払い、返金はGoogle PlayとApp Storeが行います。カード番号などの支払い情報が開発者に渡ることはありません。</li>
 <li>ストアは、販売と返金の記録、インストール数やエラーの統計を開発者に示すことがあります。開発者はこれを精算、お問い合わせへの対応、ゲームの修正だけに使います。ストアでの情報の扱いは、各ストアのポリシーに従います。</li>
 <li><a href="https://policies.google.com/privacy">Googleプライバシーポリシー</a> / <a href="https://www.apple.com/legal/privacy/">Appleプライバシーポリシー</a></li>
 </ul>
-<h2>6. メールでのお問い合わせ</h2>
+<h2>7. メールでのお問い合わせ</h2>
 <ul>
 <li>メールをいただくと、メールアドレスと書かれた内容を受け取ります。返信だけに使い、ほかに渡すことはありません。</li>
 <li>対応が終わってから1年後に削除します。それより前でも、ご希望があれば削除します。法律で保管が定められているものは、その期間に従います。</li>
 </ul>
-<h2>7. お子さま</h2>
+<h2>8. お子さま</h2>
 <ul>
 <li>ゲームは、どの年齢の利用者にも名前や連絡先をたずねません。「友だちと一緒に」に文を書くチャットはなく、番号を受け取った友だちだけが入れます。</li>
 </ul>
-<h2>8. 利用者の権利とお問い合わせ</h2>
+<h2>9. 利用者の権利とお問い合わせ</h2>
 <ul>
-<li>メールで送っていただいた情報の開示、訂正、削除を求めることができます。ゲームの記録は端末の中にあり、開発者は見ることも消すこともできません。第2項の方法でご自身で消してください。第3項の情報についてのご請求も同じメールで受け付け、Unityに対応を依頼します。</li>
+<li>メールで送っていただいた情報の開示、訂正、削除を求めることができます。ゲームの記録は端末の中と利用者自身のアカウントにあり、開発者は見ることも消すこともできません。第2項と第4項の方法でご自身で消してください。第3項の情報についてのご請求も同じメールで受け付け、Unityに対応を依頼します。</li>
 <li>個人情報の責任者: MOONLIGHT CRAFT、moonlight.craft.studio@gmail.com</li>
 </ul>
-<h2>9. ポリシーの変更</h2>
+<h2>10. ポリシーの変更</h2>
 <ul>
 <li>ゲームが扱う情報が変わるときは、その機能が入るアップデートより前に、施行日とともにこのページでお知らせします。</li>
 </ul>
