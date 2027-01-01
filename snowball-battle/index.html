@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>눈싸움 대작전 | MOONLIGHT CRAFT</title>
-<meta name="description" content="아이 여덟 명이 눈덩이를 주고받는 도트 턴제 눈싸움, 눈싸움 대작전. 혼자서도, 한 폰으로도, 근처 친구와 인터넷 방에서도 놀아요. 지금 비공개 테스트 중이에요.">
+<meta name="description" content="아이 여덟 명이 눈덩이를 주고받는 도트 턴제 눈싸움, 눈싸움 대작전. 아이마다 필살기가 다르고, 한 판이 끝날 때마다 카드로 눈덩이를 키워요. 한 폰으로도, 멀리 있는 친구와도 여섯 명까지 놀아요. 지금 비공개 테스트 중이에요.">
 <meta name="theme-color" content="#14203a">
 <link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon.png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
@@ -35,6 +35,23 @@
   window.MC_TITLES = { ko: '눈싸움 대작전 | MOONLIGHT CRAFT', en: 'Snowball Battle | MOONLIGHT CRAFT', ja: '雪合戦大作戦 | MOONLIGHT CRAFT' };
 })();
 </script>
+<style>
+/* 눈싸움 대작전: 아이들 · 새로 생긴 것 칸 */
+.sb-sec { padding-block: 34px 10px; }
+.sb-sec h3 { margin: 0 0 14px; font: 700 24px/1.25 var(--pixel); color: #bfe6ff; text-shadow: 0 3px 0 #0a1224; }
+.sb-sec p { margin: 0 0 16px; color: #c3d6ee; max-width: 40em; }
+.sb-sec ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 12px; }
+.sb-sec li { padding: 12px 16px 14px; border-left: 6px solid var(--c); border-radius: 4px 12px 12px 4px; background: #1f3156; color: #e6eef8; }
+.sb-sec b { display: block; margin-bottom: 4px; font: 700 18px/1.3 var(--pixel); color: var(--c); }
+.sb-sec .ver { margin: 18px 0 0; font-size: 14px; color: #9fb8d8; }
+.sb-more { padding-block: 26px 0; }
+@media (min-width: 1000px) {
+  .sb-sec h3 { font-size: 36px; }
+  .sb-sec.kids ul { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .sb-sec.fresh ul { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .sb-more .wshots { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px 36px; }
+}
+</style>
 </head>
 <body style="background:#111b31">
 
@@ -60,35 +77,38 @@
       <p class="tag ko" lang="ko">아이 여덟 명이 눈덩이를 주고받는 도트 턴제 눈싸움이에요. 바람을 읽고, 각도와 힘을 맞춰 던져요.</p>
       <p class="tag en" lang="en">A turn-based pixel snowball fight for eight kids. Read the wind, set your angle and power, and throw.</p>
       <p class="tag ja" lang="ja">子ども8人が雪玉を投げ合う、ドットのターン制雪合戦です。風を読み、角度と力を合わせて投げます。</p>
-      <p class="story ko" lang="ko">아이마다 던지는 눈덩이와 필살기가 달라요. 특수 눈덩이와 두 번 던지기 같은 아이템으로 판을 뒤집어요. 혼자서도, 한 폰으로 둘이서도, 멀리 있는 친구와도 놀아요.</p>
-      <p class="story en" lang="en">Every kid has their own snowballs and super throw. Turn a match around with special snowballs and items like the double throw. Play alone, share one phone, or meet friends far away.</p>
-      <p class="story ja" lang="ja">子どもごとに投げる雪玉と必殺技がちがいます。特別な雪玉や2回投げなどのアイテムで逆転をねらいます。ひとりでも、スマホ1台でふたりでも、遠くの友だちとも遊べます。</p>
+      <p class="story ko" lang="ko">눈덩이가 떨어진 자리는 정말로 파여요. 언덕이 무너지고, 호수의 얼음이 깨지고, 지붕에 쌓인 눈이 쏟아져요. 지고 있어도 괜찮아요. 버티기와 역전 찬스가 한 번 더 기회를 줘요.</p>
+      <p class="story en" lang="en">Snowballs really dig into the ground. Hills collapse, the ice on the lake breaks, and snow slides off the roofs. Falling behind? A last stand and a comeback chance give you one more try.</p>
+      <p class="story ja" lang="ja">雪玉が落ちた場所は本当にえぐれます。丘がくずれ、湖の氷が割れ、屋根に積もった雪がどさっと落ちてきます。負けていても大丈夫。ふんばりと逆転チャンスが、もう一度機会をくれます。</p>
       <ul class="facts ko" lang="ko">
-        <li style="--c:#bfe6ff">혼자서: 바로 한 판, 단계 도전 30단계와 끝없는 도전(세계 여행 지도), 9단계 튜토리얼</li>
-        <li style="--c:#e8c06c">같이: 1&nbsp;대&nbsp;1, 2&nbsp;대&nbsp;2, 3&nbsp;대&nbsp;3, 대장 놀이(2&nbsp;대&nbsp;1, 3&nbsp;대&nbsp;1), 세 판 승부</li>
-        <li style="--c:#ff7f7f">개인전: 3명부터 6명까지 모두 따로 싸워, 마지막까지 버티면 1등</li>
-        <li style="--c:#7fe0a0">깃발 가까이: 깃발에 가장 가까이 던질수록 점수</li>
+        <li style="--c:#bfe6ff">바로 한 판: 친구 다섯을 차례로 만나요. 판이 끝날 때마다 카드를 골라 내 눈덩이를 키우고, 하늘에서 내려오는 카드도 먼저 잡아요</li>
+        <li style="--c:#ffb36b">둘이 한 편: 한 폰으로 둘이서 눈덩이 하나를 같이 굴리고, 카드는 번갈아 골라요</li>
+        <li style="--c:#e8c06c">같이: 1&nbsp;대&nbsp;1부터 3&nbsp;대&nbsp;3, 여섯 명까지 하는 개인전, 대장 놀이, 깃발 가까이, 세 판 승부</li>
+        <li style="--c:#7fe0a0">판마다 고르는 규칙 아홉 가지: 선물 비, 미끄러운 날, 큰 눈덩이 날, 과녁 날처럼 판이 달라져요</li>
+        <li style="--c:#ff7f7f">혼자서: 단계 도전 30단계와 끝없는 도전, 날마다 바뀌는 오늘의 도전</li>
+        <li style="--c:#7fd6ff">한 폰으로, 같은 와이파이의 근처 친구와, 인터넷 방에서. 중간에 나간 자리는 컴퓨터가 이어 받아요</li>
         <li style="--c:#c9a7ff">사람마다 고르는 도움(없음, 조금, 많이): 체력이 늘고 조준선이 길어져서 서툰 친구도 함께 겨뤄요</li>
-        <li style="--c:#7fd6ff">한 폰으로, 같은 와이파이의 근처 친구와, 인터넷 방(열린 방 목록, 비밀번호 방)에서. 중간에 나간 자리는 컴퓨터가 이어 받아요</li>
-        <li style="--c:#ffb36b">전장 14곳을 세계 지도에서 골라요</li>
+        <li style="--c:#ffe9a8">모으는 재미: 전장마다 도장을 찍고, 아이들과 친해지고, 눈꽃으로 첫 화면의 눈마당을 꾸며요</li>
       </ul>
       <ul class="facts en" lang="en">
-        <li style="--c:#bfe6ff">Solo: a quick match, Stage Challenge with 30 stages plus Endless Challenge on a world travel map, and a 9-step tutorial</li>
-        <li style="--c:#e8c06c">Together: 1 vs 1, 2 vs 2, 3 vs 3, Boss Play (2 vs 1, 3 vs 1) and best of three</li>
-        <li style="--c:#ff7f7f">Free-for-all for 3 to 6: everyone on their own, and the last one standing wins</li>
-        <li style="--c:#7fe0a0">Closest to the Flag: the nearer your snowball lands to the flag, the more points</li>
+        <li style="--c:#bfe6ff">Quick match: meet five friends one after another. Pick a card after every match to grow your snowball, and race for the card that drops from the sky</li>
+        <li style="--c:#ffb36b">Two on one team: share one phone, roll one snowball together and take turns picking cards</li>
+        <li style="--c:#e8c06c">Together: 1 vs 1 up to 3 vs 3, free-for-all for up to six, Boss Play, Closest to the Flag and best of three</li>
+        <li style="--c:#7fe0a0">Nine rules to choose from, such as Gift Rain, Slippery Day, Big Snowball Day and Target Day</li>
+        <li style="--c:#ff7f7f">Solo: Stage Challenge with 30 stages, Endless Challenge, and a daily challenge that changes every day</li>
+        <li style="--c:#7fd6ff">Play on one phone, with friends nearby on the same Wi-Fi, or in internet rooms. If someone leaves, the computer takes their place</li>
         <li style="--c:#c9a7ff">Everyone picks their own help (none, a little, a lot): more health and a longer aim line, so new players can keep up</li>
-        <li style="--c:#7fd6ff">Play on one phone, with friends nearby on the same Wi-Fi, or in internet rooms (an open room list, PIN rooms). If someone leaves, the computer takes their place</li>
-        <li style="--c:#ffb36b">14 battlefields to pick on a world map</li>
+        <li style="--c:#ffe9a8">Things to collect: stamp every battlefield, grow closer to the kids, and decorate your snowy yard with the snowflakes you earn</li>
       </ul>
       <ul class="facts ja" lang="ja">
-        <li style="--c:#bfe6ff">ひとりで：すぐに1回、ステージチャレンジ30ステージとエンドレスチャレンジ（世界旅行マップ）、9ステップのチュートリアル</li>
-        <li style="--c:#e8c06c">みんなで：1対1、2対2、3対3、ボスあそび（2対1、3対1）、3本勝負</li>
-        <li style="--c:#ff7f7f">個人戦（3〜6人）：全員がばらばらに戦い、最後まで残った人が1位</li>
-        <li style="--c:#7fe0a0">旗ねらい：旗の近くに投げるほど高い点数</li>
+        <li style="--c:#bfe6ff">すぐに1回：友だち5人と順番に対戦。1試合ごとにカードを選んで雪玉を育て、空から降りてくるカードも先に取ります</li>
+        <li style="--c:#ffb36b">ふたりでひと組：スマホ1台で雪玉ひとつをいっしょに転がし、カードは交代で選びます</li>
+        <li style="--c:#e8c06c">みんなで：1対1から3対3、6人までの個人戦、ボスあそび、旗ねらい、3本勝負</li>
+        <li style="--c:#7fe0a0">試合ごとに選べるルールは9種類。プレゼントの雨、つるつるの日、大きな雪玉の日、まとの日などがあります</li>
+        <li style="--c:#ff7f7f">ひとりで：ステージチャレンジ30ステージとエンドレスチャレンジ、毎日変わる今日のチャレンジ</li>
+        <li style="--c:#7fd6ff">スマホ1台で、同じWi-Fiの近くの友だちと、インターネットの部屋で。途中で抜けた席はコンピューターが引き継ぎます</li>
         <li style="--c:#c9a7ff">人ごとに選べるおたすけ（なし・少し・たくさん）：体力が増え、ねらい線が長くなるので、慣れていない友だちもいっしょに競えます</li>
-        <li style="--c:#7fd6ff">スマホ1台で、同じWi-Fiの近くの友だちと、インターネットの部屋（公開ルーム一覧、パスワード付きルーム）で。途中で抜けた席はコンピューターが引き継ぎます</li>
-        <li style="--c:#ffb36b">世界地図から選べるバトルフィールド14か所</li>
+        <li style="--c:#ffe9a8">集める楽しみ：バトルフィールドごとにスタンプを押し、子どもたちと仲よくなり、雪の結晶で最初の画面の雪の庭を飾ります</li>
       </ul>
       <div class="note">
         <h3 class="ko" lang="ko">약속</h3>
@@ -96,19 +116,19 @@
         <h3 class="ja" lang="ja">お約束</h3>
         <ul class="ko" lang="ko">
           <li>광고와 결제가 없어요.</li>
-          <li>확률형 뽑기가 없어요.</li>
+          <li>확률형 뽑기가 없어요. 꾸미기는 놀면서 모은 눈꽃으로만 사요.</li>
           <li>채팅과 자유 글이 없어요. 별명은 게임이 지어 줘요.</li>
           <li>혼자 놀기, 한 폰으로 같이 하기, 같은 와이파이의 근처 친구와는 인터넷 없이 돼요.</li>
         </ul>
         <ul class="en" lang="en">
           <li>No ads and no purchases.</li>
-          <li>No loot boxes.</li>
+          <li>No loot boxes. Outfits and decorations cost only the snowflakes you earn by playing.</li>
           <li>No chat and no free text: the game picks your nickname.</li>
           <li>Solo play, one-phone play and friends nearby on the same Wi-Fi work without the internet.</li>
         </ul>
         <ul class="ja" lang="ja">
           <li>広告も課金もありません。</li>
-          <li>ガチャはありません。</li>
+          <li>ガチャはありません。着せかえや飾りは、遊んで集めた雪の結晶だけで買えます。</li>
           <li>チャットや自由入力はありません。ニックネームはゲームがつけます。</li>
           <li>ひとり遊び、スマホ1台のふたり遊び、同じWi-Fiの近くの友だちとの対戦は、インターネットなしで遊べます。</li>
         </ul>
@@ -116,9 +136,9 @@
         <small class="en" lang="en">Rated for all ages. The game sends only crash reports, plus connection details while you play in an internet room.</small>
         <small class="ja" lang="ja">全年齢向けです。送るのは、ゲームが止まったときのエラー記録と、インターネットの部屋で遊ぶときの接続情報だけです。</small>
       </div>
-      <p class="status ko" lang="ko">지금은 비공개 테스트 중이에요. 한국 Google&nbsp;Play와 App&nbsp;Store에 먼저 나와요. 게임 안 글은 한국어예요.</p>
-      <p class="status en" lang="en">In closed testing now, coming first to Google&nbsp;Play and the App&nbsp;Store in Korea. The game is in Korean.</p>
-      <p class="status ja" lang="ja">現在クローズドテスト中です。まず韓国の Google&nbsp;Play と App&nbsp;Store で配信します。ゲーム内の文字は韓国語です。</p>
+      <p class="status ko" lang="ko">지금은 Google&nbsp;Play와 TestFlight에서 비공개 테스트 중이에요. 한국 Google&nbsp;Play와 App&nbsp;Store에 먼저 나와요. 게임 안 글은 한국어예요.</p>
+      <p class="status en" lang="en">In closed testing on Google&nbsp;Play and TestFlight now, coming first to Google&nbsp;Play and the App&nbsp;Store in Korea. The game is in Korean.</p>
+      <p class="status ja" lang="ja">現在 Google&nbsp;Play と TestFlight でクローズドテスト中です。まず韓国の Google&nbsp;Play と App&nbsp;Store で配信します。ゲーム内の文字は韓国語です。</p>
       <div class="actions">
         <span class="btn off ko" lang="ko">곧 출시</span>
         <span class="btn off en" lang="en">Coming soon</span>
@@ -129,12 +149,51 @@
       </div>
     </div>
     <div class="wshots" tabindex="0" role="group" aria-label="눈싸움 대작전 게임 화면 · Snowball Battle screenshots · ゲーム画面">
-      <figure class="wshot"><img src="../assets/sb_worldmap.webp" width="960" height="540" loading="lazy" alt="세계 지도에서 전장을 고르는 화면 · Picking a battlefield on the world map · 世界地図でバトルフィールドを選ぶ画面"><figcaption><span class="ko" lang="ko">세계 지도에서 전장 고르기</span><span class="en" lang="en">Pick a battlefield on the world map</span><span class="ja" lang="ja">世界地図でバトルフィールド選び</span></figcaption></figure>
-      <figure class="wshot"><img src="../assets/sb_ffa.webp" width="960" height="540" loading="lazy" alt="여섯 아이가 겨루는 개인전 판 · A six-player free-for-all · 6人の個人戦"><figcaption><span class="ko" lang="ko">여섯 명이 겨루는 개인전</span><span class="en" lang="en">A six-player free-for-all</span><span class="ja" lang="ja">6人で戦う個人戦</span></figcaption></figure>
-      <figure class="wshot"><img src="../assets/sb_dune.webp" width="960" height="540" loading="lazy" alt="모래 놀이 사막의 사암 아치 앞 판 · Sandbox Desert, by the sandstone arch · 砂あそびの砂漠、砂岩のアーチの前"><figcaption><span class="ko" lang="ko">모래 놀이 사막: 모래로 모래싸움</span><span class="en" lang="en">Sandbox Desert: a sand fight</span><span class="ja" lang="ja">砂あそびの砂漠：砂で砂合戦</span></figcaption></figure>
-      <figure class="wshot"><img src="../assets/sb_aurora.webp" width="960" height="540" loading="lazy" alt="오로라가 뜬 밤의 오로라 마을 · Aurora Village at night · オーロラが出た夜のオーロラの村"><figcaption><span class="ko" lang="ko">오로라 마을의 밤</span><span class="en" lang="en">Night in Aurora Village</span><span class="ja" lang="ja">オーロラの村の夜</span></figcaption></figure>
+      <figure class="wshot"><img src="../assets/sb_shot_aim.webp?v=20270101" width="960" height="540" loading="lazy" alt="바람을 읽고 각도를 맞춰 휙! · Read the wind, set the angle, throw! · 風を読んで角度を合わせ、えいっ！"><figcaption><span class="ko" lang="ko">바람을 읽고 각도를 맞춰 휙!</span><span class="en" lang="en">Read the wind, set the angle, throw!</span><span class="ja" lang="ja">風を読んで角度を合わせ、えいっ！</span></figcaption></figure>
+      <figure class="wshot"><img src="../assets/sb_shot_special.webp?v=20270101" width="960" height="540" loading="lazy" alt="민준이의 필살기, 거인 눈사람 · Minjun’s super throw, the giant snowman · ミンジュンの必殺技、巨人雪だるま"><figcaption><span class="ko" lang="ko">민준이의 필살기, 거인 눈사람</span><span class="en" lang="en">Minjun’s super throw, the giant snowman</span><span class="ja" lang="ja">ミンジュンの必殺技、巨人雪だるま</span></figcaption></figure>
+      <figure class="wshot"><img src="../assets/sb_shot_hit.webp?v=20270101" width="960" height="540" loading="lazy" alt="맞으면 눈이 와르르 부서져요 · Snow bursts apart on every hit · 当たると雪がどさっとくずれます"><figcaption><span class="ko" lang="ko">맞으면 눈이 와르르 부서져요</span><span class="en" lang="en">Snow bursts apart on every hit</span><span class="ja" lang="ja">当たると雪がどさっとくずれます</span></figcaption></figure>
+      <figure class="wshot"><img src="../assets/sb_shot_cards.webp?v=20270101" width="960" height="540" loading="lazy" alt="한 판 끝나면 카드 한 장 · Pick a card after each match · 1試合終わるとカードを1枚"><figcaption><span class="ko" lang="ko">한 판 끝나면 카드 한 장</span><span class="en" lang="en">Pick a card after each match</span><span class="ja" lang="ja">1試合終わるとカードを1枚</span></figcaption></figure>
     </div>
   </div>
+  <section class="wrap sb-sec kids">
+    <h3 class="ko" lang="ko">여덟 아이와 필살기</h3>
+    <h3 class="en" lang="en">Eight kids, eight super throws</h3>
+    <h3 class="ja" lang="ja">8人の子どもと必殺技</h3>
+    <ul>
+      <li style="--c:#8fc7ff"><b><span class="ko" lang="ko">도윤, 욕심쟁이 눈덩이</span><span class="en" lang="en">Doyun: Greedy Snowball</span><span class="ja" lang="ja">ドユン「よくばり雪玉」</span></b><span class="ko" lang="ko">데굴데굴 구를수록 커지고 더 아파요.</span><span class="en" lang="en">Rolls on, growing bigger and harder as it goes.</span><span class="ja" lang="ja">ころころ転がるほど大きくなり、威力も上がります。</span></li>
+      <li style="--c:#b9a7ff"><b><span class="ko" lang="ko">하린, 왕고드름</span><span class="en" lang="en">Harin: Giant Icicle</span><span class="ja" lang="ja">ハリン「大つらら」</span></b><span class="ko" lang="ko">언덕과 눈벽을 뚫고 날아가요.</span><span class="en" lang="en">Flies straight through hills and snow walls.</span><span class="ja" lang="ja">丘も雪の壁もつらぬいて飛びます。</span></li>
+      <li style="--c:#ffd24d"><b><span class="ko" lang="ko">지호, 불꽃 팝콘</span><span class="en" lang="en">Jiho: Firework Popcorn</span><span class="ja" lang="ja">ジホ「花火ポップコーン」</span></b><span class="ko" lang="ko">하늘에서 일곱 조각으로 펑 터져요.</span><span class="en" lang="en">Pops into seven pieces high in the sky.</span><span class="ja" lang="ja">空で7つにポンとはじけます。</span></li>
+      <li style="--c:#ffb0c8"><b><span class="ko" lang="ko">서아, 진눈깨비 폭풍</span><span class="en" lang="en">Seoa: Sleet Storm</span><span class="ja" lang="ja">ソア「みぞれの嵐」</span></b><span class="ko" lang="ko">땅을 얼리고 상대를 멀리 밀어내요.</span><span class="en" lang="en">Freezes the ground and shoves rivals far away.</span><span class="ja" lang="ja">地面を凍らせ、相手を遠くへ押し出します。</span></li>
+      <li style="--c:#8fe3a0"><b><span class="ko" lang="ko">민준, 거인 눈사람</span><span class="en" lang="en">Minjun: Giant Snowman</span><span class="ja" lang="ja">ミンジュン「巨人雪だるま」</span></b><span class="ko" lang="ko">땅을 깊이 파고, 그 앞에 거인 눈사람이 서요.</span><span class="en" lang="en">Digs deep, and a giant snowman rises in front.</span><span class="ja" lang="ja">地面を深く掘り、その前に巨人雪だるまが立ちます。</span></li>
+      <li style="--c:#ff8a7a"><b><span class="ko" lang="ko">유나, 폭풍연</span><span class="en" lang="en">Yuna: Storm Kite</span><span class="ja" lang="ja">ユナ「嵐のたこ」</span></b><span class="ko" lang="ko">바람이 셀수록 더 세게 꽂혀요.</span><span class="en" lang="en">The stronger the wind, the harder it dives.</span><span class="ja" lang="ja">風が強いほど、勢いよく突きささります。</span></li>
+      <li style="--c:#7fe0c0"><b><span class="ko" lang="ko">쌍둥이, 형제 눈덩이</span><span class="en" lang="en">The Twins: Brother Snowballs</span><span class="ja" lang="ja">ふたご「兄弟雪玉」</span></b><span class="ko" lang="ko">다섯 개를 와다다 던져 상대 필살기 게이지도 깎아요.</span><span class="en" lang="en">Five quick throws that also drain a rival’s super gauge.</span><span class="ja" lang="ja">5つを続けて投げ、相手の必殺技ゲージもけずります。</span></li>
+      <li style="--c:#e8c06c"><b><span class="ko" lang="ko">태오, 이글루</span><span class="en" lang="en">Teo: Igloo</span><span class="ja" lang="ja">テオ「イグルー」</span></b><span class="ko" lang="ko">던지고 나면 이글루 속에 쏙. 다음 한 번은 반만 아파요.</span><span class="en" lang="en">Hides in an igloo after the throw, so the next hit hurts half as much.</span><span class="ja" lang="ja">投げたあとイグルーにかくれ、次の1回は半分しか効きません。</span></li>
+    </ul>
+  </section>
+  <section class="wrap sb-sec fresh">
+    <h3 class="ko" lang="ko">이번에 새로 생긴 것</h3>
+    <h3 class="en" lang="en">New this time</h3>
+    <h3 class="ja" lang="ja">今回、新しくなったこと</h3>
+    <ul>
+      <li style="--c:#ffe9a8"><b><span class="ko" lang="ko">새로 그린 그림과 소리</span><span class="en" lang="en">New art and sound</span><span class="ja" lang="ja">新しい絵と音</span></b><span class="ko" lang="ko">배경과 아이들, 눈덩이를 더 세밀하게 다시 그렸어요. 눈에 맞으면 진짜 눈 소리가 나요.</span><span class="en" lang="en">The scenery, kids and snowballs are redrawn in finer detail, and hits sound like real snow.</span><span class="ja" lang="ja">背景も子どもたちも雪玉も、より細かく描き直しました。当たると本物の雪の音がします。</span></li>
+      <li style="--c:#8fc7ff"><b><span class="ko" lang="ko">눈덩이 카드</span><span class="en" lang="en">Snowball cards</span><span class="ja" lang="ja">雪玉カード</span></b><span class="ko" lang="ko">한 판이 끝나면 카드를 고르고 바로 다음 판을 해요. 쑥쑥 커지는 눈덩이, 빗나가면 눈사람이 되는 눈덩이도 있어요.</span><span class="en" lang="en">Pick a card and go straight into the next match. One snowball grows as it flies, another leaves a snowman when it misses.</span><span class="ja" lang="ja">1試合終わったらカードを選んで、すぐ次の試合へ。飛ぶほど大きくなる雪玉や、外れると雪だるまになる雪玉もあります。</span></li>
+      <li style="--c:#ff8a7a"><b><span class="ko" lang="ko">아이마다 다른 필살기</span><span class="en" lang="en">A super throw for every kid</span><span class="ja" lang="ja">子どもごとの必殺技</span></b><span class="ko" lang="ko">여덟 아이의 필살기가 모두 달라졌어요. 딱 좋은 때가 오면 ‘지금이에요!’가 알려 줘요.</span><span class="en" lang="en">All eight are different now, and a “Now!” bubble tells you when the moment is right.</span><span class="ja" lang="ja">8人の必殺技がすべて変わりました。ちょうどいい時が来ると「今です！」と教えてくれます。</span></li>
+      <li style="--c:#8fe3a0"><b><span class="ko" lang="ko">친구 다섯과 저마다의 버릇</span><span class="en" lang="en">Five friends with habits</span><span class="ja" lang="ja">くせのある友だち5人</span></b><span class="ko" lang="ko">낮게만 던지는 친구, 다가오는 친구, 벽 뒤에 숨는 친구. 만나기 전에 미리 알려 줘요.</span><span class="en" lang="en">One only throws low, one keeps coming closer, one hides behind a wall. You get a hint before you meet.</span><span class="ja" lang="ja">低くしか投げない子、近づいてくる子、壁にかくれる子。会う前に教えてくれます。</span></li>
+      <li style="--c:#c9a7ff"><b><span class="ko" lang="ko">판마다 다른 규칙</span><span class="en" lang="en">A new rule each match</span><span class="ja" lang="ja">試合ごとのルール</span></b><span class="ko" lang="ko">아홉 가지 가운데 고르고, 세 판 승부에서는 진 편이 다음 규칙을 골라요.</span><span class="en" lang="en">Choose from nine. In a best of three, the losing side picks the next rule.</span><span class="ja" lang="ja">9種類から選べます。3本勝負では、負けた側が次のルールを選びます。</span></li>
+      <li style="--c:#ffb36b"><b><span class="ko" lang="ko">도장과 눈마당</span><span class="en" lang="en">Stamps and a snowy yard</span><span class="ja" lang="ja">スタンプと雪の庭</span></b><span class="ko" lang="ko">전장마다 도장을 모으고, 첫 화면의 눈마당에 이글루와 그네를 놓아요.</span><span class="en" lang="en">Collect stamps on every battlefield and place an igloo or a swing in your yard.</span><span class="ja" lang="ja">バトルフィールドごとにスタンプを集め、雪の庭にイグルーやブランコを置きます。</span></li>
+    </ul>
+    <p class="ver ko" lang="ko">비공개 테스트 0.32.0 (2026년 12월 24일)</p>
+    <p class="ver en" lang="en">Closed test 0.32.0 (24 December 2026)</p>
+    <p class="ver ja" lang="ja">クローズドテスト 0.32.0（2026年12月24日）</p>
+  </section>
+  <section class="wrap sb-more">
+    <div class="wshots" tabindex="0" role="group" aria-label="눈싸움 대작전 게임 화면 더 보기 · More screenshots · ゲーム画面">
+      <figure class="wshot"><img src="../assets/sb_shot_six.webp?v=20270101" width="960" height="540" loading="lazy" alt="여섯 명까지 다 같이 · Up to six players at once · 6人までみんなで"><figcaption><span class="ko" lang="ko">여섯 명까지 다 같이</span><span class="en" lang="en">Up to six players at once</span><span class="ja" lang="ja">6人までみんなで</span></figcaption></figure>
+      <figure class="wshot"><img src="../assets/sb_shot_map.webp?v=20270101" width="960" height="540" loading="lazy" alt="세계 지도에서 전장 고르기 · Pick a battlefield on the world map · 世界地図でバトルフィールド選び"><figcaption><span class="ko" lang="ko">세계 지도에서 전장 고르기</span><span class="en" lang="en">Pick a battlefield on the world map</span><span class="ja" lang="ja">世界地図でバトルフィールド選び</span></figcaption></figure>
+      <figure class="wshot"><img src="../assets/sb_shot_yard.webp?v=20270101" width="960" height="540" loading="lazy" alt="모으고 꾸미는 눈마당 · Your own snowy yard to decorate · 集めて飾る雪の庭"><figcaption><span class="ko" lang="ko">모으고 꾸미는 눈마당</span><span class="en" lang="en">Your own snowy yard to decorate</span><span class="ja" lang="ja">集めて飾る雪の庭</span></figcaption></figure>
+      <figure class="wshot"><img src="../assets/sb_shot_room.webp?v=20270101" width="960" height="540" loading="lazy" alt="멀리 있는 친구와 인터넷 방에서 · Internet rooms for friends far away · 遠くの友だちとインターネットの部屋で"><figcaption><span class="ko" lang="ko">멀리 있는 친구와 인터넷 방에서</span><span class="en" lang="en">Internet rooms for friends far away</span><span class="ja" lang="ja">遠くの友だちとインターネットの部屋で</span></figcaption></figure>
+    </div>
+  </section>
   <section class="wrap fields">
     <h3 class="ko" lang="ko">세계 지도 위 전장 14곳</h3>
     <h3 class="en" lang="en">14 battlefields around the world map</h3>
